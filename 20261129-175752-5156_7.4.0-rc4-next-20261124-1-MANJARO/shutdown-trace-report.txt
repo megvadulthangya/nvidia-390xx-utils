@@ -1,0 +1,137 @@
+===== TARGETED TRACE REPORT =====
+Generated: 2026-11-29T18:00:33+01:00
+Raw trace: shutdown-trace-raw.txt
+Raw lines: 104
+Capture START marker: 1
+Capture STOP marker: 1
+GPU IRQ(s): 62
+Private workqueue: nvidia-390xx
+
+----- IRQ handler evidence -----
+IRQ 62 entry=39 exit=39 NVIDIA-handler-entry=39
+          <idle>-0       [000] d.h1.   193.505413: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.505440: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.522148: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.522177: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.538848: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.538878: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.555548: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.555576: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.572207: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.572240: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.588906: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.588939: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.605644: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.605675: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.H1.   193.622394: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.H1.   193.622423: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.639035: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.639066: irq_handler_exit: irq=62 ret=handled
+            bash-6717    [000] d.h..   193.655698: irq_handler_entry: irq=62 name=nvidia
+            bash-6717    [000] d.h..   193.655728: irq_handler_exit: irq=62 ret=handled
+            sudo-6720    [000] d.h..   193.672397: irq_handler_entry: irq=62 name=nvidia
+            sudo-6720    [000] d.h..   193.672430: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.689136: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.689167: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.705831: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.705863: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.722529: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.722564: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.739225: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.739252: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.755927: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.755952: irq_handler_exit: irq=62 ret=handled
+            bash-5156    [000] d.h..   193.772588: irq_handler_entry: irq=62 name=nvidia
+            bash-5156    [000] d.h..   193.772616: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.789323: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.789350: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.806023: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.806050: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.822679: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.822708: irq_handler_exit: irq=62 ret=handled
+           lspci-6751    [000] d.h..   193.839381: irq_handler_entry: irq=62 name=nvidia
+           lspci-6751    [000] d.h..   193.839411: irq_handler_exit: irq=62 ret=handled
+            bash-5156    [000] d.h..   193.856080: irq_handler_entry: irq=62 name=nvidia
+            bash-5156    [000] d.h..   193.856108: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.872781: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.872813: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.889476: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.889500: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.906215: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.906245: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.H1.   193.918401: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.H1.   193.918414: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.922914: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.922939: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.924288: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.924299: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.939617: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.939651: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.956307: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.956345: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.968975: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.968995: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.973006: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.973032: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.974572: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.974585: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   193.989733: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   193.989765: irq_handler_exit: irq=62 ret=handled
+ ThreadPoolForeg-2513    [000] d.h1.   193.998050: irq_handler_entry: irq=62 name=nvidia
+ ThreadPoolForeg-2513    [000] d.h1.   193.998057: irq_handler_exit: irq=62 ret=unhandled
+ ThreadPoolForeg-2513    [000] d.h1.   193.998187: irq_handler_entry: irq=62 name=nvidia
+ ThreadPoolForeg-2513    [000] d.h1.   193.998191: irq_handler_exit: irq=62 ret=unhandled
+            bash-6788    [000] d.h..   194.031919: irq_handler_entry: irq=62 name=nvidia
+            bash-6788    [000] d.h..   194.031926: irq_handler_exit: irq=62 ret=unhandled
+            bash-6788    [000] d.h..   194.041427: irq_handler_entry: irq=62 name=nvidia
+            bash-6788    [000] d.h..   194.041432: irq_handler_exit: irq=62 ret=unhandled
+            bash-6788    [000] d.h..   194.041613: irq_handler_entry: irq=62 name=nvidia
+            bash-6788    [000] d.h..   194.041619: irq_handler_exit: irq=62 ret=unhandled
+
+----- Dedicated NVIDIA workqueue evidence -----
+queue_work on nvidia-390xx: 2
+execute_start for known NVIDIA callbacks: 0
+execute_end for known NVIDIA callbacks: 0
+   irq/62-nvidia-518     [000] d..2.   193.822798: workqueue_queue_work: work struct=00000000b3548cdc function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=0
+   irq/62-nvidia-518     [000] d..2.   193.822818: workqueue_queue_work: work struct=00000000bb53ec21 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=0
+  No known NVIDIA callback execute event observed.
+
+----- NVIDIA/GVI function execution -----
+nv_gvi_kern_isr                    hits=0
+nv_gvi_kern_bh                     hits=0
+nv_gvi_kern_suspend                hits=0
+nv_gvi_kern_resume                 hits=0
+nv_workqueue_init                  hits=0
+nv_workqueue_shutdown              hits=0
+nv_workqueue_schedule              hits=4
+nv_workqueue_complete              hits=0
+nv_workqueue_flush                 hits=0
+nvidia_wq_queue                    hits=2
+nvidia_wq_flush                    hits=0
+os_execute_work_item               hits=8
+nv_shutdown_adapter                hits=0
+--- Observed NVIDIA function trace lines (max 160) ---
+   irq/62-nvidia-518     [000] .....   193.822796: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [000] d..1.   193.822797: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [000] .....   193.822817: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [000] d..1.   193.822817: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [000] d..1.   193.822797: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [000] d..1.   193.822817: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [000] d..2.   193.822798: workqueue_queue_work: work struct=00000000b3548cdc function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=0
+   irq/62-nvidia-518     [000] d..2.   193.822818: workqueue_queue_work: work struct=00000000bb53ec21 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=0
+     kworker/0:1-11      [000] .....   193.822879: workqueue_execute_start: work struct 00000000b3548cdc: function os_execute_work_item [nvidia]
+     kworker/0:1-11      [000] .....   193.822880: os_execute_work_item <-process_one_work
+     kworker/0:1-11      [000] .....   193.822900: workqueue_execute_end: work struct 00000000b3548cdc: function os_execute_work_item [nvidia]
+     kworker/0:1-11      [000] .....   193.822901: workqueue_execute_start: work struct 00000000bb53ec21: function os_execute_work_item [nvidia]
+     kworker/0:1-11      [000] .....   193.822901: os_execute_work_item <-process_one_work
+     kworker/0:1-11      [000] .....   193.822913: workqueue_execute_end: work struct 00000000bb53ec21: function os_execute_work_item [nvidia]
+
+----- Power-management events -----
+power/device PM records: 0
+No power/device PM tracepoint records observed.
+
+----- Interpretation -----
+IRQ entry/exit proves handler invocation only for the registered handler identified by the tracepoint; it does not alone prove GVI work.
+GVI ISR/BH execution requires the corresponding function trace lines above.
+The private workqueue is identified by its source-defined name nvidia-390xx; unrelated kernel workqueues are excluded from queue_work counts.
+No matching event means NOT OBSERVED, not necessarily that the code path is broken.

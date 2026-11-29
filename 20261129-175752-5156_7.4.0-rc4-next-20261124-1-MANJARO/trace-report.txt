@@ -1,0 +1,286 @@
+===== TARGETED TRACE REPORT =====
+Generated: 2026-11-29T17:58:48+01:00
+Raw trace: suspend-trace-raw.txt
+Raw lines: 5978
+Capture START marker: 1
+Capture STOP marker: 1
+GPU IRQ(s): 62
+Private workqueue: nvidia-390xx
+
+----- IRQ handler evidence -----
+IRQ 62 entry=453 exit=453 NVIDIA-handler-entry=453
+          <idle>-0       [004] d.h1.   137.537325: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.537361: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.547461: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.547480: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.554058: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.554085: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] dNh1.   137.564780: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] dNh1.   137.564804: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.570754: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.570789: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.587440: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.587485: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.604163: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.604203: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.620860: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.620899: irq_handler_exit: irq=62 ret=handled
+        cinnamon-1297    [004] d.h..   137.637513: irq_handler_entry: irq=62 name=nvidia
+        cinnamon-1297    [004] d.h..   137.637550: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.654249: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.654284: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] dNh1.   137.667388: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] dNh1.   137.667408: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.670911: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.670940: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.687650: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.687683: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.704347: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.704377: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.705229: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.705242: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.721043: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.721070: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.737749: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.737779: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.754443: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.754473: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.763085: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.763098: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.768256: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.768271: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.771143: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.771171: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.787843: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.787870: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.804539: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.804567: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.821243: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.821270: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.837935: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.837962: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.854637: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.854664: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.871331: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.871358: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.888032: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.888059: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.904731: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.904759: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.921433: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.921460: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.938125: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.938153: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.954828: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.954855: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.971523: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.971551: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   137.988223: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   137.988249: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.004922: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.004949: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.021621: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.021649: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.038318: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.038345: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.055019: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.055046: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.071718: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.071746: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [004] d.h1.   138.088423: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [004] d.h1.   138.088450: irq_handler_exit: irq=62 ret=handled
+
+----- Dedicated NVIDIA workqueue evidence -----
+queue_work on nvidia-390xx: 12
+execute_start for known NVIDIA callbacks: 0
+execute_end for known NVIDIA callbacks: 0
+   irq/62-nvidia-518     [004] d..2.   138.254700: workqueue_queue_work: work struct=0000000030d1c456 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   138.254719: workqueue_queue_work: work struct=000000003a506c1e function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   139.254818: workqueue_queue_work: work struct=0000000078e5a45c function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   139.254837: workqueue_queue_work: work struct=00000000f5eeec12 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   140.254932: workqueue_queue_work: work struct=000000007642b05f function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   140.254955: workqueue_queue_work: work struct=000000003a75ffca function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   141.255068: workqueue_queue_work: work struct=00000000ff3661c0 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   141.255088: workqueue_queue_work: work struct=000000004c9346f9 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   142.255170: workqueue_queue_work: work struct=00000000b029b581 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   142.255189: workqueue_queue_work: work struct=00000000afcc086c function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   143.261039: workqueue_queue_work: work struct=00000000ca9242cc function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   143.261061: workqueue_queue_work: work struct=00000000cd00c20d function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+  No known NVIDIA callback execute event observed.
+
+----- NVIDIA/GVI function execution -----
+nv_gvi_kern_isr                    hits=0
+nv_gvi_kern_bh                     hits=0
+nv_gvi_kern_suspend                hits=0
+nv_gvi_kern_resume                 hits=0
+nv_workqueue_init                  hits=0
+nv_workqueue_shutdown              hits=0
+nv_workqueue_schedule              hits=24
+nv_workqueue_complete              hits=0
+nv_workqueue_flush                 hits=0
+nvidia_wq_queue                    hits=12
+nvidia_wq_flush                    hits=0
+os_execute_work_item               hits=48
+nv_shutdown_adapter                hits=0
+--- Observed NVIDIA function trace lines (max 160) ---
+   irq/62-nvidia-518     [004] .....   138.254694: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   138.254695: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   138.254719: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   138.254719: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   139.254812: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   139.254813: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   139.254837: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   139.254837: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   140.254929: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   140.254930: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   140.254954: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   140.254954: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   141.255066: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   141.255067: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   141.255087: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   141.255087: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   142.255168: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   142.255168: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] .....   142.255188: nv_workqueue_schedule <-os_queue_work_item
+   irq/62-nvidia-518     [004] d..1.   142.255188: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   138.254695: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   138.254719: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   139.254813: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   139.254837: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   140.254930: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   140.254954: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   141.255067: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   141.255087: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   142.255168: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   142.255188: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   143.261038: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..1.   143.261060: nvidia_wq_queue <-nv_workqueue_schedule
+   irq/62-nvidia-518     [004] d..2.   138.254700: workqueue_queue_work: work struct=0000000030d1c456 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   138.254719: workqueue_queue_work: work struct=000000003a506c1e function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+     kworker/4:1-156     [004] .....   138.254769: workqueue_execute_start: work struct 0000000030d1c456: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   138.254769: os_execute_work_item <-process_one_work
+     kworker/4:1-156     [004] .....   138.254788: workqueue_execute_end: work struct 0000000030d1c456: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   138.254789: workqueue_execute_start: work struct 000000003a506c1e: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   138.254789: os_execute_work_item <-process_one_work
+     kworker/4:1-156     [004] .....   138.254801: workqueue_execute_end: work struct 000000003a506c1e: function os_execute_work_item [nvidia]
+   irq/62-nvidia-518     [004] d..2.   139.254818: workqueue_queue_work: work struct=0000000078e5a45c function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   139.254837: workqueue_queue_work: work struct=00000000f5eeec12 function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+     kworker/4:1-156     [004] .....   139.254886: workqueue_execute_start: work struct 0000000078e5a45c: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   139.254886: os_execute_work_item <-process_one_work
+     kworker/4:1-156     [004] .....   139.254904: workqueue_execute_end: work struct 0000000078e5a45c: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   139.254904: workqueue_execute_start: work struct 00000000f5eeec12: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   139.254905: os_execute_work_item <-process_one_work
+     kworker/4:1-156     [004] .....   139.254917: workqueue_execute_end: work struct 00000000f5eeec12: function os_execute_work_item [nvidia]
+   irq/62-nvidia-518     [004] d..2.   140.254932: workqueue_queue_work: work struct=000000007642b05f function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+   irq/62-nvidia-518     [004] d..2.   140.254955: workqueue_queue_work: work struct=000000003a75ffca function=os_execute_work_item [nvidia] workqueue=nvidia-390xx req_cpu=8192 cpu=4
+     kworker/4:1-156     [004] .....   140.255003: workqueue_execute_start: work struct 000000007642b05f: function os_execute_work_item [nvidia]
+     kworker/4:1-156     [004] .....   140.255004: os_execute_work_item <-process_one_work
+
+----- Power-management events -----
+power/device PM records: 4986
+   systemd-sleep-5767    [002] .....   142.781466: suspend_resume: suspend_enter[2] begin
+   systemd-sleep-5767    [002] .....   142.781468: suspend_resume: sync_filesystems[0] begin
+   systemd-sleep-5767    [002] .....   142.847421: suspend_resume: sync_filesystems[0] end
+   systemd-sleep-5767    [002] .....   143.338341: suspend_resume: freeze_processes[0] begin
+   systemd-sleep-5767    [002] .....   143.340881: suspend_resume: freeze_processes[0] end
+   systemd-sleep-5767    [002] .....   143.340881: suspend_resume: suspend_enter[2] end
+   systemd-sleep-5767    [002] .....   143.344854: suspend_resume: dpm_prepare[2] begin
+   systemd-sleep-5767    [002] .....   143.344860: device_pm_callback_start:  faux, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344861: device_pm_callback_end:  faux, err=0
+   systemd-sleep-5767    [002] .....   143.344862: device_pm_callback_start:  platform, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344863: device_pm_callback_end:  platform, err=0
+   systemd-sleep-5767    [002] .....   143.344863: device_pm_callback_start:  memory, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344864: device_pm_callback_end:  memory, err=0
+   systemd-sleep-5767    [002] .....   143.344864: device_pm_callback_start: memory memory0, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344865: device_pm_callback_end: memory memory0, err=0
+   systemd-sleep-5767    [002] .....   143.344865: device_pm_callback_start: memory memory1, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344866: device_pm_callback_end: memory memory1, err=0
+   systemd-sleep-5767    [002] .....   143.344866: device_pm_callback_start: memory memory2, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344867: device_pm_callback_end: memory memory2, err=0
+   systemd-sleep-5767    [002] .....   143.344867: device_pm_callback_start: memory memory3, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344868: device_pm_callback_end: memory memory3, err=0
+   systemd-sleep-5767    [002] .....   143.344869: device_pm_callback_start: memory memory4, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344869: device_pm_callback_end: memory memory4, err=0
+   systemd-sleep-5767    [002] .....   143.344869: device_pm_callback_start: memory memory5, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344870: device_pm_callback_end: memory memory5, err=0
+   systemd-sleep-5767    [002] .....   143.344871: device_pm_callback_start: memory memory6, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344871: device_pm_callback_end: memory memory6, err=0
+   systemd-sleep-5767    [002] .....   143.344872: device_pm_callback_start: memory memory7, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344872: device_pm_callback_end: memory memory7, err=0
+   systemd-sleep-5767    [002] .....   143.344873: device_pm_callback_start: memory memory8, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344873: device_pm_callback_end: memory memory8, err=0
+   systemd-sleep-5767    [002] .....   143.344873: device_pm_callback_start: memory memory9, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344874: device_pm_callback_end: memory memory9, err=0
+   systemd-sleep-5767    [002] .....   143.344875: device_pm_callback_start: memory memory10, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344875: device_pm_callback_end: memory memory10, err=0
+   systemd-sleep-5767    [002] .....   143.344876: device_pm_callback_start: memory memory11, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344876: device_pm_callback_end: memory memory11, err=0
+   systemd-sleep-5767    [002] .....   143.344877: device_pm_callback_start: memory memory12, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344877: device_pm_callback_end: memory memory12, err=0
+   systemd-sleep-5767    [002] .....   143.344878: device_pm_callback_start: memory memory13, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344878: device_pm_callback_end: memory memory13, err=0
+   systemd-sleep-5767    [002] .....   143.344879: device_pm_callback_start: memory memory14, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344879: device_pm_callback_end: memory memory14, err=0
+   systemd-sleep-5767    [002] .....   143.344880: device_pm_callback_start: memory memory15, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344880: device_pm_callback_end: memory memory15, err=0
+   systemd-sleep-5767    [002] .....   143.344881: device_pm_callback_start: memory memory16, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344881: device_pm_callback_end: memory memory16, err=0
+   systemd-sleep-5767    [002] .....   143.344882: device_pm_callback_start: memory memory17, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344882: device_pm_callback_end: memory memory17, err=0
+   systemd-sleep-5767    [002] .....   143.344883: device_pm_callback_start: memory memory18, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344883: device_pm_callback_end: memory memory18, err=0
+   systemd-sleep-5767    [002] .....   143.344884: device_pm_callback_start: memory memory19, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344884: device_pm_callback_end: memory memory19, err=0
+   systemd-sleep-5767    [002] .....   143.344885: device_pm_callback_start: memory memory20, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344885: device_pm_callback_end: memory memory20, err=0
+   systemd-sleep-5767    [002] .....   143.344886: device_pm_callback_start: memory memory21, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344886: device_pm_callback_end: memory memory21, err=0
+   systemd-sleep-5767    [002] .....   143.344887: device_pm_callback_start: memory memory22, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344887: device_pm_callback_end: memory memory22, err=0
+   systemd-sleep-5767    [002] .....   143.344888: device_pm_callback_start: memory memory23, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344889: device_pm_callback_end: memory memory23, err=0
+   systemd-sleep-5767    [002] .....   143.344889: device_pm_callback_start: memory memory24, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344890: device_pm_callback_end: memory memory24, err=0
+   systemd-sleep-5767    [002] .....   143.344890: device_pm_callback_start: memory memory25, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344891: device_pm_callback_end: memory memory25, err=0
+   systemd-sleep-5767    [002] .....   143.344891: device_pm_callback_start: memory memory32, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344892: device_pm_callback_end: memory memory32, err=0
+   systemd-sleep-5767    [002] .....   143.344892: device_pm_callback_start: memory memory33, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344893: device_pm_callback_end: memory memory33, err=0
+   systemd-sleep-5767    [002] .....   143.344893: device_pm_callback_start: memory memory34, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344893: device_pm_callback_end: memory memory34, err=0
+   systemd-sleep-5767    [002] .....   143.344894: device_pm_callback_start: memory memory35, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344894: device_pm_callback_end: memory memory35, err=0
+   systemd-sleep-5767    [002] .....   143.344895: device_pm_callback_start: memory memory36, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344895: device_pm_callback_end: memory memory36, err=0
+   systemd-sleep-5767    [002] .....   143.344896: device_pm_callback_start: memory memory37, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344896: device_pm_callback_end: memory memory37, err=0
+   systemd-sleep-5767    [002] .....   143.344897: device_pm_callback_start: memory memory38, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344897: device_pm_callback_end: memory memory38, err=0
+   systemd-sleep-5767    [002] .....   143.344898: device_pm_callback_start: memory memory39, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344898: device_pm_callback_end: memory memory39, err=0
+   systemd-sleep-5767    [002] .....   143.344899: device_pm_callback_start: memory memory40, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344899: device_pm_callback_end: memory memory40, err=0
+   systemd-sleep-5767    [002] .....   143.344900: device_pm_callback_start: memory memory41, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344900: device_pm_callback_end: memory memory41, err=0
+   systemd-sleep-5767    [002] .....   143.344901: device_pm_callback_start: memory memory42, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344901: device_pm_callback_end: memory memory42, err=0
+   systemd-sleep-5767    [002] .....   143.344902: device_pm_callback_start: memory memory43, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344903: device_pm_callback_end: memory memory43, err=0
+   systemd-sleep-5767    [002] .....   143.344903: device_pm_callback_start: memory memory44, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344904: device_pm_callback_end: memory memory44, err=0
+   systemd-sleep-5767    [002] .....   143.344904: device_pm_callback_start: memory memory45, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344905: device_pm_callback_end: memory memory45, err=0
+   systemd-sleep-5767    [002] .....   143.344905: device_pm_callback_start: memory memory46, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344905: device_pm_callback_end: memory memory46, err=0
+   systemd-sleep-5767    [002] .....   143.344906: device_pm_callback_start: memory memory47, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344906: device_pm_callback_end: memory memory47, err=0
+   systemd-sleep-5767    [002] .....   143.344907: device_pm_callback_start: memory memory48, parent: none, [suspend]
+   systemd-sleep-5767    [002] .....   143.344907: device_pm_callback_end: memory memory48, err=0
+   systemd-sleep-5767    [002] .....   143.344907: device_pm_callback_start: memory memory49, parent: none, [suspend]
+
+----- Interpretation -----
+IRQ entry/exit proves handler invocation only for the registered handler identified by the tracepoint; it does not alone prove GVI work.
+GVI ISR/BH execution requires the corresponding function trace lines above.
+The private workqueue is identified by its source-defined name nvidia-390xx; unrelated kernel workqueues are excluded from queue_work counts.
+No matching event means NOT OBSERVED, not necessarily that the code path is broken.

@@ -1,0 +1,116 @@
+Captured: 2026-11-29T17:58:47+01:00
+Instance: /sys/kernel/tracing/instances/n390_1000_5156_31434
+tracing_on after stop: 0
+buffer_size_kb: 4099
+buffer_total_size_kb: 49188
+--- cpu0 ---
+entries: 314
+overrun: 0
+commit overrun: 0
+bytes: 13200
+oldest event ts:   143.346302
+now ts:   157.505097
+dropped events: 0
+read events: 0
+--- cpu1 ---
+entries: 139
+overrun: 0
+commit overrun: 0
+bytes: 7376
+oldest event ts:   143.346299
+now ts:   157.506447
+dropped events: 0
+read events: 0
+--- cpu10 ---
+entries: 70
+overrun: 0
+commit overrun: 0
+bytes: 3936
+oldest event ts:   143.346306
+now ts:   157.507857
+dropped events: 0
+read events: 0
+--- cpu11 ---
+entries: 75
+overrun: 0
+commit overrun: 0
+bytes: 4392
+oldest event ts:   143.346297
+now ts:   157.509673
+dropped events: 0
+read events: 0
+--- cpu2 ---
+entries: 2035
+overrun: 0
+commit overrun: 0
+bytes: 102296
+oldest event ts:   142.781466
+now ts:   157.511086
+dropped events: 0
+read events: 0
+--- cpu3 ---
+entries: 92
+overrun: 0
+commit overrun: 0
+bytes: 5532
+oldest event ts:   143.346304
+now ts:   157.512374
+dropped events: 0
+read events: 0
+--- cpu4 ---
+entries: 942
+overrun: 0
+commit overrun: 0
+bytes: 26508
+oldest event ts:   137.537325
+now ts:   157.513627
+dropped events: 0
+read events: 0
+--- cpu5 ---
+entries: 79
+overrun: 0
+commit overrun: 0
+bytes: 4304
+oldest event ts:   143.346293
+now ts:   157.514928
+dropped events: 0
+read events: 0
+--- cpu6 ---
+entries: 83
+overrun: 0
+commit overrun: 0
+bytes: 4664
+oldest event ts:   143.346295
+now ts:   157.516290
+dropped events: 0
+read events: 0
+--- cpu7 ---
+entries: 1946
+overrun: 0
+commit overrun: 0
+bytes: 97516
+oldest event ts:   143.346294
+now ts:   157.517678
+dropped events: 0
+read events: 0
+--- cpu8 ---
+entries: 92
+overrun: 0
+commit overrun: 0
+bytes: 5180
+oldest event ts:   137.525859
+now ts:   157.519251
+dropped events: 0
+read events: 0
+--- cpu9 ---
+entries: 99
+overrun: 0
+commit overrun: 0
+bytes: 5692
+oldest event ts:   143.346301
+now ts:   157.520681
+dropped events: 0
+read events: 0
+
+----- Lost/overrun summary -----
+No standard lost-event counter string was exposed in the trace stats.

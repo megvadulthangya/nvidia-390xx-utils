@@ -1,0 +1,8 @@
+script=nvidia390-irq-gvi-test-v3.6.1.sh
+script_sha256=805506e7125ab102bf1cf0015670d552cdea185231bedf1e43e786ac1c7d49f4
+run_id=20261129-175752-5156
+kernel=7.4.0-rc4-next-20261124-1-MANJARO
+boot_id=980d3a6f-03a7-476d-b2cc-cdcd42341c97
+uid=1000 gid=1000
+workqueue_name=nvidia-390xx
+workqueue_callbacks=os_execute_work_item nv_gvi_kern_bh
