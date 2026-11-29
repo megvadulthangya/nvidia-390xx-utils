@@ -1,0 +1,16 @@
+WORK_ITEM	work_struct	queued	starts	ends	completed	callback_mismatches	status
+
+METRIC	queue_events	0
+METRIC	execute_start_events	0
+METRIC	execute_end_events	0
+METRIC	work_struct_addresses	0
+METRIC	balanced_addresses	0
+METRIC	mismatched_addresses	0
+METRIC	completed_items	0
+METRIC	start_without_prior_queue	0
+METRIC	end_without_prior_start	0
+METRIC	queued_not_started	0
+METRIC	started_not_ended	0
+METRIC	callback_mismatches	0
+
+CYCLE	work_struct	callback	queue_ts	start_ts	end_ts	duration_ms	status

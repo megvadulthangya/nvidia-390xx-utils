@@ -1,0 +1,113 @@
+Captured: 2026-11-29T19:10:53+01:00
+Instance: /sys/kernel/tracing/instances/n390_1000_4923_13464
+tracing_on after stop: 0
+buffer_size_kb: 4099
+buffer_total_size_kb: 49188
+--- cpu0 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.288789
+dropped events: 0
+read events: 0
+--- cpu1 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.290139
+dropped events: 0
+read events: 0
+--- cpu10 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 68
+oldest event ts:   126.276377
+now ts:   126.291556
+dropped events: 0
+read events: 0
+--- cpu11 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.292947
+dropped events: 0
+read events: 0
+--- cpu2 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 72
+oldest event ts:   125.840970
+now ts:   126.294310
+dropped events: 0
+read events: 0
+--- cpu3 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.295701
+dropped events: 0
+read events: 0
+--- cpu4 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.297070
+dropped events: 0
+read events: 0
+--- cpu5 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.298457
+dropped events: 0
+read events: 0
+--- cpu6 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.299849
+dropped events: 0
+read events: 0
+--- cpu7 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.301275
+dropped events: 0
+read events: 0
+--- cpu8 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.302666
+dropped events: 0
+read events: 0
+--- cpu9 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   126.304037
+dropped events: 0
+read events: 0

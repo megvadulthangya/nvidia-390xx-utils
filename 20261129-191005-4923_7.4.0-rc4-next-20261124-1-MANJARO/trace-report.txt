@@ -1,0 +1,77 @@
+NVIDIA 390.xx TRACE ANALYSIS — PYTHON ENGINE 4.0.0
+========================================================================
+Raw trace: suspend-trace-raw.txt
+Raw bytes: 637236
+Raw SHA256: 6c462f0856e66fca56b1778c2bf7a92f0f2606ec3e37ce4828cdd0350c17e98c
+Parsed trace records: 5940
+Unparsed non-comment lines: 0
+Capture markers: START=1 STOP=1
+Private workqueue: nvidia-390xx
+GPU IRQs: [62]
+GPU BDFs: ['0000:0e:00.0']
+
+[1] PRIVATE WORKQUEUE EVENT CORRELATION
+queue_events: 12
+execute_start_events: 12
+execute_end_events: 12
+completed_items: 12
+work_struct_addresses: 12
+balanced_addresses: 12
+mismatched_addresses: 0
+start_without_prior_queue: 0
+end_without_prior_start: 0
+queued_not_started: 0
+started_not_ended: 0
+callback_mismatches: 0
+Correlation status: PASS
+Details: trace-report-workqueue-correlations.tsv
+Interpretation: every captured target-queue callback has a matched queue/start/end lifecycle in this trace window.
+
+[2] IRQ HANDLER TRACEPOINTS
+IRQ 62: entry=440 exit=440 NVIDIA-handler-entry=440 handled=405 IRQ_NONE=35
+IRQ_NONE is not automatically a driver error; correlate timing and device state.
+IRQ_NONE context: trace-report-irq-none-context.txt
+
+[3] REAL NVIDIA/GVI FUNCTION ENTRIES (tracepoint payloads excluded)
+nv_gvi_kern_isr: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_bh: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_suspend: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_resume: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_init: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_shutdown: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_schedule: entries=12 selected=yes status=OBSERVED
+     irq/62-nvidia-520     [004] .....   138.278766: nv_workqueue_schedule <-os_queue_work_item
+     irq/62-nvidia-520     [004] .....   138.278786: nv_workqueue_schedule <-os_queue_work_item
+nv_workqueue_complete: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_flush: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_flush_private_queue: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+nvidia_wq_queue: entries=12 selected=yes status=OBSERVED
+     irq/62-nvidia-520     [004] d..1.   138.278767: nvidia_wq_queue <-nv_workqueue_schedule
+     irq/62-nvidia-520     [004] d..1.   138.278786: nvidia_wq_queue <-nv_workqueue_schedule
+nvidia_wq_flush: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+os_execute_work_item: entries=12 selected=yes status=OBSERVED
+       kworker/4:3-833     [004] .....   138.278814: os_execute_work_item <-process_one_work
+       kworker/4:3-833     [004] .....   138.278835: os_execute_work_item <-process_one_work
+nv_shutdown_adapter: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+rm_gvi_isr: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+rm_gvi_bh: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+rm_shutdown_gvi_device: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+
+GVI interpretation: symbol visibility or filter selection is not runtime execution evidence. A zero count means only NOT OBSERVED in this trace window.
+nv_workqueue_pending, nv_workqueue_accepting, NV_FLAG_GVI_STOPPING and NV_FLAG_GVI_IN_SUSPEND are private driver state and are not read by this userspace analyzer.
+nv_workqueue_complete may be inline/optimized and therefore lack a separate function-entry record.
+
+[4] GPU DEVICE POWER-MANAGEMENT CALLBACKS
+0000:0e:00.0: callback_start=0 callback_end=0 nonzero_error=0
+Power/device PM tracepoint records: 4986
+
+[5] OUTPUT FILES
+Workqueue correlation: trace-report-workqueue-correlations.tsv
+IRQ_NONE context: trace-report-irq-none-context.txt
+Machine-readable JSON: trace-report-analysis.json
+Correlated event timeline: trace-report-timeline.csv
+
+[6] LIMITATIONS
+IRQ handler activity does not identify a GVI event source.
+This trace does not expose private driver counters/flags unless the driver explicitly instruments them.
+A userspace shutdown service does not capture later kernel device_shutdown(), firmware or final poweroff stages.
