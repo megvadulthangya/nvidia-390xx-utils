@@ -6,6 +6,7 @@ on:
     branches:
       - develop
       - debian-state
+  workflow_dispatch:
 
 permissions:
   contents: write
