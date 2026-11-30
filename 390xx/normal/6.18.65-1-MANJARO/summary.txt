@@ -1,0 +1,24 @@
+build:           linux618-nvidia-390xx
+driver:          390xx
+variant:         normal
+kernel:          6.18.65-1-MANJARO
+nvidia version:  390.157
+status:          warnings
+log path:        /build/sources/nvidia-390xx/normal-kernels/linux618-nvidia-390xx/src/nvidia/390.157/6.18.65-1-MANJARO/x86_64/log/make.log
+log size:        8626818 bytes
+log lines:       95278
+build dir:       /build/sources/nvidia-390xx/normal-kernels/linux618-nvidia-390xx
+raw log:         make.log.zst
+
+errors:          0
+warnings clean:  6  (unique: 2)
+warnings noise:  94474  (unique: 3)
+suspicious:      0  (unique: 0)
+modules on disk: 4  [nvidia, nvidia-drm, nvidia-modeset, nvidia-uvm]
+log LD [M]:      ['nvidia', 'nvidia-drm', 'nvidia-modeset', 'nvidia-uvm']
+log MODPOST:     yes
+log cached:      no
+
+=== Top clean warning groups ===
+       5  warning: Please avoid flushing system-wide workqueues. [-Wattribute-warning]
+       1  warning: ignoring return value of 'refcount_sub_and_test' declared with attribute 'warn_unused_result' [-Wunused-result]
