@@ -1,0 +1,18 @@
+IRQ_NONE context; three trace records before and after each selected IRQ_NONE.
+
+--- context window ---
+  kworker/u48:52-7232    [000] d.h..   235.712197: irq_handler_entry: irq=62 name=nvidia
+  kworker/u48:52-7232    [000] d.h..   235.712234: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   235.717395: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   235.717401: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] dNh1.   235.717496: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] dNh1.   235.717499: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   235.717714: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   235.717726: irq_handler_exit: irq=62 ret=handled
+  systemd-logind-742     [000] d.h1.   235.745799: irq_handler_entry: irq=62 name=nvidia
+  systemd-logind-742     [000] d.h1.   235.745806: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   235.746041: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   235.746046: irq_handler_exit: irq=62 ret=unhandled
+     kworker/0:2-247     [000] d.h1.   235.771270: irq_handler_entry: irq=62 name=nvidia
+     kworker/0:2-247     [000] d.h1.   235.771277: irq_handler_exit: irq=62 ret=unhandled
+            bash-8148    [011] ...1.   235.771353: tracing_mark_write: NVIDIA390_STOP:shutdown_20261130-102846-6279

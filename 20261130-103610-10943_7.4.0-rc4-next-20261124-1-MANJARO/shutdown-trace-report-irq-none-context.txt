@@ -1,0 +1,164 @@
+IRQ_NONE context; three trace records before and after each selected IRQ_NONE.
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.010640: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.010649: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.010875: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.010878: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.010887: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.010895: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.011074: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.061465: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.061475: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.061704: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.061707: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.061716: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.061726: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.061945: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.078210: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.078221: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.078450: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.078455: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.078468: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.078471: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.078483: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.078492: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.078723: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.094872: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.094879: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.095078: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.095081: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.095094: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.095104: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.095364: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.118288: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.118298: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.118647: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.118650: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.118660: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.118663: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.118671: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.118681: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.119216: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.194319: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.194329: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.194569: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.194572: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.194580: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.194589: irq_handler_exit: irq=62 ret=handled
+            sudo-16411   [000] d.h..   438.194792: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.251978: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.251988: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.252339: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.252342: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.252352: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.252355: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.252365: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.252375: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.252908: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.311280: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.311290: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.311523: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.311529: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.311540: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.311543: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.311552: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.311562: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.311810: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.411807: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.411817: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.412059: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.412066: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.412076: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.412086: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.412321: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.445020: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.445030: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.445268: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.445271: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.445281: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.445284: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.445293: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.445303: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.445521: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.461735: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.461745: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.461930: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.461932: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.461941: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.461944: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.461952: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.461960: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.462165: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.478266: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.478276: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.478496: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.478499: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.478508: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.478511: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.478520: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.478530: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.478747: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.H1.   438.519113: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.H1.   438.519123: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.519458: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.519461: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.519470: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.519473: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.519481: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.519490: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.520021: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+          <idle>-0       [000] d.h1.   438.612573: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.612583: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.612799: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.612802: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.612810: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.612813: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.612822: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.612831: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.613048: irq_handler_entry: irq=62 name=nvidia
+
+--- context window ---
+ ServiceWorker t-7035    [000] d.h..   438.721611: irq_handler_entry: irq=62 name=nvidia
+ ServiceWorker t-7035    [000] d.h..   438.721626: irq_handler_exit: irq=62 ret=handled
+          <idle>-0       [000] d.h1.   438.740138: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.740145: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.740236: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.740239: irq_handler_exit: irq=62 ret=unhandled
+          <idle>-0       [000] d.h1.   438.740341: irq_handler_entry: irq=62 name=nvidia
+          <idle>-0       [000] d.h1.   438.740343: irq_handler_exit: irq=62 ret=unhandled
+  kworker/u48:77-11921   [000] d.h..   438.740454: irq_handler_entry: irq=62 name=nvidia
+  kworker/u48:77-11921   [000] d.h..   438.740465: irq_handler_exit: irq=62 ret=handled
+    msm_notifier-1423    [000] d.h..   438.767846: irq_handler_entry: irq=62 name=nvidia
+    msm_notifier-1423    [000] d.h..   438.767853: irq_handler_exit: irq=62 ret=unhandled
+            bash-16488   [000] d.h1.   438.779783: irq_handler_entry: irq=62 name=nvidia
+            bash-16488   [000] d.h1.   438.779791: irq_handler_exit: irq=62 ret=unhandled
+            bash-16488   [000] d.h1.   438.779936: irq_handler_entry: irq=62 name=nvidia
+            bash-16488   [000] d.h1.   438.779940: irq_handler_exit: irq=62 ret=unhandled
+            bash-16488   [001] ...1.   438.795037: tracing_mark_write: NVIDIA390_STOP:shutdown_20261130-103610-10943

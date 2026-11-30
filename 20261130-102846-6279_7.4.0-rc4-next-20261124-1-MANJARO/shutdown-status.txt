@@ -1,0 +1,15 @@
+Previous boot ID: 2c4b85f9-13cd-487c-b208-75b22c4a8ea3
+Current boot ID: d2110fca-e3ca-4cca-b371-4089a46612fa
+Previous kernel: 7.4.0-rc4-next-20261124-1-MANJARO
+Previous NVIDIA version: 390.157
+Journal mode: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Trace status at poweroff: ARMED: private tracefs instance active; ExecStop will save under /var/log before shutdown.target
+Shutdown storage: /var/log/nvidia390-shutdown/20261130-102846-6279
+Recovery time: 2026-11-30T10:32:14+01:00
+
+Shutdown trace: RECOVERED, BOOT-ID MATCHED, RUN-ID MATCHED, START/STOP MARKERS PRESENT, SHA256 VERIFIED.
+Trace bytes: 8731
+SHA256: 7c3742e6e83c320c74e097656b76cdc0cf0b687fa71f071c2be07c04e3a9672d
+Capture scope: systemd service stop before shutdown.target; not kernel device_shutdown()/firmware.
+ExecStart status: copied from the pre-poweroff service start record.
+Previous boot kernel journal: UNAVAILABLE (boot ID 2c4b85f9-13cd-487c-b208-75b22c4a8ea3); see previous-boot-journal-status.txt or shutdown-kernel-events.txt.

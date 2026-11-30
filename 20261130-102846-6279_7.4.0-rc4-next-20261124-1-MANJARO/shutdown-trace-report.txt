@@ -1,0 +1,71 @@
+NVIDIA 390.xx TRACE ANALYSIS — PYTHON ENGINE 4.0.1
+========================================================================
+Raw trace: shutdown-trace-raw.txt
+Raw bytes: 8731
+Raw SHA256: 7c3742e6e83c320c74e097656b76cdc0cf0b687fa71f071c2be07c04e3a9672d
+Parsed trace records: 92
+Unparsed non-comment lines: 0
+Capture markers: START=1 STOP=1
+Private workqueue: nvidia-390xx
+GPU IRQs: [62]
+GPU BDFs: ['0000:0e:00.0']
+
+[1] PRIVATE WORKQUEUE EVENT CORRELATION
+queue_events: 0
+execute_start_events: 0
+execute_end_events: 0
+completed_items: 0
+work_struct_addresses: 0
+balanced_addresses: 0
+mismatched_addresses: 0
+start_without_prior_queue: 0
+end_without_prior_start: 0
+queued_not_started: 0
+started_not_ended: 0
+callback_mismatches: 0
+Correlation status: NOT OBSERVED
+Details: shutdown-trace-report-workqueue-correlations.tsv
+Interpretation: no target queue lifecycle was captured; this is not evidence that the path is broken.
+
+[2] IRQ HANDLER TRACEPOINTS
+IRQ 62: entry=45 exit=45 NVIDIA-handler-entry=45 handled=40 IRQ_NONE=5
+IRQ_NONE is not automatically a driver error; correlate timing and device state.
+IRQ_NONE context: shutdown-trace-report-irq-none-context.txt
+
+[3] REAL NVIDIA/GVI FUNCTION ENTRIES (tracepoint payloads excluded)
+nv_gvi_kern_isr: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_bh: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_suspend: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_gvi_kern_resume: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_init: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_shutdown: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_schedule: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_complete: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_flush: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_workqueue_flush_private_queue: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+nvidia_wq_queue: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nvidia_wq_flush: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+os_execute_work_item: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+nv_shutdown_adapter: entries=0 selected=yes status=NOT OBSERVED (selected for tracing; no function-entry record)
+rm_gvi_isr: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+rm_gvi_bh: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+rm_shutdown_gvi_device: entries=0 selected=no status=NOT SELECTED / TRACEABILITY NOT ESTABLISHED
+
+GVI interpretation: symbol visibility or filter selection is not runtime execution evidence. A zero count means only NOT OBSERVED in this trace window.
+nv_workqueue_pending, nv_workqueue_accepting, NV_FLAG_GVI_STOPPING and NV_FLAG_GVI_IN_SUSPEND are private driver state and are not read by this userspace analyzer.
+nv_workqueue_complete may be inline/optimized and therefore lack a separate function-entry record.
+
+[4] GPU DEVICE POWER-MANAGEMENT CALLBACKS
+0000:0e:00.0: callback_start=0 callback_end=0 paired=0 unmatched_starts=0 orphan_ends=0 nonzero_error=0
+Power/device PM tracepoint records: 0
+
+[5] OUTPUT FILES
+Workqueue correlation: shutdown-trace-report-workqueue-correlations.tsv
+IRQ_NONE context: shutdown-trace-report-irq-none-context.txt
+Machine-readable JSON: shutdown-trace-report-analysis.json
+Correlated event timeline: shutdown-trace-report-timeline.csv
+
+[6] LIMITATIONS
+IRQ handler activity does not identify a GVI event source.
+This trace does not expose private driver counters/flags unless the driver explicitly instruments them.
+A userspace shutdown service does not capture later kernel device_shutdown(), firmware or final poweroff stages.

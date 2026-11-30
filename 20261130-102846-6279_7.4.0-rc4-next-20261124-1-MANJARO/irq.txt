@@ -1,0 +1,104 @@
+
+===== INITIAL — 2026-11-30T10:29:27+01:00 — epoch=1796030967 =====
+Kernel=7.4.0-rc4-next-20261124-1-MANJARO NVIDIA=390.157 BDFs=0000:0e:00.0 IRQs=62
+--- PCI 0000:0e:00.0 ---
+vendor=0x10de device=0x0dc4
+sysfs IRQ=62
+driver=/sys/bus/pci/drivers/nvidia
+MSI/MSI-X vectors: 62
+0e:00.0 VGA compatible controller: NVIDIA Corporation GF106 [GeForce GTS 450] (rev a1) (prog-if 00 [VGA controller])
+	Interrupts: pin B routed to IRQ 62, MSI(X) routed to IRQ 62
+	Capabilities: [68] MSI: Enable+ Count=1/1 Maskable- 64bit+
+	Kernel driver in use: nvidia
+--- IRQ 62 ---
+actions=nvidia
+chip_name=PCI-MSI-0000:0e:00.0
+name=edge
+type=edge
+per_cpu_count=0,0,0,0,14001,0,0,0,0,0,0,0
+/proc/interrupts=  62:          0          0          0          0      14001          0          0          0          0          0          0          0  PCI-MSI-0000:0e:00.0     0-edge      nvidia
+--- Loaded NVIDIA modules ---
+nvidia_drm 69632 1 - Live 0x0000000000000000 (POE)
+nvidia_uvm 2068480 0 - Live 0x0000000000000000 (POE)
+nvidia_modeset 1351680 8 nvidia_drm, Live 0x0000000000000000 (POE)
+nvidia 19914752 316 nvidia_uvm,nvidia_modeset, Live 0x0000000000000000 (POE)
+nvidia_wq 12288 1 nvidia, Live 0x0000000000000000 (OE)
+modinfo depends=ipmi_msghandler,nvidia-wq,video
+
+===== IMMEDIATE PRE-SUSPEND BASELINE — 2026-11-30T10:29:58+01:00 — epoch=1796030998 =====
+Kernel=7.4.0-rc4-next-20261124-1-MANJARO NVIDIA=390.157 BDFs=0000:0e:00.0 IRQs=62
+--- PCI 0000:0e:00.0 ---
+vendor=0x10de device=0x0dc4
+sysfs IRQ=62
+driver=/sys/bus/pci/drivers/nvidia
+MSI/MSI-X vectors: 62
+0e:00.0 VGA compatible controller: NVIDIA Corporation GF106 [GeForce GTS 450] (rev a1) (prog-if 00 [VGA controller])
+	Interrupts: pin B routed to IRQ 62, MSI(X) routed to IRQ 62
+	Capabilities: [68] MSI: Enable+ Count=1/1 Maskable- 64bit+
+	Kernel driver in use: nvidia
+--- IRQ 62 ---
+actions=nvidia
+chip_name=PCI-MSI-0000:0e:00.0
+name=edge
+type=edge
+per_cpu_count=0,0,0,0,15415,0,0,0,0,0,0,0
+/proc/interrupts=  62:          0          0          0          0      15416          0          0          0          0          0          0          0  PCI-MSI-0000:0e:00.0     0-edge      nvidia
+--- Loaded NVIDIA modules ---
+nvidia_drm 69632 1 - Live 0x0000000000000000 (POE)
+nvidia_uvm 2068480 0 - Live 0x0000000000000000 (POE)
+nvidia_modeset 1351680 8 nvidia_drm, Live 0x0000000000000000 (POE)
+nvidia 19914752 316 nvidia_uvm,nvidia_modeset, Live 0x0000000000000000 (POE)
+nvidia_wq 12288 1 nvidia, Live 0x0000000000000000 (OE)
+modinfo depends=ipmi_msghandler,nvidia-wq,video
+
+===== IMMEDIATE POST-RESUME SNAPSHOT — 2026-11-30T10:30:21+01:00 — epoch=1796031021 =====
+Kernel=7.4.0-rc4-next-20261124-1-MANJARO NVIDIA=390.157 BDFs=0000:0e:00.0 IRQs=62
+--- PCI 0000:0e:00.0 ---
+vendor=0x10de device=0x0dc4
+sysfs IRQ=62
+driver=/sys/bus/pci/drivers/nvidia
+MSI/MSI-X vectors: 62
+0e:00.0 VGA compatible controller: NVIDIA Corporation GF106 [GeForce GTS 450] (rev a1) (prog-if 00 [VGA controller])
+	Interrupts: pin B routed to IRQ 62, MSI(X) routed to IRQ 62
+	Capabilities: [68] MSI: Enable+ Count=1/1 Maskable- 64bit+
+	Kernel driver in use: nvidia
+--- IRQ 62 ---
+actions=nvidia
+chip_name=PCI-MSI-0000:0e:00.0
+name=edge
+type=edge
+per_cpu_count=232,0,0,0,16120,0,0,0,0,0,0,0
+/proc/interrupts=  62:        232          0          0          0      16120          0          0          0          0          0          0          0  PCI-MSI-0000:0e:00.0     0-edge      nvidia
+--- Loaded NVIDIA modules ---
+nvidia_drm 69632 1 - Live 0x0000000000000000 (POE)
+nvidia_uvm 2068480 0 - Live 0x0000000000000000 (POE)
+nvidia_modeset 1351680 8 nvidia_drm, Live 0x0000000000000000 (POE)
+nvidia 19914752 307 nvidia_uvm,nvidia_modeset, Live 0x0000000000000000 (POE)
+nvidia_wq 12288 1 nvidia, Live 0x0000000000000000 (OE)
+modinfo depends=ipmi_msghandler,nvidia-wq,video
+
+===== PRE-POWEROFF SNAPSHOT — 2026-11-30T10:30:47+01:00 — epoch=1796031047 =====
+Kernel=7.4.0-rc4-next-20261124-1-MANJARO NVIDIA=390.157 BDFs=0000:0e:00.0 IRQs=62
+--- PCI 0000:0e:00.0 ---
+vendor=0x10de device=0x0dc4
+sysfs IRQ=62
+driver=/sys/bus/pci/drivers/nvidia
+MSI/MSI-X vectors: 62
+0e:00.0 VGA compatible controller: NVIDIA Corporation GF106 [GeForce GTS 450] (rev a1) (prog-if 00 [VGA controller])
+	Interrupts: pin B routed to IRQ 62, MSI(X) routed to IRQ 62
+	Capabilities: [68] MSI: Enable+ Count=1/1 Maskable- 64bit+
+	Kernel driver in use: nvidia
+--- IRQ 62 ---
+actions=nvidia
+chip_name=PCI-MSI-0000:0e:00.0
+name=edge
+type=edge
+per_cpu_count=1922,0,0,0,16120,0,0,0,0,0,0,0
+/proc/interrupts=  62:       1922          0          0          0      16120          0          0          0          0          0          0          0  PCI-MSI-0000:0e:00.0     0-edge      nvidia
+--- Loaded NVIDIA modules ---
+nvidia_drm 69632 1 - Live 0x0000000000000000 (POE)
+nvidia_uvm 2068480 0 - Live 0x0000000000000000 (POE)
+nvidia_modeset 1351680 8 nvidia_drm, Live 0x0000000000000000 (POE)
+nvidia 19914752 307 nvidia_uvm,nvidia_modeset, Live 0x0000000000000000 (POE)
+nvidia_wq 12288 1 nvidia, Live 0x0000000000000000 (OE)
+modinfo depends=ipmi_msghandler,nvidia-wq,video

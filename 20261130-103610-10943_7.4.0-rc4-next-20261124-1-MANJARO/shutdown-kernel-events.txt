@@ -1,0 +1,15 @@
+Previous boot: d2110fca-e3ca-4cca-b371-4089a46612fa
+Previous boot kernel journal: NOT FOUND or unreadable in the persistent machine-id journal directory.
+Storage mode recorded before poweroff: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+
+Failed to parse boot descriptor 'd2110fca-e3ca-4cca-b371-4089a46612fa'
+Previous boot: d2110fca-e3ca-4cca-b371-4089a46612fa
+Storage mode recorded before poweroff: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Previous boot kernel journal: unavailable in persistent storage.
+Possible causes: storage was not persistent during that boot, the journal filesystem was unavailable/unwritable, or the boot ID was not retained.
+The pre-poweroff snapshot is separate and is not teardown evidence.
+Captured: 2026-11-30T10:38:41+01:00
+Boot ID: d2110fca-e3ca-4cca-b371-4089a46612fa
+This is a pre-poweroff userspace snapshot, NOT evidence of later kernel device_shutdown().
+
+-- No entries --

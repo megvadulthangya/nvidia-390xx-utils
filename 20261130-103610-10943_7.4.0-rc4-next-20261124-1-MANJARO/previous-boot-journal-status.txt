@@ -1,0 +1,4 @@
+Previous boot ID: d2110fca-e3ca-4cca-b371-4089a46612fa
+Status: UNAVAILABLE — journalctl could not read kernel entries for the previous boot.
+Recorded pre-poweroff mode: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Failed to parse boot descriptor 'd2110fca-e3ca-4cca-b371-4089a46612fa'

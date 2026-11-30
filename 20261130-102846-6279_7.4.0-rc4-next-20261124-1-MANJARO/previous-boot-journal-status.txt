@@ -1,0 +1,4 @@
+Previous boot ID: 2c4b85f9-13cd-487c-b208-75b22c4a8ea3
+Status: UNAVAILABLE — journalctl could not read kernel entries for the previous boot.
+Recorded pre-poweroff mode: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Failed to parse boot descriptor '2c4b85f9-13cd-487c-b208-75b22c4a8ea3'

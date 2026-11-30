@@ -1,0 +1,60 @@
+NVIDIA 390.xx IRQ/GVI/dedicated-workqueue diagnostic
+Script version: 4.0.1
+Run ID: 20261130-103610-10943
+Started: 2026-11-30T10:36:24+01:00
+Label: glmark2
+OS: Manjaro Linux (manjaro)
+Kernel: 7.4.0-rc4-next-20261124-1-MANJARO
+Boot ID: d2110fca-e3ca-4cca-b371-4089a46612fa
+NVIDIA version: 390.157
+GPU BDF(s): 0000:0e:00.0
+GPU IRQ(s): 62
+nvidia_wq loaded: yes
+nvidia hard dependency: ipmi_msghandler,nvidia-wq,video
+Dedicated workqueue from supplied patch: nvidia-390xx
+Workqueue callbacks from supplied patch: os_execute_work_item nv_gvi_kern_bh
+Power states: freeze standby mem disk
+mem_sleep: [s2idle] shallow
+
+Interpretation constraints:
+  IRQ counters are activity counters; they do not prove a specific handler executed.
+  Candidate/available/selected events are not runtime observations.
+  NV_FLAG_GVI_STOPPING is private driver state and cannot be read directly from userspace.
+  Only events/functions found in the decoded trace are runtime observations.
+  Current detected GPU IRQ mode must be read from irq.txt; MSI/single-handler is not a shared-IRQ test.
+  The shutdown service records systemd pre-kernel shutdown; it cannot claim to capture later kernel device_shutdown().
+  Persistent journald mode is verified by a unique marker read back from /var/log/journal.
+  Previous-boot kernel journal is recovered separately as a compressed full log when available.
+  No NVIDIA driver/module is unloaded by this script.
+Journal persistence: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Suspend mode selected: shallow
+Original mem_sleep: s2idle
+mem_sleep restored: s2idle
+Suspend: PASS: kernel journal contains both PM entry and PM exit
+Trace: captured, stopped, read back; START/STOP markers verified
+Trace analysis: PASS: Python trace analysis and machine-readable outputs generated
+Trace preflight: PASS: isolated trace instance started, wrote markers, stopped, and was read back (386082 bytes)
+
+===== POST-SUSPEND STATE — 2026-11-30T10:37:16+01:00 =====
+NVIDIA=390.157
+nvidia_wq=yes
+depends=ipmi_msghandler,nvidia-wq,video
+Shutdown test armed at: 2026-11-30T10:38:42+01:00
+Shutdown journal mode: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Shutdown trace status: ARMED: private tracefs instance active; ExecStop will save under /var/log before shutdown.target
+Shutdown trace storage: /var/log/nvidia390-shutdown/20261130-103610-10943
+Capture scope: systemd services until this unit is stopped before shutdown.target.
+Not captured by this userspace recorder: later kernel device_shutdown(), driver PCI shutdown callback, firmware and final poweroff instruction.
+Poweroff request issued; recovery pending on next boot.
+
+===== FINAL STATUS — 2026-11-30T10:38:42+01:00 =====
+Suspend: PASS: kernel journal contains both PM entry and PM exit
+Trace preflight: PASS: isolated trace instance started, wrote markers, stopped, and was read back (386082 bytes)
+Trace: captured, stopped, read back; START/STOP markers verified
+Trace analysis: PASS: Python trace analysis and machine-readable outputs generated
+Journal persistence: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Shutdown: poweroff requested; recovery pending after next boot
+Shutdown journal mode: LIMITED: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Shared IRQ validation: NOT PERFORMED unless multiple handlers on the same line are explicitly shown in irq.txt.
+Kernel device_shutdown/firmware path: NOT CLAIMED by this userspace tracing method.
+Shutdown trace recovery: PASS (raw trace identity/markers/SHA256); analysis: PASS: shutdown trace analyzed by embedded Python engine

@@ -1,0 +1,46 @@
+GVI / NVIDIA workqueue discovery — 2026-11-30T10:36:34+01:00
+Kernel: 7.4.0-rc4-next-20261124-1-MANJARO
+NVIDIA version: 390.157
+GPU BDF(s): 0000:0e:00.0
+
+Legend: ftrace availability and kallsyms visibility are inventories, not runtime execution evidence.
+A symbol being present does NOT prove that GVI initialized or that the GPU has an active GVI event source.
+
+----- Driver symbols -----
+nv_gvi_kern_isr                      ftrace_available=yes kallsyms=visible
+nv_gvi_kern_bh                       ftrace_available=yes kallsyms=visible
+nv_gvi_kern_suspend                  ftrace_available=yes kallsyms=visible
+nv_gvi_kern_resume                   ftrace_available=yes kallsyms=visible
+rm_gvi_isr                           ftrace_available=no  kallsyms=visible
+rm_gvi_bh                            ftrace_available=no  kallsyms=visible
+rm_shutdown_gvi_device               ftrace_available=no  kallsyms=visible
+nv_shutdown_adapter                  ftrace_available=yes kallsyms=visible
+nv_workqueue_init                    ftrace_available=yes kallsyms=visible
+nv_workqueue_shutdown                ftrace_available=yes kallsyms=visible
+nv_workqueue_schedule                ftrace_available=yes kallsyms=visible
+nv_workqueue_complete                ftrace_available=yes kallsyms=visible
+nv_workqueue_flush                   ftrace_available=yes kallsyms=visible
+nv_workqueue_flush_private_queue     ftrace_available=no  kallsyms=not visible (restricted, absent, or kallsyms unavailable)
+nvidia_wq_queue                      ftrace_available=yes kallsyms=visible
+nvidia_wq_flush                      ftrace_available=yes kallsyms=visible
+os_execute_work_item                 ftrace_available=yes kallsyms=visible
+nv_workqueue_pending                 ftrace_available=no  kallsyms=not visible (restricted, absent, or kallsyms unavailable)
+nv_workqueue_accepting               ftrace_available=no  kallsyms=not visible (restricted, absent, or kallsyms unavailable)
+
+----- NVIDIA procfs GPU information -----
+### /proc/driver/nvidia/gpus/0000:0e:00.0/information
+Model: 		 GeForce GTS 450
+IRQ:   		 62
+GPU UUID: 	 GPU-4c09c877-4f3b-2f1a-5dd6-6ea88efb04bc
+Video BIOS: 	 70.06.13.00.01
+Bus Type: 	 PCIe
+DMA Size: 	 40 bits
+DMA Mask: 	 0xffffffffff
+Bus Location: 	 0000:0e:00.0
+Device Minor: 	 0
+
+----- What userspace cannot inspect -----
+nv_workqueue_pending and nv_workqueue_accepting are private driver state. This script does not read or dereference kernel memory.
+NV_FLAG_GVI_STOPPING and NV_FLAG_GVI_IN_SUSPEND are private driver flags; their runtime values are not exported through this interface.
+A zero ISR/BH count means NOT OBSERVED during this capture, not necessarily GVI unavailable or defective.
+For proof of pending-counter transitions or STOPPING ordering, the driver patch needs explicit low-overhead trace instrumentation.

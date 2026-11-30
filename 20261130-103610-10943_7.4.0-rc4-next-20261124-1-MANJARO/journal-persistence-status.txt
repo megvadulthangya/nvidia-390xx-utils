@@ -1,0 +1,16 @@
+Collected: 2026-11-30T10:40:23+01:00
+Boot ID: 6dfbd8a1-8b68-4085-8ee3-c5503169bc98
+Machine ID: 2c6ac61077e4478581a17cbfc0cc8a20
+Effective Storage: persistent
+Persistent directory: /var/log/journal/2c6ac61077e4478581a17cbfc0cc8a20
+Backing mount: /var/log btrfs /dev/sda1[/@log] rw,relatime,compress=zstd:1,ssd,discard=async,space_cache=v2,subvolid=259,subvol=/@log
+Persistence verification: FAIL: marker/kernel entry could not be read back from /var/log/journal for this boot or backing mount is not persistent
+Persistent verified: 0
+Flush: PASS
+Sync: PASS
+Config changed by this suite: 0
+Drop-in: /etc/systemd/journald.conf.d/99-nvidia390-test-persistent.conf
+systemd-journald.service: active
+systemd-journal-flush.service: active
+Marker: NVIDIA390-JOURNAL-PERSISTENCE-6dfbd8a1-8b68-4085-8ee3-c5503169bc98-20261130-104015-5259
+Sync interval: systemd default retained; explicit --flush/--sync is run before poweroff.

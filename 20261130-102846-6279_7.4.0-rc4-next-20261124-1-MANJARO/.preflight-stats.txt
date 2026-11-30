@@ -1,0 +1,113 @@
+Captured: 2026-11-30T10:29:51+01:00
+Instance: /sys/kernel/tracing/instances/n390_1000_6279_21297
+tracing_on after stop: 0
+buffer_size_kb: 4099
+buffer_total_size_kb: 49188
+--- cpu0 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.673166
+dropped events: 0
+read events: 0
+--- cpu1 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.674556
+dropped events: 0
+read events: 0
+--- cpu10 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 72
+oldest event ts:   179.223691
+now ts:   179.675922
+dropped events: 0
+read events: 0
+--- cpu11 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 68
+oldest event ts:   179.658286
+now ts:   179.677322
+dropped events: 0
+read events: 0
+--- cpu2 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.679017
+dropped events: 0
+read events: 0
+--- cpu3 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.680416
+dropped events: 0
+read events: 0
+--- cpu4 ---
+entries: 16
+overrun: 0
+commit overrun: 0
+bytes: 496
+oldest event ts:   179.611734
+now ts:   179.681755
+dropped events: 0
+read events: 0
+--- cpu5 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.683179
+dropped events: 0
+read events: 0
+--- cpu6 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.684549
+dropped events: 0
+read events: 0
+--- cpu7 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.685963
+dropped events: 0
+read events: 0
+--- cpu8 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.687351
+dropped events: 0
+read events: 0
+--- cpu9 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   179.688749
+dropped events: 0
+read events: 0

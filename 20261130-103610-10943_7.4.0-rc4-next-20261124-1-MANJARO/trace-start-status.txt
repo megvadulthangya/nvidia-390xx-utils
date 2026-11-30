@@ -1,0 +1,27 @@
+EVENT_ENABLED irq:irq_handler_entry :: irq == 62
+EVENT_ENABLED irq:irq_handler_exit :: irq == 62
+EVENT_ENABLED workqueue:workqueue_queue_work :: function == 0xffffffffc0c0e660 || function == 0xffffffffc0c08c70
+EVENT_ENABLED workqueue:workqueue_execute_start :: function == 0xffffffffc0c0e660 || function == 0xffffffffc0c08c70
+EVENT_ENABLED workqueue:workqueue_execute_end :: function == 0xffffffffc0c0e660 || function == 0xffffffffc0c08c70
+EVENT_ENABLED power:suspend_resume
+EVENT_ENABLED power:device_pm_callback_start
+EVENT_ENABLED power:device_pm_callback_end
+FUNCTION_GRAPH_FILTER_REJECTED; trying function tracer fallback.
+FUNCTION_SELECTED nv_gvi_kern_isr
+FUNCTION_SELECTED nv_gvi_kern_bh
+FUNCTION_SELECTED nv_gvi_kern_suspend
+FUNCTION_SELECTED nv_gvi_kern_resume
+FUNCTION_SELECTED nv_workqueue_init
+FUNCTION_SELECTED nv_workqueue_shutdown
+FUNCTION_SELECTED nv_workqueue_schedule
+FUNCTION_SELECTED nv_workqueue_complete
+FUNCTION_SELECTED nv_workqueue_flush
+FUNCTION_SELECTED nvidia_wq_queue
+FUNCTION_SELECTED nvidia_wq_flush
+FUNCTION_SELECTED os_execute_work_item
+FUNCTION_SELECTED nv_shutdown_adapter
+INSTANCE=/sys/kernel/tracing/instances/n390_1000_10943_402
+TRACING_ON=1
+EVENTS_ENABLED=8
+FUNCTIONS_SELECTED=13
+FUNCTION_MODE=function

@@ -1,0 +1,17 @@
+GPU IRQ per-CPU counter delta (activity only; not handler/GVI proof)
+Before: 2026-11-30T10:36:54+01:00
+After:  2026-11-30T10:37:16+01:00
+Elapsed seconds: 22
+IRQ      CPU      BEFORE         AFTER          DELTA         
+62       CPU0     0              10819          10819         
+62       CPU1     0              0              0             
+62       CPU2     0              0              0             
+62       CPU3     0              0              0             
+62       CPU4     264354         311122         46768         
+62       CPU5     0              0              0             
+62       CPU6     0              0              0             
+62       CPU7     0              0              0             
+62       CPU8     0              0              0             
+62       CPU9     0              0              0             
+62       CPU10    0              0              0             
+62       CPU11    0              0              0             
