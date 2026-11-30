@@ -1,0 +1,151 @@
+Captured: 2026-11-30T11:30:29+01:00
+Instance: /sys/kernel/tracing/instances/n390_1000_5063_13148
+tracing_on after stop: 0
+buffer_size_kb: 4099
+buffer_total_size_kb: 49188
+--- cpu0 ---
+entries: 1173
+overrun: 0
+commit overrun: 0
+bytes: 32688
+oldest event ts:   148.412803
+now ts:   158.245144
+dropped events: 0
+read events: 0
+--- cpu1 ---
+entries: 120
+overrun: 0
+commit overrun: 0
+bytes: 7036
+oldest event ts:   148.412811
+now ts:   158.246548
+dropped events: 0
+read events: 0
+--- cpu10 ---
+entries: 61
+overrun: 0
+commit overrun: 0
+bytes: 3520
+oldest event ts:   148.412807
+now ts:   158.247920
+dropped events: 0
+read events: 0
+--- cpu11 ---
+entries: 2032
+overrun: 0
+commit overrun: 0
+bytes: 101856
+oldest event ts:   147.949751
+now ts:   158.249284
+dropped events: 0
+read events: 0
+--- cpu2 ---
+entries: 74
+overrun: 0
+commit overrun: 0
+bytes: 4364
+oldest event ts:   142.828007
+now ts:   158.250638
+dropped events: 0
+read events: 0
+--- cpu3 ---
+entries: 131
+overrun: 0
+commit overrun: 0
+bytes: 6884
+oldest event ts:   148.412797
+now ts:   158.251992
+dropped events: 0
+read events: 0
+--- cpu4 ---
+entries: 45655
+overrun: 0
+commit overrun: 0
+bytes: 1098968
+oldest event ts:   142.825768
+now ts:   158.253314
+dropped events: 0
+read events: 0
+--- cpu5 ---
+entries: 85
+overrun: 0
+commit overrun: 0
+bytes: 4836
+oldest event ts:   148.412810
+now ts:   158.254700
+dropped events: 0
+read events: 0
+--- cpu6 ---
+entries: 61
+overrun: 0
+commit overrun: 0
+bytes: 3492
+oldest event ts:   148.412800
+now ts:   158.256103
+dropped events: 0
+read events: 0
+--- cpu7 ---
+entries: 86
+overrun: 0
+commit overrun: 0
+bytes: 4568
+oldest event ts:   148.412809
+now ts:   158.257443
+dropped events: 0
+read events: 0
+--- cpu8 ---
+entries: 1993
+overrun: 0
+commit overrun: 0
+bytes: 100208
+oldest event ts:   148.412806
+now ts:   158.258833
+dropped events: 0
+read events: 0
+--- cpu9 ---
+entries: 123
+overrun: 0
+commit overrun: 0
+bytes: 7036
+oldest event ts:   148.412797
+now ts:   158.260237
+dropped events: 0
+read events: 0
+
+----- Lost/overrun summary -----
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0
+overrun: 0
+commit overrun: 0
+dropped events: 0

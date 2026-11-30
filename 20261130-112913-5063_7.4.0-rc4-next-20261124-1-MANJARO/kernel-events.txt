@@ -1,0 +1,8 @@
+
+===== SUSPEND WINDOW — 2026-11-30T11:30:31+01:00 =====
+2026-11-30T11:30:19.149251+01:00 test-tobefilledbyoem kernel: PM: suspend entry (shallow)
+2026-11-30T11:30:28.361903+01:00 test-tobefilledbyoem kernel: ACPI: PM: Preparing to enter system sleep state S1
+2026-11-30T11:30:28.361984+01:00 test-tobefilledbyoem kernel: ACPI: PM: Saving platform NVS memory
+2026-11-30T11:30:28.362949+01:00 test-tobefilledbyoem kernel: ACPI: PM: Restoring platform NVS memory
+2026-11-30T11:30:28.364686+01:00 test-tobefilledbyoem kernel: ACPI: PM: Waking up from system sleep state S1
+2026-11-30T11:30:28.372982+01:00 test-tobefilledbyoem kernel: PM: suspend exit

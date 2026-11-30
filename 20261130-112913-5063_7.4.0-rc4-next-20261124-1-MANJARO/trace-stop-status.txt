@@ -1,0 +1,6 @@
+bash: sor: 26: /sys/kernel/tracing/instances/n390_1000_5063_13148/set_graph_function: A művelet nem támogatott
+TRACE_STOPPED
+START_MARKER=yes
+STOP_MARKER=yes
+RAW_BYTES=4678184
+RAW_SHA256=8d4777b22f5417720bb5e4367444b73465ea75fcbe817f31553b794fad67fb1b

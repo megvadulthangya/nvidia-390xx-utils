@@ -1,0 +1,5 @@
+Captured: 2026-11-30T11:30:54+01:00
+Boot ID: 2ff2657d-0df2-4483-9f50-edf84e061bde
+This is a pre-poweroff userspace snapshot, NOT evidence of later kernel device_shutdown().
+
+-- No entries --

@@ -1,0 +1,7 @@
+Previous boot ID: 2ff2657d-0df2-4483-9f50-edf84e061bde
+Source: /var/log/journal/2c6ac61077e4478581a17cbfc0cc8a20
+Full kernel journal: previous-boot-kernel-journal.log.gz
+Uncompressed kernel journal lines: 1325
+Compressed bytes: 26880
+SHA256: 8ab152a88b1ecdaf2dcb4d032610972b622df669dd8f8f63c508a46ebd2034a3
+The compressed file contains the complete kernel journal for the previous boot; shutdown-kernel-events.txt is a filtered convenience extract.

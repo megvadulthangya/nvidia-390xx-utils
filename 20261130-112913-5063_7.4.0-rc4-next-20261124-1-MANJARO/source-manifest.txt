@@ -1,0 +1,11 @@
+script=nvidia390-irq-gvi-test-v4.0.3.sh
+script_sha256=fba4fad1b87fbe0866bbe7a24ad58bdc281f19576228f366a1bc807d6a26e3f9
+run_id=20261130-112913-5063
+kernel=7.4.0-rc4-next-20261124-1-MANJARO
+boot_id=2ff2657d-0df2-4483-9f50-edf84e061bde
+uid=1000 gid=1000
+workqueue_name=nvidia-390xx
+workqueue_callbacks=os_execute_work_item nv_gvi_kern_bh
+trace_parser=4.0.3-embedded-python-event-correlator
+analysis_engine=Python standard library; embedded in this single Bash launcher; v4.0.3
+evidence_policy=tracepoint events and ftrace function entries are counted separately

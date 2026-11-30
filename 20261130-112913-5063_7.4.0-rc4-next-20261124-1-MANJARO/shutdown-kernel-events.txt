@@ -1,0 +1,28 @@
+2026-11-30T11:27:58.672666+01:00 test-tobefilledbyoem kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+2026-11-30T11:27:58.672872+01:00 test-tobefilledbyoem kernel: ACPI: PM: Registering ACPI NVS region [mem 0xcfea0000-0xcfecffff] (196608 bytes)
+2026-11-30T11:27:58.673663+01:00 test-tobefilledbyoem kernel: ACPI: PM: (supports S0 S1 S4 S5)
+2026-11-30T11:27:58.855195+01:00 test-tobefilledbyoem kernel: ACPI Warning: SystemIO range 0x0000000000000828-0x000000000000082F conflicts with OpRegion 0x0000000000000800-0x000000000000084F (\PMRG) (20260408/utaddress-204)
+2026-11-30T11:27:58.855243+01:00 test-tobefilledbyoem kernel: ACPI Warning: SystemIO range 0x0000000000000500-0x000000000000052F conflicts with OpRegion 0x0000000000000500-0x000000000000052F (\GPR2) (20260408/utaddress-204)
+2026-11-30T11:27:58.861056+01:00 test-tobefilledbyoem kernel: nvidia_wq: loading out-of-tree module taints kernel.
+2026-11-30T11:27:58.861076+01:00 test-tobefilledbyoem kernel: nvidia_wq: module verification failed: signature and/or required key missing - tainting kernel
+2026-11-30T11:27:58.879030+01:00 test-tobefilledbyoem kernel: nvidia: module license 'NVIDIA' taints kernel.
+2026-11-30T11:27:58.879109+01:00 test-tobefilledbyoem kernel: nvidia: module license taints kernel.
+2026-11-30T11:27:59.375996+01:00 test-tobefilledbyoem kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 240
+2026-11-30T11:27:59.376995+01:00 test-tobefilledbyoem kernel: nvidia 0000:0e:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+2026-11-30T11:27:59.377450+01:00 test-tobefilledbyoem kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  390.157  Wed Oct 12 09:19:07 UTC 2022 (using threaded interrupts)
+2026-11-30T11:27:59.436031+01:00 test-tobefilledbyoem kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  390.157  Wed Oct 12 09:15:25 UTC 2022
+2026-11-30T11:27:59.541997+01:00 test-tobefilledbyoem kernel: nvidia-uvm: Loaded the UVM driver in 8 mode, major device number 239
+2026-11-30T11:27:59.544990+01:00 test-tobefilledbyoem kernel: [drm] [nvidia-drm] [GPU ID 0x00000e00] Loading driver
+2026-11-30T11:28:00.114711+01:00 test-tobefilledbyoem kernel: caller _nv001015rm+0x1bf/0x1f0 [nvidia] mapping multiple BARs
+2026-11-30T11:28:00.119938+01:00 test-tobefilledbyoem kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:03.0/0000:0e:00.1/sound/card1/input15
+2026-11-30T11:28:00.120203+01:00 test-tobefilledbyoem kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:03.0/0000:0e:00.1/sound/card1/input16
+2026-11-30T11:28:00.120396+01:00 test-tobefilledbyoem kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:03.0/0000:0e:00.1/sound/card1/input17
+2026-11-30T11:28:00.120615+01:00 test-tobefilledbyoem kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:03.0/0000:0e:00.1/sound/card1/input18
+2026-11-30T11:28:00.264189+01:00 test-tobefilledbyoem kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:0e:00.0 on minor 0
+2026-11-30T11:29:25.696178+01:00 test-tobefilledbyoem kernel: clocksource: Watchdog remote CPU 5 read timed out
+2026-11-30T11:30:19.149251+01:00 test-tobefilledbyoem kernel: PM: suspend entry (shallow)
+2026-11-30T11:30:28.361903+01:00 test-tobefilledbyoem kernel: ACPI: PM: Preparing to enter system sleep state S1
+2026-11-30T11:30:28.361984+01:00 test-tobefilledbyoem kernel: ACPI: PM: Saving platform NVS memory
+2026-11-30T11:30:28.362949+01:00 test-tobefilledbyoem kernel: ACPI: PM: Restoring platform NVS memory
+2026-11-30T11:30:28.364686+01:00 test-tobefilledbyoem kernel: ACPI: PM: Waking up from system sleep state S1
+2026-11-30T11:30:28.372982+01:00 test-tobefilledbyoem kernel: PM: suspend exit

@@ -1,0 +1,113 @@
+Captured: 2026-11-30T11:29:52+01:00
+Instance: /sys/kernel/tracing/instances/n390_1000_5063_21193
+tracing_on after stop: 0
+buffer_size_kb: 4099
+buffer_total_size_kb: 49188
+--- cpu0 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.597868
+dropped events: 0
+read events: 0
+--- cpu1 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.599193
+dropped events: 0
+read events: 0
+--- cpu10 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.600547
+dropped events: 0
+read events: 0
+--- cpu11 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.601896
+dropped events: 0
+read events: 0
+--- cpu2 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.603227
+dropped events: 0
+read events: 0
+--- cpu3 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.604592
+dropped events: 0
+read events: 0
+--- cpu4 ---
+entries: 4400
+overrun: 0
+commit overrun: 0
+bytes: 105712
+oldest event ts:   121.128457
+now ts:   121.605961
+dropped events: 0
+read events: 0
+--- cpu5 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 68
+oldest event ts:   121.569543
+now ts:   121.607278
+dropped events: 0
+read events: 0
+--- cpu6 ---
+entries: 1
+overrun: 0
+commit overrun: 0
+bytes: 72
+oldest event ts:   121.131435
+now ts:   121.608658
+dropped events: 0
+read events: 0
+--- cpu7 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.610079
+dropped events: 0
+read events: 0
+--- cpu8 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.611460
+dropped events: 0
+read events: 0
+--- cpu9 ---
+entries: 0
+overrun: 0
+commit overrun: 0
+bytes: 0
+oldest event ts:     0.000000
+now ts:   121.612859
+dropped events: 0
+read events: 0

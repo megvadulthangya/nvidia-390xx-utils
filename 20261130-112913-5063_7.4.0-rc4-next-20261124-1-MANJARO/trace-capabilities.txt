@@ -1,0 +1,96 @@
+Tracefs: /sys/kernel/tracing
+Trace-cmd: /usr/bin/trace-cmd
+Driver source basis: 390-workqueue-tracking.patch
+Dedicated workqueue name: nvidia-390xx
+Expected callback functions: os_execute_work_item nv_gvi_kern_bh
+
+----- Tracepoint availability -----
+irq:irq_handler_entry: AVAILABLE
+irq:irq_handler_exit: AVAILABLE
+workqueue:workqueue_queue_work: AVAILABLE
+workqueue:workqueue_execute_start: AVAILABLE
+workqueue:workqueue_execute_end: AVAILABLE
+power:suspend_resume: AVAILABLE
+power:device_pm_callback_start: AVAILABLE
+power:device_pm_callback_end: AVAILABLE
+
+----- Candidate NVIDIA/GVI/workqueue functions -----
+nv_gvi_kern_isr: AVAILABLE and selected
+nv_gvi_kern_bh: AVAILABLE and selected
+nv_gvi_kern_suspend: AVAILABLE and selected
+nv_gvi_kern_resume: AVAILABLE and selected
+rm_gvi_isr: NOT AVAILABLE for ftrace
+rm_gvi_bh: NOT AVAILABLE for ftrace
+rm_shutdown_gvi_device: NOT AVAILABLE for ftrace
+nv_workqueue_init: AVAILABLE and selected
+nv_workqueue_shutdown: AVAILABLE and selected
+nv_workqueue_schedule: AVAILABLE and selected
+nv_workqueue_complete: AVAILABLE and selected
+nv_workqueue_flush: AVAILABLE and selected
+nv_workqueue_flush_private_queue: NOT AVAILABLE for ftrace
+nvidia_wq_queue: AVAILABLE and selected
+nvidia_wq_flush: AVAILABLE and selected
+nvidia_wq_module_init: NOT AVAILABLE for ftrace
+nvidia_wq_module_exit: NOT AVAILABLE for ftrace
+os_execute_work_item: AVAILABLE and selected
+nv_shutdown_adapter: AVAILABLE and selected
+
+function_graph available: yes
+function available: no
+function tracer mode selected: function_graph
+
+----- IRQ event field/filter checks -----
+irq:irq_handler_entry: SELECTED with irq == 62
+irq:irq_handler_exit: SELECTED with irq == 62
+os_execute_work_item kallsyms address: 0xffffffffc0a0e660
+nv_gvi_kern_bh kallsyms address: 0xffffffffc0a08c70
+
+----- Dedicated NVIDIA workqueue event filters -----
+workqueue_queue_work: SELECTED by exact callback function pointer(s) for os_execute_work_item/nv_gvi_kern_bh.
+workqueue:workqueue_execute_start: SELECTED with function pointer filter for NVIDIA callbacks
+workqueue:workqueue_execute_end: SELECTED with function pointer filter for NVIDIA callbacks
+
+----- Power events -----
+power:suspend_resume: SELECTED (unfiltered; low-volume lifecycle event)
+power:device_pm_callback_start: SELECTED (unfiltered; low-volume lifecycle event)
+power:device_pm_callback_end: SELECTED (unfiltered; low-volume lifecycle event)
+
+----- Final configuration counts -----
+Events selected: 8
+NVIDIA functions selected: 13
+Function tracer mode: function_graph
+Note: SELECTED means configuration will be attempted; OBSERVED is determined only from trace output.
+EVENT_ENABLED irq:irq_handler_entry :: irq == 62
+EVENT_ENABLED irq:irq_handler_exit :: irq == 62
+EVENT_ENABLED workqueue:workqueue_queue_work :: function == 0xffffffffc0a0e660 || function == 0xffffffffc0a08c70
+EVENT_ENABLED workqueue:workqueue_execute_start :: function == 0xffffffffc0a0e660 || function == 0xffffffffc0a08c70
+EVENT_ENABLED workqueue:workqueue_execute_end :: function == 0xffffffffc0a0e660 || function == 0xffffffffc0a08c70
+EVENT_ENABLED power:suspend_resume
+EVENT_ENABLED power:device_pm_callback_start
+EVENT_ENABLED power:device_pm_callback_end
+FUNCTION_GRAPH_FILTER_REJECTED; trying function tracer fallback.
+FUNCTION_SELECTED nv_gvi_kern_isr
+FUNCTION_SELECTED nv_gvi_kern_bh
+FUNCTION_SELECTED nv_gvi_kern_suspend
+FUNCTION_SELECTED nv_gvi_kern_resume
+FUNCTION_SELECTED nv_workqueue_init
+FUNCTION_SELECTED nv_workqueue_shutdown
+FUNCTION_SELECTED nv_workqueue_schedule
+FUNCTION_SELECTED nv_workqueue_complete
+FUNCTION_SELECTED nv_workqueue_flush
+FUNCTION_SELECTED nvidia_wq_queue
+FUNCTION_SELECTED nvidia_wq_flush
+FUNCTION_SELECTED os_execute_work_item
+FUNCTION_SELECTED nv_shutdown_adapter
+INSTANCE=/sys/kernel/tracing/instances/n390_1000_5063_21193
+TRACING_ON=1
+EVENTS_ENABLED=8
+FUNCTIONS_SELECTED=13
+FUNCTION_MODE=function
+bash: sor: 26: /sys/kernel/tracing/instances/n390_1000_5063_21193/set_graph_function: A művelet nem támogatott
+TRACE_STOPPED
+START_MARKER=yes
+STOP_MARKER=yes
+RAW_BYTES=390870
+RAW_SHA256=fd9fdc608777a016fb209981fc62950a817a14f618d4fb3ae23fe91219cac6aa
+PASS: isolated trace instance started, wrote markers, stopped, and was read back (390870 bytes)

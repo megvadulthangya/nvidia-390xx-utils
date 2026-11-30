@@ -1,0 +1,202 @@
+{
+  "analyzer_version": "4.0.3",
+  "functions": {
+    "nv_gvi_kern_bh": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_gvi_kern_isr": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_gvi_kern_resume": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_gvi_kern_suspend": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_shutdown_adapter": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_workqueue_complete": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_workqueue_flush": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_workqueue_flush_private_queue": {
+      "entries": 0,
+      "samples": [],
+      "selected": false,
+      "status": "NOT SELECTED / TRACEABILITY NOT ESTABLISHED"
+    },
+    "nv_workqueue_init": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nv_workqueue_schedule": {
+      "entries": 2,
+      "samples": [
+        "   irq/62-nvidia-519     [000] .....   183.200272: nv_workqueue_schedule <-os_queue_work_item",
+        "   irq/62-nvidia-519     [000] .....   183.200295: nv_workqueue_schedule <-os_queue_work_item"
+      ],
+      "selected": true,
+      "status": "OBSERVED"
+    },
+    "nv_workqueue_shutdown": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nvidia_wq_flush": {
+      "entries": 0,
+      "samples": [],
+      "selected": true,
+      "status": "NOT OBSERVED (selected for tracing; no function-entry record)"
+    },
+    "nvidia_wq_queue": {
+      "entries": 2,
+      "samples": [
+        "   irq/62-nvidia-519     [000] d..1.   183.200273: nvidia_wq_queue <-nv_workqueue_schedule",
+        "   irq/62-nvidia-519     [000] d..1.   183.200296: nvidia_wq_queue <-nv_workqueue_schedule"
+      ],
+      "selected": true,
+      "status": "OBSERVED"
+    },
+    "os_execute_work_item": {
+      "entries": 2,
+      "samples": [
+        "     kworker/0:2-510     [000] .....   183.200376: os_execute_work_item <-process_one_work",
+        "     kworker/0:2-510     [000] .....   183.200399: os_execute_work_item <-process_one_work"
+      ],
+      "selected": true,
+      "status": "OBSERVED"
+    },
+    "rm_gvi_bh": {
+      "entries": 0,
+      "samples": [],
+      "selected": false,
+      "status": "NOT SELECTED / TRACEABILITY NOT ESTABLISHED"
+    },
+    "rm_gvi_isr": {
+      "entries": 0,
+      "samples": [],
+      "selected": false,
+      "status": "NOT SELECTED / TRACEABILITY NOT ESTABLISHED"
+    },
+    "rm_shutdown_gvi_device": {
+      "entries": 0,
+      "samples": [],
+      "selected": false,
+      "status": "NOT SELECTED / TRACEABILITY NOT ESTABLISHED"
+    }
+  },
+  "gpu_devices_pm": {
+    "0000:0e:00.0": {
+      "callback_end": 0,
+      "callback_start": 0,
+      "nonzero_error": 0,
+      "orphan_ends": 0,
+      "paired_callbacks": 0,
+      "phases": {},
+      "unmatched_starts": 0
+    }
+  },
+  "irqs": {
+    "62": {
+      "entry": 4977,
+      "exit": 4977,
+      "handled": 4956,
+      "irq_none": 21,
+      "nvidia_handler_entry": 4977
+    }
+  },
+  "markers": {
+    "start": 1,
+    "stop": 1
+  },
+  "parsed_records": 9968,
+  "power_records": [],
+  "queue_name": "nvidia-390xx",
+  "raw_bytes": 883225,
+  "raw_file": "shutdown-trace-raw.txt",
+  "raw_sha256": "0835f9ed1eb231deb92cbbdb1c94b91031072791ac3973967fca6882d337001a",
+  "unparsed_noncomment_lines": 0,
+  "workqueue": {
+    "addresses": [
+      {
+        "completed": 1,
+        "ends": 1,
+        "fn_mismatch": 0,
+        "ptr": "000000006c68e9db",
+        "queued": 1,
+        "starts": 1,
+        "status": "BALANCED"
+      },
+      {
+        "completed": 1,
+        "ends": 1,
+        "fn_mismatch": 0,
+        "ptr": "000000007b79e296",
+        "queued": 1,
+        "starts": 1,
+        "status": "BALANCED"
+      }
+    ],
+    "balanced_addresses": 2,
+    "callback_mismatches": 0,
+    "completed_items": 2,
+    "cycles": [
+      {
+        "callback": "os_execute_work_item",
+        "duration_ms": 0.023,
+        "end_ts": 183.200398,
+        "ptr": "000000007b79e296",
+        "queue_ts": 183.200275,
+        "start_ts": 183.200375,
+        "status": "COMPLETE"
+      },
+      {
+        "callback": "os_execute_work_item",
+        "duration_ms": 0.015,
+        "end_ts": 183.200414,
+        "ptr": "000000006c68e9db",
+        "queue_ts": 183.200296,
+        "start_ts": 183.200399,
+        "status": "COMPLETE"
+      }
+    ],
+    "end_without_prior_start": 0,
+    "execute_end_events": 2,
+    "execute_start_events": 2,
+    "mismatched_addresses": 0,
+    "queue_events": 2,
+    "queued_not_started": 0,
+    "start_without_prior_queue": 0,
+    "started_not_ended": 0,
+    "status": "PASS",
+    "work_struct_addresses": 2
+  }
+}

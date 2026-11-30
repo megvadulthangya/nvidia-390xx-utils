@@ -1,0 +1,22 @@
+Previous boot ID: 2ff2657d-0df2-4483-9f50-edf84e061bde
+Current boot ID: 6ceb63d0-16e2-48e1-9879-152ff579e347
+Previous kernel: 7.4.0-rc4-next-20261124-1-MANJARO
+Previous NVIDIA version: 390.157
+Journal mode: persistent; pre-poweroff marker flushed, synced and read back
+Trace status at poweroff: ARMED: private tracefs instance active; ExecStop will save under /var/log before shutdown.target
+Shutdown storage: /var/log/nvidia390-shutdown/20261130-112913-5063
+Recovery time: 2026-11-30T11:32:22+01:00
+
+Shutdown trace: RECOVERED, BOOT-ID MATCHED, RUN-ID MATCHED, START/STOP MARKERS PRESENT, SHA256 VERIFIED.
+Trace bytes: 883225
+SHA256: 0835f9ed1eb231deb92cbbdb1c94b91031072791ac3973967fca6882d337001a
+Capture scope: systemd service stop before shutdown.target; not kernel device_shutdown()/firmware.
+ExecStart status: copied from the pre-poweroff service start record.
+Previous boot kernel journal: AVAILABLE (boot ID 2ff2657d-0df2-4483-9f50-edf84e061bde); complete compressed log recovered.
+Previous boot ID: 2ff2657d-0df2-4483-9f50-edf84e061bde
+Source: /var/log/journal/2c6ac61077e4478581a17cbfc0cc8a20
+Full kernel journal: previous-boot-kernel-journal.log.gz
+Uncompressed kernel journal lines: 1325
+Compressed bytes: 26880
+SHA256: 8ab152a88b1ecdaf2dcb4d032610972b622df669dd8f8f63c508a46ebd2034a3
+The compressed file contains the complete kernel journal for the previous boot; shutdown-kernel-events.txt is a filtered convenience extract.

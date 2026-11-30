@@ -1,0 +1,20 @@
+WORK_ITEM	work_struct	queued	starts	ends	completed	callback_mismatches	status
+WORK_ITEM	000000006c68e9db	1	1	1	1	0	BALANCED
+WORK_ITEM	000000007b79e296	1	1	1	1	0	BALANCED
+
+METRIC	queue_events	2
+METRIC	execute_start_events	2
+METRIC	execute_end_events	2
+METRIC	work_struct_addresses	2
+METRIC	balanced_addresses	2
+METRIC	mismatched_addresses	0
+METRIC	completed_items	2
+METRIC	start_without_prior_queue	0
+METRIC	end_without_prior_start	0
+METRIC	queued_not_started	0
+METRIC	started_not_ended	0
+METRIC	callback_mismatches	0
+
+CYCLE	work_struct	callback	queue_ts	start_ts	end_ts	duration_ms	status
+CYCLE	000000007b79e296	os_execute_work_item	183.200275	183.200375	183.200398	0.023	COMPLETE
+CYCLE	000000006c68e9db	os_execute_work_item	183.200296	183.200399	183.200414	0.015	COMPLETE
