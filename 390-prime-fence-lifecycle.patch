@@ -26,7 +26,7 @@
      while (!list_empty(&nv_fence_context->pending)) {
          struct nv_drm_prime_fence *nv_fence = list_first_entry(
              &nv_fence_context->pending,
-@@ -165,11 +157,6 @@
+@@ -165,10 +157,5 @@
      spin_lock(&nv_fence_context->lock);
  
 -    if (nv_fence_context->dead) {
@@ -37,7 +37,7 @@
      while (!list_empty(&nv_fence_context->pending)) {
          struct nv_drm_prime_fence *nv_fence = list_first_entry(
              &nv_fence_context->pending,
-@@ -192,5 +179,4 @@
+@@ -192,7 +179,6 @@
          __nv_drm_prime_fence_signal(nv_fence);
      }
  
@@ -45,7 +45,7 @@
      spin_unlock(&nv_fence_context->lock);
  }
  
-@@ -310,20 +296,15 @@
+@@ -310,21 +296,15 @@
 -    /*
 -     * Force signal all pending fences to empty pending list, free channel
 -     * event, and mark as dead.
@@ -80,7 +80,7 @@
 +
      /* Free nvkms resources */
  
-@@ -350,11 +331,6 @@
+@@ -350,10 +330,5 @@
      spin_lock(&nv_fence_context->lock);
  
 -    if (nv_fence_context->dead) {
@@ -91,7 +91,7 @@
      /*
       * If seqno wrapped, force signal fences to make sure none of them
       * get stuck.
-@@ -400,7 +381,6 @@
+@@ -400,7 +375,6 @@
      nv_fence_context->last_seqno = seqno;
  
 -unlock_and_out:

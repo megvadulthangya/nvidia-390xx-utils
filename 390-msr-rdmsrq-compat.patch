@@ -51,7 +51,7 @@ diff --git a/nvidia/nvidia.Kbuild b/nvidia/nvidia.Kbuild
 diff --git a/common/inc/nv-linux.h b/common/inc/nv-linux.h
 --- a/common/inc/nv-linux.h
 +++ b/common/inc/nv-linux.h
-@@ -1870,3 +1870,37 @@
+@@ -1873,6 +1873,40 @@
  #ifndef MSR_EFER
  #define MSR_EFER 0xc0000080
  #endif
@@ -89,6 +89,9 @@ diff --git a/common/inc/nv-linux.h b/common/inc/nv-linux.h
 +#define NV_WRITE_MSR(msr, low, high) \
 +    wrmsrl((msr), ((u64)(high) << 32) | (u32)(low))
 +#endif
+ #ifndef EFER_NX
+ #define EFER_NX (1 << 11)
+ #endif
 diff --git a/nvidia/nv.c b/nvidia/nv.c
 --- a/nvidia/nv.c
 +++ b/nvidia/nv.c

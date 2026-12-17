@@ -5,228 +5,20 @@
 # Contributor: Sven-Hendrik Haase <svenstaro@gmail.com>
 #
 # =============================================================================
-#  NVIDIA 390xx – Debian patch-sorozat mpatch-csel
-#  For Manjaro-awesome-respin
-# =============================================================================
-#
-#  ┌─────────────────────────────────────────────────────────────────────────┐
-#  │  MPATCH – HORDOZHATÓ KÉZIKÖNYV A PKGBUILD-BEN                          │
-#  │  (Ha elfelejted, itt minden megtalálható. Nem kell GitHub-ot nyitni.)  │
-#  └─────────────────────────────────────────────────────────────────────────┘
-#
-#  MI ÉS MIÉRT
-#  -----------
-#  Az mpatch egy fuzzy patchelő. Nem sorszám és nem bájt-pontos kontextus
-#  alapján illeszt, hanem hasonlósági algoritmussal keresi a patch helyét.
-#  Ez akkor hasznos, ha egy Debian patch egy kicsit elavult a forráshoz
-#  képest, DE a változtatás lényege még stimmel.
-#
-#  KOCKÁZAT
-#  --------
-#  A fuzzy matching rossz helyre is illeszthet. Ezért:
-#    - build-hez MINDIG használj --atomic-ot (minden-vagy-semmi)
-#    - a --fuzz-factor-t csak indokolt esetben lazítsd
-#    - ha egy patch elhasal: először debug, csak utána lazítás
-#
-#  ---------------------------------------------------------------------------
-#  BEVEZETŐ FORMÁTUMOK (amit az mpatch automatikusan felismer)
-#  ---------------------------------------------------------------------------
-#   1. Unified Diff          – ez a Debian patchek formátuma (--- a/ +++ b/)
-#   2. Markdown diff blokk   – ```diff ... ``` (LLM kimenet)
-#   3. Aider Search/Replace  – <<<<<<< SEARCH ... ======= ... >>>>>>> REPLACE
-#   4. Conflict Markers      – <<<< ==== >>>> (nincs benne fájlútvonal!)
-#
-#  A Debian patcheink az 1-es típusba esnek. A 4-es típus CLI-ből
-#  csak egy "patch_target" nevű fájlt tud patchelni – nekünk nem jó.
-#
-#  ---------------------------------------------------------------------------
-#  FORMÁTUM-LIMITÁCIÓK (ezeket az mpatch NEM tudja alkalmazni)
-#  ---------------------------------------------------------------------------
-#  Ha a patch az alábbiak bármelyikét tartalmazza, az mpatch NEM
-#  próbálkozik fuzzy-val, hanem azonnal leáll (exit 1, semmit nem ír):
-#
-#    - Git rename/copy:    "rename from" / "copy from"
-#    - Git binary patch:   "GIT binary patch"
-#    - Symlink / submodule mód (bármi, ami nem 100644 / 100755)
-#    - Context diff:       "diff -c"  → regeneráld "diff -u"-val
-#
-#  ⚠ EZ NEM FUZZ-PROBLÉMA. Ha egy patch elbukik, ELŐSZÖR ezt kell
-#  kizárni, mielőtt a fuzz-factort lazítanád. Ha ezek közül van benne,
-#  a --fuzz-factor 0.3 sem segít – a patchet ki kell venni, vagy
-#  kézzel át kell írni.
-#
-#  ---------------------------------------------------------------------------
-#  PARANCSONKÉNTI OPCIÓK (mind a PKGBUILD _mpatch_opts tömbben)
-#  ---------------------------------------------------------------------------
-#
-#  --fuzz-factor N            Hasonlósági küszöb, 0.0 – 1.0
-#     0.0   = fuzzy KIKAPCSOLVA. Az egzakt és a trailing-whitespace-t
-#             toleráló match továbbra is működik. NEM bájt-pontos, és
-#             NEM viselkedik úgy, mint a GNU patch. Preview: --dry-run.
-#     0.5   = laza (kockázatos, csak debug célra)
-#     0.7   = DEFAULT (a tool ajánlott értéke)
-#     0.9   = nagyon szigorú (kevés eltűréssel)
-#     1.0   = gyakorlatilag csak tökéletes egyezés
-#
-#     MIKOR MELYIK?
-#       - Build-hez: 0.7 (default) vagy 0.9 (ha van idő debugolni)
-#       - Ha egy patch elhasal 0.7-en: ELŐSZÖR a FORMÁTUM-LIMITÁCIÓK
-#         szekciót kell kizárni (fent), csak utána lazíts 0.5-re.
-#         Ha 0.5-ön sikerül, a patch elavult → FRISSÍTENI KELL,
-#         nem lazítani.
-#       - Ha 0.5 sem elég: a patch kontextusa túlságosan eltér,
-#         valószínűleg upstream már beolvasztotta → a patchet ki kell venni
-#
-#  -a / --atomic / --all-or-nothing   (a kettő UGYANAZ)
-#     Minden-vagy-semmi. Ha bármely hunk elhasal, egy fájl sem íródik.
-#     Build-hez KÖTELEZŐ. Kikapcsolva részleges írás lehetséges, ami
-#     csendben elrontja a forrásfát.
-#
-#     FONTOS: az atomic és a fuzz-factor ORTOGONÁLIS. Az atomic a
-#     write-szemantikát szabályozza, a fuzz a match-szemantikát.
-#     Az atomic-ot NEM kell a fuzz-hoz igazítani.
-#
-#     HATÓKÖR: egy mpatch híváson belül garantál atomitást. A while
-#     ciklusban minden patch külön hívás → ha a 40. elhasal, az első
-#     39 már lemezre íródott. Ez a mi esetünkben OK, mert a prepare()
-#     elején úgyis rm -rf "${_pkg}"-vel tiszta lappal indulunk.
-#
-#  -R                          Patch megfordítása (add ↔ remove).
-#                              Build-hez nem kell, de ha egy patch-et
-#                              vissza akarsz fejteni (mit is csinál
-#                              pontosan), akkor hasznos.
-#
-#  --dry-run                   Csak előnézet, nem ír fájlt.
-#                              Debug workflow 1. lépése: mit tenne?
-#
-#  -c / --clipboard            Vágólapról olvas. Ilyenkor az INPUT_FILE
-#                              elhagyható: `mpatch -c ./src` is működik.
-#                              Build-hez nem kell.
-#
-#  -                           stdin-ről olvas. Pipe esetén a '-' is
-#                              elhagyható: `git diff | mpatch ./src`.
-#                              Build-hez nem kell (fájlból olvasunk).
-#
-#  -v / --verbose              Ismételhető, szintenként:
-#                                -v     info (mit csinál épp)
-#                                -vv    debug
-#                                -vvv   trace
-#                                -vvvv  trace + debug-riport fájl
-#                              Siker esetén az mpatch ALAPBÓL SEMMIT
-#                              nem ír ki. Ha a build logban látni akarod
-#                              a patchek előrehaladását, tegyél -v-t a
-#                              _mpatch_opts-ba.
-#
-#  -h / --help                 Súgó.
-#
-#  ---------------------------------------------------------------------------
-#  EXIT KÓDOK ÉS KIMENET (a _mpatch_apply logikája erre épül)
-#  ---------------------------------------------------------------------------
-#
-#    Siker (minden hunk alkalmazva)     → exit 0, semmit nem ír ki
-#    Hiba (bármely hunk elbukik)        → exit 1, kiírja a legközelebbi
-#                                          találatot + hasonlóságot
-#    Nincs patch a bemenetben           → warning + exit 0  ⚠ CSAPDA
-#
-#  ⚠ A "nincs patch → exit 0" csapda: ha egy Debian patch véletlenül
-#  üres, vagy csak kommenteket tartalmaz, az mpatch NÉMÁN átengedi,
-#  és a build később, érthetetlen módon hasal el. A _mpatch_apply
-#  ezt nem tudja kiszűrni – ha gyanús egy patch, nézd meg a tartalmát.
-#
-#  ⚠ --atomic NÉLKÜL a sikeres hunok lemezre íródnak akkor is, ha
-#  más hunok elbuknak → részleges, csendben elrontott forrásfa.
-#  Ezért van --atomic kötelezően a _mpatch_opts-ban.
-#
-#  ---------------------------------------------------------------------------
-#  DEBUG WORKFLOW – HA EGY PATCH ELHASAL
-#  ---------------------------------------------------------------------------
-#
-#  1. LÉPÉS – Nézd meg a hibaüzenetet
-#     Az mpatch kiírja, melyik fájlt és melyik hunkot nem tudta alkalmazni.
-#     A prepare() automatikusan -vvvv-vel újrafuttatja a hibás patchet,
-#     és a debug-riportot a ${srcdir}/mpatch-debug/-be másolja.
-#
-#  2. LÉPÉS – Kizártad a FORMÁTUM-LIMITÁCIÓT?
-#     Nézd meg a patch tartalmát:
-#       grep -E 'rename from|copy from|GIT binary patch|^diff -c ' <patch>
-#     Ha bármelyik találat van: a fuzz nem segít, a patchet ki kell
-#     venni vagy kézzel át kell írni. Csak ha üres a találat, menj
-#     tovább a 3. lépésre. (Ez a leggyakrabban elfelejtett ellenőrzés.)
-#
-#  3. LÉPÉS – Nézd meg a debug-riportot
-#     mpatch-debug-report-<timestamp>.md a ${srcdir}/mpatch-debug/-ben.
-#     Tartalmazza:
-#       - az eredeti patch-et
-#       - a célfájl érintett részeit
-#       - inline word-level diffet a nem illeszkedő hunkról
-#       - a legközelebbi hasonló fájlútvonalakat (ha a fájl nem található)
-#
-#  4. LÉPÉS – Próbáld lazítani a fuzz-factort
-#     Szerkeszd a PKGBUILD-ben a _mpatch_opts-ot:
-#       --fuzz-factor 0.5
-#     Futtasd újra: makepkg -f
-#     Ha sikerül: a patch elavult, jegyezd fel, és később frissítsd.
-#     Ha nem sikerül: 5. lépés.
-#
-#  5. LÉPÉS – Reverse-engineer
-#     Nézd meg, mit csinál a patch eredetileg:
-#       mpatch -R --dry-run <patch> kernel/
-#     Ez megmutatja, mit venne ki a forrásból.
-#     Nézd meg a Debian upstream git history-t:
-#       https://salsa.debian.org/nvidia-team/nvidia-graphics-drivers
-#     Keress rá a patch nevére, nézd meg az eredeti commitot.
-#
-#  6. LÉPÉS – Kihagyás vagy frissítés
-#     Ha a patch már upstream-ben van: vedd ki a series.resolved-ból.
-#     Ha a patch elavult: frissítsd a Debian salsa repóból.
-#     Ha muszáj: írj saját patchet a különbségre.
-#
-#  ---------------------------------------------------------------------------
-#  TESZTELÉSI TIPP
-#  ---------------------------------------------------------------------------
-#  Egyetlen patch tesztelése a teljes sorozat helyett:
-#     cd ${srcdir}/NVIDIA-Linux-x86_64-390.157-no-compat32/kernel
-#     mpatch --dry-run --fuzz-factor 0.7 ${srcdir}/<patch> .
-#  Ez megmutatja, mit tenne, anélkül hogy bármit írna.
-#
+# NVIDIA 390xx — Debian patch series
 # =============================================================================
 
 pkgbase=nvidia-390xx-utils
-pkgname=('nvidia-390xx-utils' 'opencl-nvidia-390xx' 'nvidia-390xx-dkms' 'mhwd-nvidia-390xx')
+pkgname=('nvidia-390xx-utils' 'opencl-nvidia-390xx' 'nvidia-390xx-dkms')
 pkgver=390.157
 pkgrel=9
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
 options=('!strip')
-makedepends=('mpatch-git' 'nvidia-driver-assistant')
 _pkg="NVIDIA-Linux-x86_64-${pkgver}-no-compat32"
 
-# =============================================================================
-# MPATCH KONFIGURÁCIÓ – ITT ÁLLÍTS, ITT DEBUGOLJ
-# =============================================================================
-_mpatch_opts=(
-    --atomic                # minden-vagy-semmi (build-hez kötelező)
-#    --fuzz-factor 0.7       # default hasonlósági küszöb
-    # --fuzz-factor 0.9     # szigorúbb: kevesebb eltűrés, több bukás
-#    --fuzz-factor 0.3     # lazább: csak debug célra!
-    # --fuzz-factor 0.0     # fuzzy kikapcsolva (egzakt + trailing-ws match)
-    # --dry-run             # ne írjon, csak mutassa mit tenne
-    # -v                    # info szint (siker esetén is ír valamit)
-    # -vvvv                 # debug riport hiba esetén (a prepare() auto hívja)
-    # -R                    # patch megfordítása (reverse-engineer)
-    # -c                    # vágólapról olvas (build-hez nem kell)
-    # -                     # stdin-ről olvas (build-hez nem kell)
-)
-
-_mpatch_debug_opts=(
-    -vvvv
-    --dry-run
-)
-
-_mpatch_debug_on_failure=1
-
-# ---- Debian patch lista (a series.resolved-ból, sorrend kötelező) ----
+# ---- Debian patch list (order must match series.resolved) ----
 _debian_patches=(
     'cc_version_check-gcc5.patch'
     'bashisms.patch'
@@ -334,8 +126,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
         "${_debian_patches[@]}"
 )
 
-# Hash-ek: mind SKIP (12 fix fájl + 85 Debian patch = 97 db), hogy a gyakran
-# frissülő Debian patchek és helper fájlok ne okozzanak felesleges build-hibát.
+# SHA-256 checksums cover all source entries (11 fixed inputs and 90 patch files).
 sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
             '9c18d0b11ef84677983105974bd19b29036d17f496b1f77c58817f97e326d762'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
@@ -429,13 +220,13 @@ sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
             '588feb34eac6458680702efb27f466de385434443e21930b2b20eee039e8cfd4'
             'bc9ebbd85ee56a166ab1d81a193fae228c2cc010bccc7d13188af80444aa008e'
             '919b2b04357ce50a461d1a407bf7c9c58fad632a8c8285754b550b6e177575a5'
-            '086c779f0ee8343d2d17124999ced58939362ac4078df2e65e894c76ce06af7a'
-            '9f8e4bff15e38e0bab66cf32ef92634939b2b068ff4091077cbce40189a4c701'
+            '96b60dedf9be23ae018a4921a10e4e4e1a94dda2ba27305eb3311142a9a5b366'
+            'd11fa6927eac2dc129ba704853a659722d58e8bb38a21955505e59d819251368'
             '91791c813a96a770c34b84641552fc6d66c4200914451d8439cdfd2803c5995d'
-            'e7854f16ad71ff9c384b0e430b67c8d4f18e7010e0f973ef97cb76f326b70a39'
+            'adc95437322a2ace3ffde565c98fd6c878ba32e6635a235924243d0f2be2ee2f'
             '6f36928fc6a381a4ff6665ed61f848e6ac2855e4320ffca1409571a871a81d37'
-            '840dd91ffae9ca57fc8522e88d461092fc69287d5f0eae3f0de2fc1d753ebd71'
-            '6df4c1c4e7c79f78f844f308c5a4e86b265103f2c499236811e7333624496058'
+            '7e65995f7ccbadcca81bcdcd016534b625ef066c2536bd64d79d92df38aab018'
+            '55e7d328aa425fa010c4ead4924eab70c54f1cccc3e22624c5e5e31d8c2e7ed2'
             '155f166fb7989eb5a64406cb9bc8f78421c077e0228805c734b91ca8867e55ce')
 
 # =============================================================================
@@ -452,45 +243,6 @@ create_links() {
 }
 
 # =============================================================================
-# SEGÉDFÜGGVÉNYEK – mpatch wrapperek
-# =============================================================================
-
-_mpatch_cmd() {
-    printf '%s ' mpatch "${_mpatch_opts[@]}"
-}
-
-_mpatch_apply() {
-    local _patchfile="$1"
-    local _targetdir="$2"
-    local _patchname
-    _patchname=$(basename "$_patchfile")
-
-    mpatch "${_mpatch_opts[@]}" "$_patchfile" "$_targetdir"
-    local _rc=$?
-
-    if [ "$_rc" -eq 0 ]; then
-        return 0
-    fi
-
-    echo "!!! mpatch FAILED (rc=$_rc): $_patchname" >&2
-
-    if [ "${_mpatch_debug_on_failure}" = "1" ]; then
-        local _dbgdir="${srcdir}/mpatch-debug"
-        mkdir -p "$_dbgdir"
-        echo ">>> Debug riport generálása: $_dbgdir/" >&2
-        ( cd "$_targetdir" && mpatch "${_mpatch_debug_opts[@]}" \
-            "$_patchfile" . ) > "$_dbgdir/${_patchname}.stdout" 2>&1 || true
-        find "${_targetdir}" -maxdepth 1 -name 'mpatch-debug-report-*.md' \
-            -exec mv {} "$_dbgdir/${_patchname}.report.md" \; 2>/dev/null || true
-        echo ">>> Nézd meg: $_dbgdir/${_patchname}.report.md" >&2
-        echo ">>> Ha elakadtál: olvasd el a PKGBUILD fejlécében a" >&2
-        echo ">>> 'DEBUG WORKFLOW – HA EGY PATCH ELHASAL' részt." >&2
-    fi
-
-    return "$_rc"
-}
-
-# =============================================================================
 # PREPARE
 # =============================================================================
 prepare() {
@@ -504,42 +256,75 @@ prepare() {
 
     cd kernel
 
-    # -------------------------------------------------------------------------
-    # Debian patch-sorozat alkalmazása mpatch-csel (series.resolved sorrend)
-    # -------------------------------------------------------------------------
-    echo ">>> Debian patch-sorozat alkalmazása mpatch-csel (kernel/ könyvtárban)..."
-    echo ">>> Opciók: ${_mpatch_opts[*]}"
-
     if [ ! -f "${srcdir}/series.resolved" ]; then
-        echo "!!! HIBA: hiányzik a series.resolved a PKGBUILD mellől"
-        echo "!!! A series.resolved a Debian series.in-ből generált,"
-        echo "!!! feloldott sorrend (#HAS_UVM# prefixek eltávolítva)."
-        exit 1
+        echo "ERROR: series.resolved is missing" >&2
+        return 1
     fi
 
+    # Read the active patches from series.resolved.
+    # Empty lines and comment lines are ignored.
+    local -a _patches_to_apply=()
+    local _line
     local _n=0
     local _total
-    _total=$(grep -cve '^[[:space:]]*$' "${srcdir}/series.resolved")
+    local _patch
+    local _patchfile
+    local _i
 
-    while IFS= read -r _patch || [ -n "$_patch" ]; do
-        _patch="${_patch%$'\r'}"
-        [ -z "${_patch//[[:space:]]/}" ] && continue
+    while IFS= read -r _line || [ -n "$_line" ]; do
+        _line="${_line%$'\r'}"
+
+        # Trim surrounding whitespace.
+        _line="${_line#"${_line%%[![:space:]]*}"}"
+        _line="${_line%"${_line##*[![:space:]]}"}"
+
+        # Skip empty lines and comments.
+        [[ -z "$_line" || "$_line" == \#* ]] && continue
+
+        _patches_to_apply+=("$_line")
+    done < "${srcdir}/series.resolved"
+
+    _total=${#_patches_to_apply[@]}
+
+    # Keep the downloaded patch sources and the resolved manifest in sync.
+    if [ "$_total" -ne "${#_debian_patches[@]}" ]; then
+        echo "ERROR: series.resolved and _debian_patches have different entry counts" >&2
+        return 1
+    fi
+
+    for (( _i = 0; _i < _total; _i++ )); do
+        if [ "${_patches_to_apply[_i]}" != "${_debian_patches[_i]}" ]; then
+            echo "ERROR: series.resolved and _debian_patches differ at entry $((_i + 1))" >&2
+            return 1
+        fi
+    done
+
+    echo "Applying Debian patch series with GNU patch"
+    echo "Active patches: $_total"
+
+    for _patch in "${_patches_to_apply[@]}"; do
         _n=$((_n + 1))
         _patchfile="${srcdir}/${_patch}"
 
         if [ ! -f "$_patchfile" ]; then
-            echo "!!! HIBA: hiányzó patch: $_patchfile"
-            echo "!!! Ellenőrizd, hogy a series.resolved-ban szereplő"
-            echo "!!! összes patch megvan-e a PKGBUILD mellett."
-            exit 1
+            echo "ERROR: missing patch: $_patchfile" >&2
+            return 1
+        fi
+
+        if [ ! -s "$_patchfile" ]; then
+            echo "ERROR: empty patch: $_patch" >&2
+            return 1
         fi
 
         printf '[%3d/%d] %s\n' "$_n" "$_total" "$_patch"
-        _mpatch_apply "$_patchfile" . \
-            || { echo "!!! PATCH FAILED: $_patch"; exit 1; }
-    done < "${srcdir}/series.resolved"
 
-    echo ">>> Mind a $_n patch sikeresen alkalmazva (mpatch)."
+        patch --batch -p1 -i "$_patchfile" || {
+            echo "ERROR: failed to apply patch: $_patch" >&2
+            return 1
+        }
+    done
+
+    echo "Successfully applied all $_n patches."
 
     # -------------------------------------------------------------------------
     # 2. Debian build-stamp blob-előkészítés — 390-nél KÉT blob van.
@@ -773,18 +558,4 @@ package_nvidia-390xx-utils() {
         "${pkgdir}/usr/lib/modules-load.d/${pkgname}.conf"
 
     create_links
-}
-
-package_mhwd-nvidia-390xx() {
-    pkgdesc="MHWD module-ids for nvidia ${pkgver}"
-    arch=('any')
-    depends=('mhwd')
-
-    install -d -m755 "${pkgdir}/var/lib/mhwd/ids/pci/"
-
-    # Generate the MHWD ID list from the NVIDIA supportedchips data shipped
-    # with nvidia-driver-assistant. Only the 4-digit PCI Device IDs are written;
-    # Subsystem Vendor IDs and Subsystem Device IDs are intentionally ignored.
-    nvidia-driver-assistant --generate-ids 390 \
-        > "${pkgdir}/var/lib/mhwd/ids/pci/nvidia-390xx.ids"
 }

@@ -1,6 +1,6 @@
 --- a/conftest.sh
 +++ b/conftest.sh
-@@ -3756,6 +3756,27 @@
+@@ -3756,6 +3756,29 @@
              compile_check_conftest "$CODE" "NV_DRM_ATOMIC_HELPER_CRTC_DESTROY_STATE_HAS_CRTC_ARG" "" "types"
          ;;
 
