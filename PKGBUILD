@@ -8,10 +8,10 @@
 # NVIDIA 390xx — Debian patch series
 # =============================================================================
 
-pkgbase=nvidia-390xx-utils
-pkgname=('nvidia-390xx-utils' 'opencl-nvidia-390xx' 'nvidia-390xx-dkms')
+pkgbase=nvidia-390xx-utils-debian-based
+pkgname=('nvidia-390xx-utils-debian-based' 'opencl-nvidia-390xx-debian-based' 'nvidia-390xx-dkms-debian-based')
 pkgver=390.157
-pkgrel=9
+pkgrel=10
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
@@ -128,7 +128,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
 
 # SHA-256 checksums cover all source entries (11 fixed inputs and 90 patch files).
 sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
-            '9c18d0b11ef84677983105974bd19b29036d17f496b1f77c58817f97e326d762'
+            'aaf9a99c1e5a1d78d6cc2d0b4f5ced001972d77af723963330eac3b2b5c9514a'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
             'e30714f9b473d810c28763d067e0b85c75f86f23618d968b49b9d1fced9a1dd6'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
@@ -385,12 +385,12 @@ DEST_MODULE_LOCATION[4]="/kernel/drivers/video"' dkms.conf
     cd ..
 }
 
-package_opencl-nvidia-390xx() {
+package_opencl-nvidia-390xx-debian-based() {
     pkgdesc="OpenCL implemention for NVIDIA"
     depends=('zlib')
     optdepends=('opencl-headers: headers necessary for OpenCL development')
     provides=("opencl-nvidia=${pkgver}" 'opencl-driver')
-    conflicts=('opencl-nvidia')
+    conflicts=('opencl-nvidia' 'opencl-nvidia-390xx')
 
     cd "${_pkg}"
 
@@ -404,30 +404,33 @@ package_opencl-nvidia-390xx() {
     ln -s nvidia "${pkgdir}/usr/share/licenses/opencl-nvidia"
 }
 
-package_nvidia-390xx-dkms() {
+package_nvidia-390xx-dkms-debian-based() {
     pkgdesc="NVIDIA driver sources for linux, 390xx legacy branch"
-    depends=('dkms' "nvidia-390xx-utils=${pkgver}" 'libglvnd')
+    depends=('dkms' "nvidia-390xx-utils-debian-based=${pkgver}" 'libglvnd')
     provides=('NVIDIA-MODULE' "nvidia-dkms=${pkgver}")
-    conflicts=('nvidia-dkms')
+    conflicts=('nvidia-dkms' 'nvidia-390xx-dkms')
 
     cd "${_pkg}"
 
     install -dm 755 "${pkgdir}"/usr/src
     cp -dr --no-preserve='ownership' kernel "${pkgdir}/usr/src/nvidia-${pkgver}"
 
-    install -Dt "${pkgdir}/usr/share/licenses/${pkgname}" -m644 "${srcdir}/${_pkg}/LICENSE"
+    install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/nvidia-390xx-dkms/LICENSE"
 }
 
-package_nvidia-390xx-utils() {
+package_nvidia-390xx-utils-debian-based() {
     pkgdesc="NVIDIA drivers utilities"
     depends=('xorg-server' 'libglvnd' 'egl-wayland')
-    optdepends=("nvidia-390xx-settings=${pkgver}: configuration tool"
-                'xorg-server-devel: nvidia-xconfig'
-                'opencl-nvidia-390xx: OpenCL support')
-    conflicts=('nvidia-libgl' 'nvidia-utils' 'nvidia-390xx-libgl')
+    optdepends=(
+        'nvidia-390xx-settings-debian-based: NVIDIA Settings configuration tool'
+        'xorg-server-devel: nvidia-xconfig'
+        'opencl-nvidia-390xx-debian-based: OpenCL support'
+        'lib32-nvidia-390xx-utils-debian-based: 32-bit application support'
+    )
+    conflicts=('nvidia-libgl' 'nvidia-utils' 'nvidia-390xx-utils' 'nvidia-390xx-libgl')
     provides=('vulkan-driver' 'opengl-driver' 'nvidia-libgl' "nvidia-utils=${pkgver}" 'nvidia-390xx-libgl')
     replaces=('nvidia-390xx-libgl')
-    install="${pkgname}.install"
+    install="nvidia-390xx-utils.install"
 
     cd "${_pkg}"
 
@@ -533,7 +536,7 @@ package_nvidia-390xx-utils() {
     install -Dm644 "${srcdir}/systemd-suspend-override.conf" \
         "${pkgdir}/usr/lib/systemd/system/systemd-hybrid-sleep.service.d/10-nvidia-no-freeze-session.conf"
 
-    # Xorg outputclass (Manjaro-specifikus)
+    # Xorg OutputClass configuration
     install -Dm644 "${srcdir}/nvidia-drm-outputclass.conf" \
         "${pkgdir}/usr/share/X11/xorg.conf.d/10-nvidia-drm-outputclass.conf"
 
@@ -543,7 +546,7 @@ package_nvidia-390xx-utils() {
 
     # sysusers
     install -Dm644 "${srcdir}/nvidia-390xx-utils.sysusers" \
-        "${pkgdir}/usr/lib/sysusers.d/${pkgname}.conf"
+        "${pkgdir}/usr/lib/sysusers.d/nvidia-390xx-utils.conf"
 
     # -----------------------------------------------------------------------
     # modprobe.d: blacklist + softdep (fájlból, echo nélkül)
@@ -555,7 +558,7 @@ package_nvidia-390xx-utils() {
     # modules-load.d: nvidia-uvm (fájlból, echo nélkül)
     # -----------------------------------------------------------------------
     install -Dm644 "${srcdir}/nvidia-390xx-utils-modules-load.conf" \
-        "${pkgdir}/usr/lib/modules-load.d/${pkgname}.conf"
+        "${pkgdir}/usr/lib/modules-load.d/nvidia-390xx-utils.conf"
 
     create_links
 }
