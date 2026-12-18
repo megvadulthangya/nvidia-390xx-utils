@@ -389,7 +389,7 @@ package_opencl-nvidia-390xx-debian-based() {
     pkgdesc="OpenCL implemention for NVIDIA"
     depends=('zlib')
     optdepends=('opencl-headers: headers necessary for OpenCL development')
-    provides=("opencl-nvidia=${pkgver}" 'opencl-driver')
+    provides=("opencl-nvidia=${pkgver}" 'opencl-driver' "opencl-nvidia-390xx=${pkgver}")
     conflicts=('opencl-nvidia' 'opencl-nvidia-390xx')
 
     cd "${_pkg}"
@@ -428,7 +428,7 @@ package_nvidia-390xx-utils-debian-based() {
         'lib32-nvidia-390xx-utils-debian-based: 32-bit application support'
     )
     conflicts=('nvidia-libgl' 'nvidia-utils' 'nvidia-390xx-utils' 'nvidia-390xx-libgl')
-    provides=('vulkan-driver' 'opengl-driver' 'nvidia-libgl' "nvidia-utils=${pkgver}" 'nvidia-390xx-libgl')
+    provides=('vulkan-driver' 'opengl-driver' 'nvidia-libgl' "nvidia-utils=${pkgver}" 'nvidia-390xx-libgl' "nvidia-390xx-utils=${pkgver}")
     replaces=('nvidia-390xx-libgl')
     install="nvidia-390xx-utils.install"
 

@@ -223,6 +223,7 @@ pkgname = nvidia-390xx-utils-debian-based
 	provides = nvidia-libgl
 	provides = nvidia-utils=390.157
 	provides = nvidia-390xx-libgl
+	provides = nvidia-390xx-utils=390.157
 	conflicts = nvidia-libgl
 	conflicts = nvidia-utils
 	conflicts = nvidia-390xx-utils
@@ -235,6 +236,7 @@ pkgname = opencl-nvidia-390xx-debian-based
 	optdepends = opencl-headers: headers necessary for OpenCL development
 	provides = opencl-nvidia=390.157
 	provides = opencl-driver
+	provides = opencl-nvidia-390xx=390.157
 	conflicts = opencl-nvidia
 	conflicts = opencl-nvidia-390xx
 
