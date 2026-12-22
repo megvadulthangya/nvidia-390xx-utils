@@ -1,0 +1,5 @@
+** Message: 15:57:09.948: Starting lightdm-gtk-greeter 2.0.9 (Apr  9 2026, 12:33:41)
+** Message: 15:57:09.948: [Configuration] Reading file: /etc/lightdm/lightdm-gtk-greeter.conf
+glx: failed to create drisw screen
+
+(lightdm-gtk-greeter:1193): Gtk-WARNING **: 15:57:10.210: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)

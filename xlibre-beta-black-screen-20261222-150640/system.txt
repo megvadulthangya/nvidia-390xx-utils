@@ -1,0 +1,158 @@
+2026-12-22T16:06:40+01:00
+Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64 GNU/Linux
+root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+
+=== PACMAN REPOSITORIES ===
+core
+manjaro-awesome
+extra
+xlibre-beta
+multilib
+
+=== GRAPHICS PACKAGES ===
+lib32-libglvnd 1.7.1-1
+lib32-mesa 1:26.3.2-2
+lib32-nvidia-390xx-utils-debian-based 390.157-1
+lib32-opencl-nvidia-390xx-debian-based 390.157-1
+libglvnd 1.7.1-1
+lightdm 1:1.33.1-1
+lightdm-gtk-greeter 1:2.0.9-2
+linux-firmware-nvidia 20261124-1
+mesa 1:26.3.2-2
+mesa-utils 9.0.0-7
+nvidia-390xx-dkms-debian-based 390.157-10
+nvidia-390xx-settings-debian-based 390.157-1
+nvidia-390xx-settings-debian-based-debug 390.157-1
+nvidia-390xx-utils-debian-based 390.157-10
+opencl-nvidia-390xx-debian-based 390.157-10
+vulkan-mesa-implicit-layers 1:26.3.2-2
+xlibre-input-libinput 25.0.2-1
+xlibre-meta 25.2-51
+xlibre-video-amdgpu 25.1.3-1
+xlibre-video-ati 25.0.1-51
+xlibre-video-nouveau 25.0.1-51
+xlibre-xserver 25.2.3-1
+xlibre-xserver-common 25.2.3-1
+xorg-fonts-encodings 1.1.0-2
+xorg-iceauth 1.0.11-1
+xorg-setxkbmap 1.3.5-1
+xorg-xauth 1.1.5-1
+xorg-xdpyinfo 1.4.0-1
+xorg-xinit 1.4.4-1
+xorg-xkbcomp 1.5.0-1
+xorg-xmodmap 1.0.12-1
+xorg-xprop 1.2.8-1
+xorg-xrandr 1.5.4-1
+xorg-xrdb 1.2.3-1
+xorg-xwininfo 1.1.7-1
+xorgproto 2026.1-1
+
+=== XLIBRE PACKAGE INFO ===
+Név                                    : xlibre-xserver
+Verzió                                 : 25.2.3-1
+Leírás                                 : XLibre Xserver
+Architektúra                           : x86_64
+Webcím                                 : https://xlibre.net
+Licencek                               : BSD-3-Clause  HPND  HPND-sell-variant  ICU  ISC  LicenseRef-Adobe-Display-PostScript  LicenseRef-DEC-3-Clause  LicenseRef-HPND-sell-MIT-disclaimer-xserver  MIT  MIT-open-group  NTP  SGI-B-2.0  SMLNJ  X11  X11-distribute-modifications-variant
+Csoportok                              : xlibre
+Szolgáltatja                           : X-ABI-EXTENSION_VERSION=11.0  X-ABI-VIDEODRV_VERSION=28.0  X-ABI-XINPUT_VERSION=26.0  x-server  xorg-server  x11win-server
+Függőségek                             : libsystemd.so=0-64  dbus  glibc  libbsd  libdrm  libepoxy  libgl  libpciaccess  libtirpc  libunwind  libudev.so=1-64  libxau  libxcvt  libxdmcp  libxfont2  libxshmfence  nettle  pixman  sh  xlibre-xserver-common
+Nem kötelező függőségek                : Nincs
+Szükséges a következőhöz:              : lightdm  nvidia-390xx-utils-debian-based  xlibre-input-libinput  xlibre-meta  xlibre-video-amdgpu  xlibre-video-ati  xlibre-video-nouveau
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : glamor-egl  nvidia-utils<=331.20  xf86-video-modesetting  xlibre-xserver-beta  xorg-server
+Lecseréli                              : glamor-egl  xf86-video-modesetting
+Telepített méret                       : 6,11 MiB
+Csomagoló                              : XLibre for Arch Linux Maintainers
+Összeállítás dátuma                    : 2026. nov. 9., hétfő, 20:07:26 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 15:56:31 CET
+Telepítés oka                          : Egy másik csomag függőségeként lett telepítve
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : SHA-256-összeg  Aláírás
+
+
+=== GPU DEVICES ===
+00:00.0 Host bridge [0600]: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:590f] (rev 06)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+	Kernel driver in use: skl_uncore
+	Kernel modules: ie31200_edac
+00:01.0 PCI bridge [0604]: Intel Corporation 6th-10th Gen Core Processor PCIe Controller (x16) [8086:1901] (rev 06)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:08.0 System peripheral [0880]: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [8086:1911]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+00:14.0 USB controller [0c03]: Intel Corporation 200 Series/Z370 Chipset Family USB 3.0 xHCI Controller [8086:a2af]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5007]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+00:16.0 Communication controller [0780]: Intel Corporation 200 Series/Z370 Chipset Family MEI #1 [8086:a2ba]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:1c3a]
+	Kernel driver in use: mei_me
+	Kernel modules: mei_me
+00:17.0 SATA controller [0106]: Intel Corporation 200 Series/Z370 Chipset Family SATA Controller (AHCI) [8086:a282]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:b005]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+00:1b.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #21 [8086:a2eb] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #5 [8086:a294] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.5 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #6 [8086:a295] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.6 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #7 [8086:a296] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.7 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #8 [8086:a297] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1d.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #9 [8086:a298] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1f.0 ISA bridge [0601]: Intel Corporation B250 Chipset LPC/eSPI Controller [8086:a2c8]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+00:1f.2 Memory controller [0580]: Intel Corporation 200 Series/Z370 Chipset Family PMC [8086:a2a1]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+00:1f.3 Audio device [0403]: Intel Corporation 200 Series/Z370 Chipset Family HD Audio [8086:a2f0]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:a182]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_soc_avs, snd_hda_intel
+00:1f.4 SMBus [0c05]: Intel Corporation 200 Series/Z370 Chipset Family SMBus [8086:a2a3]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: i801_smbus
+	Kernel modules: i2c_i801
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] [10de:1380] (rev a2)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia_drm, nvidia
+01:00.1 Audio device [0403]: NVIDIA Corporation GM107 High Definition Audio Controller [GeForce 940MX] [10de:0fbc] (rev a1)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_hda_intel
+03:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 0c)
+	Subsystem: Gigabyte Technology Co., Ltd Onboard Ethernet [1458:e000]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+
+=== NVIDIA DRM PARAMETERS ===
+/sys/module/nvidia_drm/parameters/modeset: Y
+
+=== FRAMEBUFFERS ===
+0 simpledrmdrmfb
+
+összesen 0
+drwxr-xr-x   3 root root        120 dec   22 15.58 .
+drwxr-xr-x  20 root root       4440 dec   22 15.58 ..
+drwxr-xr-x   2 root root        100 dec   22 15.58 by-path
+crw-rw----+  1 root video  226,   0 dec   22 16.00 card0
+crw-rw----+  1 root video  226,   1 dec   22 16.00 card1
+crw-rw-rw-   1 root render 226, 128 dec   22 15.58 renderD128

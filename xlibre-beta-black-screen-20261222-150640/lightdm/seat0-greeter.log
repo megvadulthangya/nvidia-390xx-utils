@@ -1,0 +1,25 @@
+** Message: 15:58:44.016: Starting lightdm-gtk-greeter 2.0.9 (Apr  9 2026, 12:33:41)
+** Message: 15:58:44.025: [Configuration] Reading file: /etc/lightdm/lightdm-gtk-greeter.conf
+glx: failed to create drisw screen
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 15:58:45.384: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 15:59:00.717: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:00:00.791: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:00:50.132: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:00:50.404: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:01:00.856: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:02:00.930: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:03:01.005: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:04:00.079: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:05:00.154: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:715): Gtk-WARNING **: 16:06:00.226: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
