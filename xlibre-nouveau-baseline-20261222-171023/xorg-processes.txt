@@ -1,0 +1,9 @@
+$ 
+ps auxww | grep -E "[X]org|[X]Libre|[l]ightdm"
+
+
+root         623  0.0  0.0 307696  8096 ?        SLsl 16:58   0:00 /usr/bin/lightdm
+root         636  1.2  0.2 477560 90064 tty7     Ssl+ 16:58   0:08 /usr/lib/Xorg :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root         780  0.0  0.0 175756 12976 ?        Sl   16:59   0:00 lightdm --session-child 13 20
+
+[exit status: 0]

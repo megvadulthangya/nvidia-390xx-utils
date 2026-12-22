@@ -1,0 +1,8 @@
+DEVICE: /sys/bus/pci/devices/0000:01:00.0
+vendor: 0x10de
+device: 0x1380
+class: 0x030000
+boot_vga: 1
+modalias: pci:v000010DEd00001380sv00001458sd000036CAbc03sc00i00
+DRIVER: /sys/bus/pci/drivers/nouveau
+

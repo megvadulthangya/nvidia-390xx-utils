@@ -1,0 +1,16 @@
+$ 
+ls -la /dev/dri 2>&1
+ls -la /dev/fb* 2>&1
+cat /proc/fb 2>&1
+
+
+összesen 0
+drwxr-xr-x   3 root root        100 dec   22 16.58 .
+drwxr-xr-x  20 root root       4340 dec   22 16.58 ..
+drwxr-xr-x   2 root root         80 dec   22 16.58 by-path
+crw-rw----+  1 root video  226,   0 dec   22 16.59 card0
+crw-rw-rw-   1 root render 226, 128 dec   22 16.58 renderD128
+crw-rw---- 1 root video 29, 0 dec   22 16.58 /dev/fb0
+0 nouveaudrmfb
+
+[exit status: 0]

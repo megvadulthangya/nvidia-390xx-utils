@@ -1,0 +1,163 @@
+$ 
+pacman -Qi xlibre-xserver xlibre-xserver-common xlibre-video-nouveau \
+    mesa lib32-mesa xf86-video-nouveau lightdm 2>&1
+
+
+Név                                    : xlibre-xserver
+Verzió                                 : 25.2.3-1
+Leírás                                 : XLibre Xserver
+Architektúra                           : x86_64
+Webcím                                 : https://xlibre.net
+Licencek                               : BSD-3-Clause  HPND  HPND-sell-variant  ICU  ISC  LicenseRef-Adobe-Display-PostScript  LicenseRef-DEC-3-Clause  LicenseRef-HPND-sell-MIT-disclaimer-xserver  MIT  MIT-open-group  NTP  SGI-B-2.0  SMLNJ  X11  X11-distribute-modifications-variant
+Csoportok                              : xlibre
+Szolgáltatja                           : X-ABI-EXTENSION_VERSION=11.0  X-ABI-VIDEODRV_VERSION=28.0  X-ABI-XINPUT_VERSION=26.0  x-server  xorg-server  x11win-server
+Függőségek                             : libsystemd.so=0-64  dbus  glibc  libbsd  libdrm  libepoxy  libgl  libpciaccess  libtirpc  libunwind  libudev.so=1-64  libxau  libxcvt  libxdmcp  libxfont2  libxshmfence  nettle  pixman  sh  xlibre-xserver-common
+Nem kötelező függőségek                : Nincs
+Szükséges a következőhöz:              : lightdm  xlibre-input-libinput  xlibre-meta  xlibre-video-amdgpu  xlibre-video-ati  xlibre-video-nouveau
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : glamor-egl  nvidia-utils<=331.20  xf86-video-modesetting  xlibre-xserver-beta  xorg-server
+Lecseréli                              : glamor-egl  xf86-video-modesetting
+Telepített méret                       : 6,11 MiB
+Csomagoló                              : XLibre for Arch Linux Maintainers
+Összeállítás dátuma                    : 2026. nov. 9., hétfő, 20:07:26 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:51:39 CET
+Telepítés oka                          : Egy másik csomag függőségeként lett telepítve
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : SHA-256-összeg  Aláírás
+
+Név                                    : xlibre-xserver-common
+Verzió                                 : 25.2.3-1
+Leírás                                 : XLibre server common files
+Architektúra                           : x86_64
+Webcím                                 : https://xlibre.net
+Licencek                               : BSD-3-Clause  HPND  HPND-sell-variant  ICU  ISC  LicenseRef-Adobe-Display-PostScript  LicenseRef-DEC-3-Clause  LicenseRef-HPND-sell-MIT-disclaimer-xserver  MIT  MIT-open-group  NTP  SGI-B-2.0  SMLNJ  X11  X11-distribute-modifications-variant
+Csoportok                              : xlibre
+Szolgáltatja                           : xorg-server-common
+Függőségek                             : xkeyboard-config  xorg-setxkbmap  xorg-xkbcomp
+Nem kötelező függőségek                : Nincs
+Szükséges a következőhöz:              : xlibre-xserver
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : xlibre-xserver-common-beta  xorg-server-common
+Lecseréli                              : Nincs
+Telepített méret                       : 118,62 KiB
+Csomagoló                              : XLibre for Arch Linux Maintainers
+Összeállítás dátuma                    : 2026. nov. 9., hétfő, 20:07:26 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:51:39 CET
+Telepítés oka                          : Egy másik csomag függőségeként lett telepítve
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : SHA-256-összeg  Aláírás
+
+Név                                    : xlibre-video-nouveau
+Verzió                                 : 25.0.1-51
+Leírás                                 : XLibre Open Source 3D acceleration driver for nVidia cards
+Architektúra                           : x86_64
+Webcím                                 : https://github.com/X11Libre/xf86-video-nouveau
+Licencek                               : MIT
+Csoportok                              : xlibre-drivers
+Szolgáltatja                           : xf86-video-nouveau
+Függőségek                             : glibc  libdrm  mesa  libudev.so=1-64  xlibre-xserver
+Nem kötelező függőségek                : Nincs
+Szükséges a következőhöz:              : Nincs
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : X-ABI-VIDEODRV_VERSION<28  X-ABI-VIDEODRV_VERSION>=29  xf86-video-nouveau
+Lecseréli                              : Nincs
+Telepített méret                       : 218,33 KiB
+Csomagoló                              : XLibre for Arch Linux Maintainers
+Összeállítás dátuma                    : 2026. nov. 9., hétfő, 00:12:34 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:57:27 CET
+Telepítés oka                          : Kifejezetten telepített
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : SHA-256-összeg  Aláírás
+
+Név                                    : mesa
+Verzió                                 : 1:26.3.2-2
+Leírás                                 : Open-source OpenGL drivers
+Architektúra                           : x86_64
+Webcím                                 : https://www.mesa3d.org/
+Licencek                               : MIT AND BSD-3-Clause AND SGI-B-2.0
+Csoportok                              : Nincs
+Szolgáltatja                           : libva-mesa-driver=1:26.3.2-2  mesa-libgl=1:26.3.2-2  libva-driver  opengl-driver
+Függőségek                             : expat  glibc  libdrm  libelf  libgcc  libglvnd  libstdc++  libx11  libxcb  libxext  libxshmfence  libxxf86vm  llvm-libs  lm_sensors  spirv-tools  wayland  zlib  zstd
+Nem kötelező függőségek                : opengl-man-pages: for the OpenGL API man pages
+Szükséges a következőhöz:              : gpu-t-git  gst-plugins-bad-libs  gst-plugins-base-libs  lib32-mesa  libglvnd  vivaldi  xlibre-video-amdgpu  xlibre-video-ati  xlibre-video-nouveau
+Nem kötelező függőségek a következőhöz : cpu-x  libva
+Ütközik ezzel                          : libva-mesa-driver<1:24.2.7-1  mesa-libgl<17.0.1-2
+Lecseréli                              : libva-mesa-driver<1:24.2.7-1  mesa-libgl<17.0.1-2
+Telepített méret                       : 54,62 MiB
+Csomagoló                              : Robin Candau <antiz@archlinux.org>
+Összeállítás dátuma                    : 2026. dec. 19., szombat, 12:09:28 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:49:44 CET
+Telepítés oka                          : Egy másik csomag függőségeként lett telepítve
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : Aláírás
+
+Név                                    : lib32-mesa
+Verzió                                 : 1:26.3.2-2
+Leírás                                 : Open-source OpenGL drivers - 32-bit
+Architektúra                           : x86_64
+Webcím                                 : https://www.mesa3d.org/
+Licencek                               : MIT AND BSD-3-Clause AND SGI-B-2.0
+Csoportok                              : Nincs
+Szolgáltatja                           : lib32-libva-mesa-driver=1:26.3.2-2  lib32-mesa-libgl=1:26.3.2-2  lib32-libva-driver  lib32-opengl-driver
+Függőségek                             : lib32-expat  lib32-gcc-libs  lib32-glibc  lib32-libdrm  lib32-libelf  lib32-libglvnd  lib32-libx11  lib32-libxcb  lib32-libxext  lib32-libxshmfence  lib32-libxxf86vm  lib32-llvm-libs  lib32-lm_sensors  lib32-spirv-tools  lib32-wayland  lib32-zlib  lib32-zstd  mesa
+Nem kötelező függőségek                : opengl-man-pages: for the OpenGL API man pages
+Szükséges a következőhöz:              : lib32-libglvnd
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : lib32-libva-mesa-driver<1:24.2.7-1  lib32-mesa-libgl<17.0.1-2
+Lecseréli                              : lib32-libva-mesa-driver<1:24.2.7-1  lib32-mesa-libgl<17.0.1-2
+Telepített méret                       : 55,13 MiB
+Csomagoló                              : Robin Candau <antiz@archlinux.org>
+Összeállítás dátuma                    : 2026. dec. 19., szombat, 18:55:12 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:49:44 CET
+Telepítés oka                          : Kifejezetten telepített
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : Aláírás
+
+Név                                    : xlibre-video-nouveau
+Verzió                                 : 25.0.1-51
+Leírás                                 : XLibre Open Source 3D acceleration driver for nVidia cards
+Architektúra                           : x86_64
+Webcím                                 : https://github.com/X11Libre/xf86-video-nouveau
+Licencek                               : MIT
+Csoportok                              : xlibre-drivers
+Szolgáltatja                           : xf86-video-nouveau
+Függőségek                             : glibc  libdrm  mesa  libudev.so=1-64  xlibre-xserver
+Nem kötelező függőségek                : Nincs
+Szükséges a következőhöz:              : Nincs
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : X-ABI-VIDEODRV_VERSION<28  X-ABI-VIDEODRV_VERSION>=29  xf86-video-nouveau
+Lecseréli                              : Nincs
+Telepített méret                       : 218,33 KiB
+Csomagoló                              : XLibre for Arch Linux Maintainers
+Összeállítás dátuma                    : 2026. nov. 9., hétfő, 00:12:34 CET
+Telepítés dátuma                       : 2026. dec. 22., kedd, 16:57:27 CET
+Telepítés oka                          : Kifejezetten telepített
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : SHA-256-összeg  Aláírás
+
+Név                                    : lightdm
+Verzió                                 : 1:1.33.1-1
+Leírás                                 : A lightweight display manager
+Architektúra                           : x86_64
+Webcím                                 : https://github.com/canonical/lightdm
+Licencek                               : GPL-3.0-only
+Csoportok                              : Nincs
+Szolgáltatja                           : Nincs
+Függőségek                             : audit  bash  glib2  glibc  libgcc  libgcrypt  libx11  libxcb  libxdmcp  libxklavier  pam  polkit  xorg-server  xorg-xmodmap  xorg-xrdb
+Nem kötelező függőségek                : accountsservice: Enhanced user accounts handling [telepítve]
+                                         lightdm-gtk-greeter: GTK greeter [telepítve]
+                                         xorg-server-xephyr: LightDM test mode
+Szükséges a következőhöz:              : lightdm-gtk-greeter
+Nem kötelező függőségek a következőhöz : Nincs
+Ütközik ezzel                          : Nincs
+Lecseréli                              : Nincs
+Telepített méret                       : 1112,42 KiB
+Csomagoló                              : Christian Hesse <eworm@archlinux.org>
+Összeállítás dátuma                    : 2026. aug. 18., kedd, 15:19:53 CEST
+Telepítés dátuma                       : 2026. dec. 19., szombat, 20:46:51 CET
+Telepítés oka                          : Kifejezetten telepített
+Telepítési parancsfájl                 : Nem
+Érvényesítette:                        : Aláírás
+
+
+[exit status: 0]

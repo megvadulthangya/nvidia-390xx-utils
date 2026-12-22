@@ -1,0 +1,47 @@
+
+
+========================================
+DATE
+========================================
+
+2026-12-22T17:10:23+01:00
+               Local time: k 2026-12-22 17:10:23 CET
+           Universal time: k 2026-12-22 16:10:23 UTC
+                 RTC time: k 2026-12-22 16:10:23
+                Time zone: Europe/Budapest (CET, +0100)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+
+
+========================================
+OS
+========================================
+
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archlinux.org/"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://gitlab.archlinux.org/groups/archlinux/-/issues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
+Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64 GNU/Linux
+
+
+========================================
+SESSION
+========================================
+
+DISPLAY=:0.0
+WAYLAND_DISPLAY=
+XDG_SESSION_TYPE=x11
+XDG_SESSION_ID=2
+SESSION  UID USER     SEAT  LEADER CLASS   TTY IDLE SINCE
+      2 1000 testelek seat0 780    user    -   no   -
+      3 1000 testelek -     834    manager -   no   -
+
+2 sessions listed.

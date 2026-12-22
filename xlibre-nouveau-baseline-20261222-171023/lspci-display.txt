@@ -1,0 +1,8 @@
+$ lspci -nnk -d ::0300
+
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] [10de:1380] (rev a2)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: nouveau
+	Kernel modules: nouveau
+
+[exit status: 0]

@@ -1,0 +1,13 @@
+$ 
+find /var/log /home -maxdepth 5 -type f \
+    \( -name "Xorg.*.log" -o -name "Xorg.*.log.old" \
+       -o -name "x-0.log" -o -name "seat0-greeter.log" \) \
+    -print 2>/dev/null
+
+
+/var/log/Xorg.1.log
+/var/log/Xorg.0.log.old
+/var/log/Xorg.0.log
+/home/testelek/xlibre-nouveau-baseline-20261222-171023/xorg/Xorg.1.log
+
+[exit status: 1]

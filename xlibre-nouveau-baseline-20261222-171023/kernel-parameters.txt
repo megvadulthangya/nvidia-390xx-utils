@@ -1,0 +1,18 @@
+$ 
+cat /proc/cmdline
+echo
+for f in /sys/module/nouveau/parameters/* \
+         /sys/module/simpledrm/parameters/* \
+         /sys/module/drm/parameters/*; do
+    [ -r "$f" ] && printf "%s: %s\n" "$f" "$(cat "$f")"
+done
+
+
+root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+
+/sys/module/nouveau/parameters/keep_gsp_logging: N
+/sys/module/drm/parameters/edid_firmware: 
+/sys/module/drm/parameters/panic_qr_version: 40
+/sys/module/drm/parameters/panic_screen: qr_code
+
+[exit status: 1]

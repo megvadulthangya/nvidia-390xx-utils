@@ -1,0 +1,120 @@
+$ lsmod
+
+Module                  Size  Used by
+snd_seq_dummy          16384  0
+snd_hrtimer            16384  1
+snd_seq               135168  7 snd_seq_dummy
+intel_rapl_msr         24576  0
+vfat                   28672  1
+intel_rapl_common      53248  1 intel_rapl_msr
+fat                   114688  1 vfat
+intel_uncore_frequency    12288  0
+intel_uncore_frequency_common    16384  1 intel_uncore_frequency
+snd_hda_codec_alc882    20480  1
+intel_tcc_cooling      12288  0
+snd_soc_avs           270336  0
+x86_pkg_temp_thermal    16384  0
+snd_hda_codec_realtek_lib    65536  1 snd_hda_codec_alc882
+snd_hda_codec_nvhdmi    16384  1
+intel_powerclamp       24576  0
+snd_hda_codec_hdmi     61440  1 snd_hda_codec_nvhdmi
+snd_hda_codec_generic   114688  2 snd_hda_codec_realtek_lib,snd_hda_codec_alc882
+snd_soc_hda_codec      28672  1 snd_soc_avs
+coretemp               24576  0
+snd_usb_audio         638976  1
+snd_hda_ext_core       36864  2 snd_soc_avs,snd_soc_hda_codec
+snd_hda_intel          73728  2
+snd_usbmidi_lib        53248  1 snd_usb_audio
+kvm_intel             528384  0
+snd_hda_codec         229376  8 snd_hda_codec_generic,snd_soc_avs,snd_hda_codec_hdmi,snd_soc_hda_codec,snd_hda_intel,snd_hda_codec_nvhdmi,snd_hda_codec_realtek_lib,snd_hda_codec_alc882
+snd_soc_core          458752  2 snd_soc_avs,snd_soc_hda_codec
+snd_hda_core          151552  8 snd_hda_codec_generic,snd_soc_avs,snd_hda_codec_hdmi,snd_soc_hda_codec,snd_hda_intel,snd_hda_ext_core,snd_hda_codec,snd_hda_codec_realtek_lib
+snd_ump                45056  1 snd_usb_audio
+kvm                  1527808  1 kvm_intel
+snd_intel_dspcfg       49152  2 snd_soc_avs,snd_hda_intel
+snd_rawmidi            53248  2 snd_usbmidi_lib,snd_ump
+snd_compress           36864  2 snd_soc_avs,snd_soc_core
+iTCO_wdt               16384  0
+intel_pmc_bxt          16384  1 iTCO_wdt
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+ac97_bus               12288  1 snd_soc_core
+ee1004                 16384  0
+snd_seq_device         16384  3 snd_seq,snd_ump,snd_rawmidi
+snd_hwdep              24576  2 snd_usb_audio,snd_hda_codec
+mei_hdcp               28672  0
+snd_pcm_dmaengine      20480  1 snd_soc_core
+r8169                 163840  0
+mei_pxp                20480  0
+snd_pcm               229376  9 snd_soc_avs,snd_hda_codec_hdmi,snd_hda_intel,snd_usb_audio,snd_hda_codec,snd_compress,snd_soc_core,snd_hda_core,snd_pcm_dmaengine
+irqbypass              16384  1 kvm
+aesni_intel           102400  0
+realtek                77824  1
+gf128mul               12288  1 aesni_intel
+cfg80211             1642496  0
+snd_timer              57344  3 snd_seq,snd_hrtimer,snd_pcm
+rapl                   20480  0
+intel_cstate           20480  0
+phy_package            16384  1 realtek
+pcspkr                 12288  0
+i2c_i801               40960  0
+snd                   159744  25 snd_hda_codec_generic,snd_seq,snd_seq_device,snd_hda_codec_hdmi,snd_soc_hda_codec,snd_hwdep,snd_hda_intel,snd_usb_audio,snd_usbmidi_lib,snd_hda_codec,snd_timer,snd_hda_codec_realtek_lib,snd_compress,snd_soc_core,snd_ump,snd_pcm,snd_rawmidi
+intel_uncore          282624  0
+mdio_devres            12288  1 r8169
+libphy                233472  4 r8169,mdio_devres,realtek,phy_package
+mc                     98304  1 snd_usb_audio
+soundcore              16384  1 snd
+i2c_smbus              20480  1 i2c_i801
+i2c_mux                20480  1 i2c_i801
+intel_pmc_core        188416  0
+rfkill                 45056  2 cfg80211
+mdio_bus               28672  4 r8169,libphy,realtek,phy_package
+pmt_telemetry          16384  1 intel_pmc_core
+intel_oc_wdt           12288  0
+pmt_discovery          20480  1 pmt_telemetry
+mousedev               28672  0
+pmt_class              20480  2 pmt_telemetry,pmt_discovery
+joydev                 24576  0
+intel_pmc_ssram_telemetry    20480  1 intel_pmc_core
+mei_me                 65536  2
+intel_pmc_pwrm_telemetry    12288  1 intel_pmc_ssram_telemetry
+mei                   217088  5 mei_hdcp,mei_pxp,mei_me
+intel_vsec             28672  3 intel_pmc_ssram_telemetry,intel_pmc_pwrm_telemetry,pmt_telemetry
+acpi_pad              184320  0
+mac_hid                12288  0
+xt_hl                  12288  22
+ip6t_rt                12288  3
+ipt_REJECT             12288  1
+nf_reject_ipv4         16384  1 ipt_REJECT
+xt_LOG                 12288  1
+nf_log_syslog          24576  1
+nft_limit              16384  2
+xt_limit               12288  0
+xt_addrtype            12288  4
+xt_tcpudp              12288  60
+xt_conntrack           12288  14
+nf_conntrack          208896  1 xt_conntrack
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+nft_compat             20480  105
+x_tables               69632  9 xt_conntrack,nft_compat,xt_LOG,xt_tcpudp,xt_addrtype,ip6t_rt,ipt_REJECT,xt_limit,xt_hl
+nf_tables             401408  578 nft_compat,nft_limit
+zram                   81920  1
+842_decompress         20480  1 zram
+842_compress           24576  1 zram
+lz4hc_compress         20480  1 zram
+nouveau              3788800  2
+uas                    32768  0
+drm_ttm_helper         20480  1 nouveau
+ttm                   155648  2 drm_ttm_helper,nouveau
+usb_storage            94208  3 uas
+gpu_sched              77824  1 nouveau
+i2c_algo_bit           24576  1 nouveau
+drm_gpuvm              57344  1 nouveau
+drm_exec               16384  2 drm_gpuvm,nouveau
+video                  81920  1 nouveau
+mxm_wmi                12288  1 nouveau
+wmi                    40960  3 video,mxm_wmi,nouveau
+drm_display_helper    307200  1 nouveau
+cec                   106496  1 drm_display_helper
+
+[exit status: 0]

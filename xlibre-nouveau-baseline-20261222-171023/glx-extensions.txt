@@ -1,0 +1,18 @@
+$ 
+glxinfo 2>&1 | grep -Ei "server glx|client glx|GLX version|GLX extensions|OpenGL vendor|OpenGL renderer|OpenGL version|direct rendering"
+
+
+direct rendering: Yes
+server glx vendor string: SGI
+server glx version string: 1.4
+server glx extensions:
+client glx vendor string: Mesa Project and SGI
+client glx version string: 1.4
+client glx extensions:
+GLX version: 1.4
+GLX extensions:
+OpenGL vendor string: Mesa
+OpenGL renderer string: llvmpipe (LLVM 23.1.7, 256 bits)
+OpenGL version string: 4.6 (Compatibility Profile) Mesa 26.3.2-arch1.2
+
+[exit status: 0]

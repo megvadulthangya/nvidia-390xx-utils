@@ -1,0 +1,12 @@
+$ 
+find /usr/lib/xorg/modules -maxdepth 3 -type f \
+    \( -iname "*nouveau*" -o -iname "*modeset*" -o -iname "*glamor*" \
+       -o -iname "*glx*" -o -iname "*nvidia*" \) -print 2>&1
+
+
+/usr/lib/xorg/modules/xlibre-25/drivers/modesetting_drv.so
+/usr/lib/xorg/modules/xlibre-25/drivers/nouveau_drv.so
+/usr/lib/xorg/modules/xlibre-25/extensions/libglx.so
+/usr/lib/xorg/modules/xlibre-25/libglamoregl.so
+
+[exit status: 0]

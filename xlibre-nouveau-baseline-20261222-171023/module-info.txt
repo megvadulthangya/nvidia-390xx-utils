@@ -1,0 +1,614 @@
+$ 
+for m in nouveau simpledrm drm; do
+    echo "===== $m ====="
+    modinfo "$m" 2>&1
+done
+
+
+===== nouveau =====
+filename:       /lib/modules/7.3.9-arch1-1/kernel/drivers/gpu/drm/nouveau/nouveau.ko.zst
+firmware:       nvidia/gp100/acr/ucode_load.bin
+firmware:       nvidia/gp100/acr/bl.bin
+firmware:       nvidia/gm206/acr/ucode_load.bin
+firmware:       nvidia/gm206/acr/bl.bin
+firmware:       nvidia/gm204/acr/ucode_load.bin
+firmware:       nvidia/gm204/acr/bl.bin
+firmware:       nvidia/gm200/acr/ucode_load.bin
+firmware:       nvidia/gm200/acr/bl.bin
+firmware:       nvidia/gp100/acr/ucode_unload.bin
+firmware:       nvidia/gm206/acr/ucode_unload.bin
+firmware:       nvidia/gm204/acr/ucode_unload.bin
+firmware:       nvidia/gm200/acr/ucode_unload.bin
+firmware:       nvidia/gp107/acr/ucode_load.bin
+firmware:       nvidia/gp107/acr/bl.bin
+firmware:       nvidia/gp106/acr/ucode_load.bin
+firmware:       nvidia/gp106/acr/bl.bin
+firmware:       nvidia/gp104/acr/ucode_load.bin
+firmware:       nvidia/gp104/acr/bl.bin
+firmware:       nvidia/gp102/acr/ucode_load.bin
+firmware:       nvidia/gp102/acr/bl.bin
+firmware:       nvidia/gp107/acr/ucode_unload.bin
+firmware:       nvidia/gp107/acr/unload_bl.bin
+firmware:       nvidia/gp106/acr/ucode_unload.bin
+firmware:       nvidia/gp106/acr/unload_bl.bin
+firmware:       nvidia/gp104/acr/ucode_unload.bin
+firmware:       nvidia/gp104/acr/unload_bl.bin
+firmware:       nvidia/gp102/acr/ucode_unload.bin
+firmware:       nvidia/gp102/acr/unload_bl.bin
+firmware:       nvidia/gp108/acr/ucode_load.bin
+firmware:       nvidia/gp108/acr/bl.bin
+firmware:       nvidia/gp108/acr/ucode_unload.bin
+firmware:       nvidia/gp108/acr/unload_bl.bin
+firmware:       nvidia/gv100/acr/ucode_load.bin
+firmware:       nvidia/gv100/acr/bl.bin
+firmware:       nvidia/gv100/acr/ucode_unload.bin
+firmware:       nvidia/gv100/acr/unload_bl.bin
+firmware:       nvidia/tu117/acr/ucode_ahesasc.bin
+firmware:       nvidia/tu117/acr/bl.bin
+firmware:       nvidia/tu116/acr/ucode_ahesasc.bin
+firmware:       nvidia/tu116/acr/bl.bin
+firmware:       nvidia/tu106/acr/ucode_ahesasc.bin
+firmware:       nvidia/tu106/acr/bl.bin
+firmware:       nvidia/tu104/acr/ucode_ahesasc.bin
+firmware:       nvidia/tu104/acr/bl.bin
+firmware:       nvidia/tu102/acr/ucode_ahesasc.bin
+firmware:       nvidia/tu102/acr/bl.bin
+firmware:       nvidia/tu117/acr/ucode_asb.bin
+firmware:       nvidia/tu116/acr/ucode_asb.bin
+firmware:       nvidia/tu106/acr/ucode_asb.bin
+firmware:       nvidia/tu104/acr/ucode_asb.bin
+firmware:       nvidia/tu102/acr/ucode_asb.bin
+firmware:       nvidia/tu117/acr/ucode_unload.bin
+firmware:       nvidia/tu117/acr/unload_bl.bin
+firmware:       nvidia/tu116/acr/ucode_unload.bin
+firmware:       nvidia/tu116/acr/unload_bl.bin
+firmware:       nvidia/tu106/acr/ucode_unload.bin
+firmware:       nvidia/tu106/acr/unload_bl.bin
+firmware:       nvidia/tu104/acr/ucode_unload.bin
+firmware:       nvidia/tu104/acr/unload_bl.bin
+firmware:       nvidia/tu102/acr/ucode_unload.bin
+firmware:       nvidia/tu102/acr/unload_bl.bin
+firmware:       nvidia/ga107/acr/ucode_ahesasc.bin
+firmware:       nvidia/ga106/acr/ucode_ahesasc.bin
+firmware:       nvidia/ga104/acr/ucode_ahesasc.bin
+firmware:       nvidia/ga103/acr/ucode_ahesasc.bin
+firmware:       nvidia/ga102/acr/ucode_ahesasc.bin
+firmware:       nvidia/ga107/acr/ucode_asb.bin
+firmware:       nvidia/ga106/acr/ucode_asb.bin
+firmware:       nvidia/ga104/acr/ucode_asb.bin
+firmware:       nvidia/ga103/acr/ucode_asb.bin
+firmware:       nvidia/ga102/acr/ucode_asb.bin
+firmware:       nvidia/ga107/acr/ucode_unload.bin
+firmware:       nvidia/ga106/acr/ucode_unload.bin
+firmware:       nvidia/ga104/acr/ucode_unload.bin
+firmware:       nvidia/ga103/acr/ucode_unload.bin
+firmware:       nvidia/ga102/acr/ucode_unload.bin
+firmware:       nvidia/gp108/nvdec/scrubber.bin
+firmware:       nvidia/gp107/nvdec/scrubber.bin
+firmware:       nvidia/gp106/nvdec/scrubber.bin
+firmware:       nvidia/gp104/nvdec/scrubber.bin
+firmware:       nvidia/gp102/nvdec/scrubber.bin
+firmware:       nvidia/gv100/nvdec/scrubber.bin
+firmware:       nvidia/tu117/nvdec/scrubber.bin
+firmware:       nvidia/tu116/nvdec/scrubber.bin
+firmware:       nvidia/tu106/nvdec/scrubber.bin
+firmware:       nvidia/tu104/nvdec/scrubber.bin
+firmware:       nvidia/tu102/nvdec/scrubber.bin
+firmware:       nvidia/ga107/nvdec/scrubber.bin
+firmware:       nvidia/ga106/nvdec/scrubber.bin
+firmware:       nvidia/ga104/nvdec/scrubber.bin
+firmware:       nvidia/ga103/nvdec/scrubber.bin
+firmware:       nvidia/ga102/nvdec/scrubber.bin
+firmware:       nvidia/tu106/gsp/gsp-570.144.bin
+firmware:       nvidia/tu106/gsp/bootloader-570.144.bin
+firmware:       nvidia/tu106/gsp/booter_unload-570.144.bin
+firmware:       nvidia/tu106/gsp/booter_load-570.144.bin
+firmware:       nvidia/tu104/gsp/gsp-570.144.bin
+firmware:       nvidia/tu104/gsp/bootloader-570.144.bin
+firmware:       nvidia/tu104/gsp/booter_unload-570.144.bin
+firmware:       nvidia/tu104/gsp/booter_load-570.144.bin
+firmware:       nvidia/tu102/gsp/gsp-570.144.bin
+firmware:       nvidia/tu102/gsp/bootloader-570.144.bin
+firmware:       nvidia/tu102/gsp/booter_unload-570.144.bin
+firmware:       nvidia/tu102/gsp/booter_load-570.144.bin
+firmware:       nvidia/tu106/gsp/gsp-535.113.01.bin
+firmware:       nvidia/tu106/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/tu106/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/tu106/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/tu104/gsp/gsp-535.113.01.bin
+firmware:       nvidia/tu104/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/tu104/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/tu104/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/tu102/gsp/gsp-535.113.01.bin
+firmware:       nvidia/tu102/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/tu102/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/tu102/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/tu117/gsp/gsp-570.144.bin
+firmware:       nvidia/tu117/gsp/bootloader-570.144.bin
+firmware:       nvidia/tu117/gsp/booter_unload-570.144.bin
+firmware:       nvidia/tu117/gsp/booter_load-570.144.bin
+firmware:       nvidia/tu116/gsp/gsp-570.144.bin
+firmware:       nvidia/tu116/gsp/bootloader-570.144.bin
+firmware:       nvidia/tu116/gsp/booter_unload-570.144.bin
+firmware:       nvidia/tu116/gsp/booter_load-570.144.bin
+firmware:       nvidia/tu117/gsp/gsp-535.113.01.bin
+firmware:       nvidia/tu117/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/tu117/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/tu117/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/tu116/gsp/gsp-535.113.01.bin
+firmware:       nvidia/tu116/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/tu116/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/tu116/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga100/gsp/gsp-570.144.bin
+firmware:       nvidia/ga100/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga100/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga100/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga100/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga100/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga100/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga100/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga107/gsp/gsp-570.144.bin
+firmware:       nvidia/ga107/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga107/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga107/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga106/gsp/gsp-570.144.bin
+firmware:       nvidia/ga106/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga106/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga106/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga104/gsp/gsp-570.144.bin
+firmware:       nvidia/ga104/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga104/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga104/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga103/gsp/gsp-570.144.bin
+firmware:       nvidia/ga103/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga103/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga103/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga102/gsp/gsp-570.144.bin
+firmware:       nvidia/ga102/gsp/bootloader-570.144.bin
+firmware:       nvidia/ga102/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ga102/gsp/booter_load-570.144.bin
+firmware:       nvidia/ga107/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga107/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga107/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga107/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga106/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga106/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga106/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga106/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga104/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga104/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga104/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga104/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga103/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga103/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga103/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga103/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ga102/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ga102/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ga102/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ga102/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/gh100/gsp/gsp-570.144.bin
+firmware:       nvidia/gh100/gsp/bootloader-570.144.bin
+firmware:       nvidia/gh100/gsp/fmc-570.144.bin
+firmware:       nvidia/ad107/gsp/gsp-570.144.bin
+firmware:       nvidia/ad107/gsp/bootloader-570.144.bin
+firmware:       nvidia/ad107/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ad107/gsp/booter_load-570.144.bin
+firmware:       nvidia/ad106/gsp/gsp-570.144.bin
+firmware:       nvidia/ad106/gsp/bootloader-570.144.bin
+firmware:       nvidia/ad106/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ad106/gsp/booter_load-570.144.bin
+firmware:       nvidia/ad104/gsp/gsp-570.144.bin
+firmware:       nvidia/ad104/gsp/bootloader-570.144.bin
+firmware:       nvidia/ad104/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ad104/gsp/booter_load-570.144.bin
+firmware:       nvidia/ad103/gsp/gsp-570.144.bin
+firmware:       nvidia/ad103/gsp/bootloader-570.144.bin
+firmware:       nvidia/ad103/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ad103/gsp/booter_load-570.144.bin
+firmware:       nvidia/ad102/gsp/gsp-570.144.bin
+firmware:       nvidia/ad102/gsp/bootloader-570.144.bin
+firmware:       nvidia/ad102/gsp/booter_unload-570.144.bin
+firmware:       nvidia/ad102/gsp/booter_load-570.144.bin
+firmware:       nvidia/ad107/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ad107/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ad107/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ad107/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ad106/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ad106/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ad106/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ad106/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ad104/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ad104/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ad104/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ad104/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ad103/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ad103/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ad103/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ad103/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/ad102/gsp/gsp-535.113.01.bin
+firmware:       nvidia/ad102/gsp/bootloader-535.113.01.bin
+firmware:       nvidia/ad102/gsp/booter_unload-535.113.01.bin
+firmware:       nvidia/ad102/gsp/booter_load-535.113.01.bin
+firmware:       nvidia/gb102/gsp/gsp-570.144.bin
+firmware:       nvidia/gb102/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb102/gsp/fmc-570.144.bin
+firmware:       nvidia/gb100/gsp/gsp-570.144.bin
+firmware:       nvidia/gb100/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb100/gsp/fmc-570.144.bin
+firmware:       nvidia/gb207/gsp/gsp-570.144.bin
+firmware:       nvidia/gb207/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb207/gsp/fmc-570.144.bin
+firmware:       nvidia/gb206/gsp/gsp-570.144.bin
+firmware:       nvidia/gb206/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb206/gsp/fmc-570.144.bin
+firmware:       nvidia/gb205/gsp/gsp-570.144.bin
+firmware:       nvidia/gb205/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb205/gsp/fmc-570.144.bin
+firmware:       nvidia/gb203/gsp/gsp-570.144.bin
+firmware:       nvidia/gb203/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb203/gsp/fmc-570.144.bin
+firmware:       nvidia/gb202/gsp/gsp-570.144.bin
+firmware:       nvidia/gb202/gsp/bootloader-570.144.bin
+firmware:       nvidia/gb202/gsp/fmc-570.144.bin
+firmware:       nvidia/gm206/gr/sw_method_init.bin
+firmware:       nvidia/gm206/gr/sw_bundle_init.bin
+firmware:       nvidia/gm206/gr/sw_nonctx.bin
+firmware:       nvidia/gm206/gr/sw_ctx.bin
+firmware:       nvidia/gm206/gr/gpccs_sig.bin
+firmware:       nvidia/gm206/gr/gpccs_data.bin
+firmware:       nvidia/gm206/gr/gpccs_inst.bin
+firmware:       nvidia/gm206/gr/gpccs_bl.bin
+firmware:       nvidia/gm206/gr/fecs_sig.bin
+firmware:       nvidia/gm206/gr/fecs_data.bin
+firmware:       nvidia/gm206/gr/fecs_inst.bin
+firmware:       nvidia/gm206/gr/fecs_bl.bin
+firmware:       nvidia/gm204/gr/sw_method_init.bin
+firmware:       nvidia/gm204/gr/sw_bundle_init.bin
+firmware:       nvidia/gm204/gr/sw_nonctx.bin
+firmware:       nvidia/gm204/gr/sw_ctx.bin
+firmware:       nvidia/gm204/gr/gpccs_sig.bin
+firmware:       nvidia/gm204/gr/gpccs_data.bin
+firmware:       nvidia/gm204/gr/gpccs_inst.bin
+firmware:       nvidia/gm204/gr/gpccs_bl.bin
+firmware:       nvidia/gm204/gr/fecs_sig.bin
+firmware:       nvidia/gm204/gr/fecs_data.bin
+firmware:       nvidia/gm204/gr/fecs_inst.bin
+firmware:       nvidia/gm204/gr/fecs_bl.bin
+firmware:       nvidia/gm200/gr/sw_method_init.bin
+firmware:       nvidia/gm200/gr/sw_bundle_init.bin
+firmware:       nvidia/gm200/gr/sw_nonctx.bin
+firmware:       nvidia/gm200/gr/sw_ctx.bin
+firmware:       nvidia/gm200/gr/gpccs_sig.bin
+firmware:       nvidia/gm200/gr/gpccs_data.bin
+firmware:       nvidia/gm200/gr/gpccs_inst.bin
+firmware:       nvidia/gm200/gr/gpccs_bl.bin
+firmware:       nvidia/gm200/gr/fecs_sig.bin
+firmware:       nvidia/gm200/gr/fecs_data.bin
+firmware:       nvidia/gm200/gr/fecs_inst.bin
+firmware:       nvidia/gm200/gr/fecs_bl.bin
+firmware:       nvidia/gp100/gr/sw_method_init.bin
+firmware:       nvidia/gp100/gr/sw_bundle_init.bin
+firmware:       nvidia/gp100/gr/sw_nonctx.bin
+firmware:       nvidia/gp100/gr/sw_ctx.bin
+firmware:       nvidia/gp100/gr/gpccs_sig.bin
+firmware:       nvidia/gp100/gr/gpccs_data.bin
+firmware:       nvidia/gp100/gr/gpccs_inst.bin
+firmware:       nvidia/gp100/gr/gpccs_bl.bin
+firmware:       nvidia/gp100/gr/fecs_sig.bin
+firmware:       nvidia/gp100/gr/fecs_data.bin
+firmware:       nvidia/gp100/gr/fecs_inst.bin
+firmware:       nvidia/gp100/gr/fecs_bl.bin
+firmware:       nvidia/gp102/gr/sw_method_init.bin
+firmware:       nvidia/gp102/gr/sw_bundle_init.bin
+firmware:       nvidia/gp102/gr/sw_nonctx.bin
+firmware:       nvidia/gp102/gr/sw_ctx.bin
+firmware:       nvidia/gp102/gr/gpccs_sig.bin
+firmware:       nvidia/gp102/gr/gpccs_data.bin
+firmware:       nvidia/gp102/gr/gpccs_inst.bin
+firmware:       nvidia/gp102/gr/gpccs_bl.bin
+firmware:       nvidia/gp102/gr/fecs_sig.bin
+firmware:       nvidia/gp102/gr/fecs_data.bin
+firmware:       nvidia/gp102/gr/fecs_inst.bin
+firmware:       nvidia/gp102/gr/fecs_bl.bin
+firmware:       nvidia/gp106/gr/sw_method_init.bin
+firmware:       nvidia/gp106/gr/sw_bundle_init.bin
+firmware:       nvidia/gp106/gr/sw_nonctx.bin
+firmware:       nvidia/gp106/gr/sw_ctx.bin
+firmware:       nvidia/gp106/gr/gpccs_sig.bin
+firmware:       nvidia/gp106/gr/gpccs_data.bin
+firmware:       nvidia/gp106/gr/gpccs_inst.bin
+firmware:       nvidia/gp106/gr/gpccs_bl.bin
+firmware:       nvidia/gp106/gr/fecs_sig.bin
+firmware:       nvidia/gp106/gr/fecs_data.bin
+firmware:       nvidia/gp106/gr/fecs_inst.bin
+firmware:       nvidia/gp106/gr/fecs_bl.bin
+firmware:       nvidia/gp104/gr/sw_method_init.bin
+firmware:       nvidia/gp104/gr/sw_bundle_init.bin
+firmware:       nvidia/gp104/gr/sw_nonctx.bin
+firmware:       nvidia/gp104/gr/sw_ctx.bin
+firmware:       nvidia/gp104/gr/gpccs_sig.bin
+firmware:       nvidia/gp104/gr/gpccs_data.bin
+firmware:       nvidia/gp104/gr/gpccs_inst.bin
+firmware:       nvidia/gp104/gr/gpccs_bl.bin
+firmware:       nvidia/gp104/gr/fecs_sig.bin
+firmware:       nvidia/gp104/gr/fecs_data.bin
+firmware:       nvidia/gp104/gr/fecs_inst.bin
+firmware:       nvidia/gp104/gr/fecs_bl.bin
+firmware:       nvidia/gp107/gr/sw_method_init.bin
+firmware:       nvidia/gp107/gr/sw_bundle_init.bin
+firmware:       nvidia/gp107/gr/sw_nonctx.bin
+firmware:       nvidia/gp107/gr/sw_ctx.bin
+firmware:       nvidia/gp107/gr/gpccs_sig.bin
+firmware:       nvidia/gp107/gr/gpccs_data.bin
+firmware:       nvidia/gp107/gr/gpccs_inst.bin
+firmware:       nvidia/gp107/gr/gpccs_bl.bin
+firmware:       nvidia/gp107/gr/fecs_sig.bin
+firmware:       nvidia/gp107/gr/fecs_data.bin
+firmware:       nvidia/gp107/gr/fecs_inst.bin
+firmware:       nvidia/gp107/gr/fecs_bl.bin
+firmware:       nvidia/gp108/gr/sw_method_init.bin
+firmware:       nvidia/gp108/gr/sw_bundle_init.bin
+firmware:       nvidia/gp108/gr/sw_nonctx.bin
+firmware:       nvidia/gp108/gr/sw_ctx.bin
+firmware:       nvidia/gp108/gr/gpccs_sig.bin
+firmware:       nvidia/gp108/gr/gpccs_data.bin
+firmware:       nvidia/gp108/gr/gpccs_inst.bin
+firmware:       nvidia/gp108/gr/gpccs_bl.bin
+firmware:       nvidia/gp108/gr/fecs_sig.bin
+firmware:       nvidia/gp108/gr/fecs_data.bin
+firmware:       nvidia/gp108/gr/fecs_inst.bin
+firmware:       nvidia/gp108/gr/fecs_bl.bin
+firmware:       nvidia/gv100/gr/sw_method_init.bin
+firmware:       nvidia/gv100/gr/sw_bundle_init.bin
+firmware:       nvidia/gv100/gr/sw_nonctx.bin
+firmware:       nvidia/gv100/gr/sw_ctx.bin
+firmware:       nvidia/gv100/gr/gpccs_sig.bin
+firmware:       nvidia/gv100/gr/gpccs_data.bin
+firmware:       nvidia/gv100/gr/gpccs_inst.bin
+firmware:       nvidia/gv100/gr/gpccs_bl.bin
+firmware:       nvidia/gv100/gr/fecs_sig.bin
+firmware:       nvidia/gv100/gr/fecs_data.bin
+firmware:       nvidia/gv100/gr/fecs_inst.bin
+firmware:       nvidia/gv100/gr/fecs_bl.bin
+firmware:       nvidia/tu116/gr/sw_veid_bundle_init.bin
+firmware:       nvidia/tu116/gr/sw_method_init.bin
+firmware:       nvidia/tu116/gr/sw_bundle_init.bin
+firmware:       nvidia/tu116/gr/sw_nonctx.bin
+firmware:       nvidia/tu116/gr/sw_ctx.bin
+firmware:       nvidia/tu116/gr/gpccs_sig.bin
+firmware:       nvidia/tu116/gr/gpccs_data.bin
+firmware:       nvidia/tu116/gr/gpccs_inst.bin
+firmware:       nvidia/tu116/gr/gpccs_bl.bin
+firmware:       nvidia/tu116/gr/fecs_sig.bin
+firmware:       nvidia/tu116/gr/fecs_data.bin
+firmware:       nvidia/tu116/gr/fecs_inst.bin
+firmware:       nvidia/tu116/gr/fecs_bl.bin
+firmware:       nvidia/tu117/gr/sw_veid_bundle_init.bin
+firmware:       nvidia/tu117/gr/sw_method_init.bin
+firmware:       nvidia/tu117/gr/sw_bundle_init.bin
+firmware:       nvidia/tu117/gr/sw_nonctx.bin
+firmware:       nvidia/tu117/gr/sw_ctx.bin
+firmware:       nvidia/tu117/gr/gpccs_sig.bin
+firmware:       nvidia/tu117/gr/gpccs_data.bin
+firmware:       nvidia/tu117/gr/gpccs_inst.bin
+firmware:       nvidia/tu117/gr/gpccs_bl.bin
+firmware:       nvidia/tu117/gr/fecs_sig.bin
+firmware:       nvidia/tu117/gr/fecs_data.bin
+firmware:       nvidia/tu117/gr/fecs_inst.bin
+firmware:       nvidia/tu117/gr/fecs_bl.bin
+firmware:       nvidia/tu106/gr/sw_veid_bundle_init.bin
+firmware:       nvidia/tu106/gr/sw_method_init.bin
+firmware:       nvidia/tu106/gr/sw_bundle_init.bin
+firmware:       nvidia/tu106/gr/sw_nonctx.bin
+firmware:       nvidia/tu106/gr/sw_ctx.bin
+firmware:       nvidia/tu106/gr/gpccs_sig.bin
+firmware:       nvidia/tu106/gr/gpccs_data.bin
+firmware:       nvidia/tu106/gr/gpccs_inst.bin
+firmware:       nvidia/tu106/gr/gpccs_bl.bin
+firmware:       nvidia/tu106/gr/fecs_sig.bin
+firmware:       nvidia/tu106/gr/fecs_data.bin
+firmware:       nvidia/tu106/gr/fecs_inst.bin
+firmware:       nvidia/tu106/gr/fecs_bl.bin
+firmware:       nvidia/tu104/gr/sw_veid_bundle_init.bin
+firmware:       nvidia/tu104/gr/sw_method_init.bin
+firmware:       nvidia/tu104/gr/sw_bundle_init.bin
+firmware:       nvidia/tu104/gr/sw_nonctx.bin
+firmware:       nvidia/tu104/gr/sw_ctx.bin
+firmware:       nvidia/tu104/gr/gpccs_sig.bin
+firmware:       nvidia/tu104/gr/gpccs_data.bin
+firmware:       nvidia/tu104/gr/gpccs_inst.bin
+firmware:       nvidia/tu104/gr/gpccs_bl.bin
+firmware:       nvidia/tu104/gr/fecs_sig.bin
+firmware:       nvidia/tu104/gr/fecs_data.bin
+firmware:       nvidia/tu104/gr/fecs_inst.bin
+firmware:       nvidia/tu104/gr/fecs_bl.bin
+firmware:       nvidia/tu102/gr/sw_veid_bundle_init.bin
+firmware:       nvidia/tu102/gr/sw_method_init.bin
+firmware:       nvidia/tu102/gr/sw_bundle_init.bin
+firmware:       nvidia/tu102/gr/sw_nonctx.bin
+firmware:       nvidia/tu102/gr/sw_ctx.bin
+firmware:       nvidia/tu102/gr/gpccs_sig.bin
+firmware:       nvidia/tu102/gr/gpccs_data.bin
+firmware:       nvidia/tu102/gr/gpccs_inst.bin
+firmware:       nvidia/tu102/gr/gpccs_bl.bin
+firmware:       nvidia/tu102/gr/fecs_sig.bin
+firmware:       nvidia/tu102/gr/fecs_data.bin
+firmware:       nvidia/tu102/gr/fecs_inst.bin
+firmware:       nvidia/tu102/gr/fecs_bl.bin
+firmware:       nvidia/ga107/gr/NET_img.bin
+firmware:       nvidia/ga107/gr/gpccs_sig.bin
+firmware:       nvidia/ga107/gr/gpccs_bl.bin
+firmware:       nvidia/ga107/gr/fecs_sig.bin
+firmware:       nvidia/ga107/gr/fecs_bl.bin
+firmware:       nvidia/ga106/gr/NET_img.bin
+firmware:       nvidia/ga106/gr/gpccs_sig.bin
+firmware:       nvidia/ga106/gr/gpccs_bl.bin
+firmware:       nvidia/ga106/gr/fecs_sig.bin
+firmware:       nvidia/ga106/gr/fecs_bl.bin
+firmware:       nvidia/ga104/gr/NET_img.bin
+firmware:       nvidia/ga104/gr/gpccs_sig.bin
+firmware:       nvidia/ga104/gr/gpccs_bl.bin
+firmware:       nvidia/ga104/gr/fecs_sig.bin
+firmware:       nvidia/ga104/gr/fecs_bl.bin
+firmware:       nvidia/ga103/gr/NET_img.bin
+firmware:       nvidia/ga103/gr/gpccs_sig.bin
+firmware:       nvidia/ga103/gr/gpccs_bl.bin
+firmware:       nvidia/ga103/gr/fecs_sig.bin
+firmware:       nvidia/ga103/gr/fecs_bl.bin
+firmware:       nvidia/ga102/gr/NET_img.bin
+firmware:       nvidia/ga102/gr/gpccs_sig.bin
+firmware:       nvidia/ga102/gr/gpccs_bl.bin
+firmware:       nvidia/ga102/gr/fecs_sig.bin
+firmware:       nvidia/ga102/gr/fecs_bl.bin
+firmware:       nvidia/gp107/sec2/sig-1.bin
+firmware:       nvidia/gp107/sec2/image-1.bin
+firmware:       nvidia/gp107/sec2/desc-1.bin
+firmware:       nvidia/gp106/sec2/sig-1.bin
+firmware:       nvidia/gp106/sec2/image-1.bin
+firmware:       nvidia/gp106/sec2/desc-1.bin
+firmware:       nvidia/gp104/sec2/sig-1.bin
+firmware:       nvidia/gp104/sec2/image-1.bin
+firmware:       nvidia/gp104/sec2/desc-1.bin
+firmware:       nvidia/gp102/sec2/sig-1.bin
+firmware:       nvidia/gp102/sec2/image-1.bin
+firmware:       nvidia/gp102/sec2/desc-1.bin
+firmware:       nvidia/gp107/sec2/sig.bin
+firmware:       nvidia/gp107/sec2/image.bin
+firmware:       nvidia/gp107/sec2/desc.bin
+firmware:       nvidia/gp106/sec2/sig.bin
+firmware:       nvidia/gp106/sec2/image.bin
+firmware:       nvidia/gp106/sec2/desc.bin
+firmware:       nvidia/gp104/sec2/sig.bin
+firmware:       nvidia/gp104/sec2/image.bin
+firmware:       nvidia/gp104/sec2/desc.bin
+firmware:       nvidia/gp102/sec2/sig.bin
+firmware:       nvidia/gp102/sec2/image.bin
+firmware:       nvidia/gp102/sec2/desc.bin
+firmware:       nvidia/gv100/sec2/sig.bin
+firmware:       nvidia/gv100/sec2/image.bin
+firmware:       nvidia/gv100/sec2/desc.bin
+firmware:       nvidia/gp108/sec2/sig.bin
+firmware:       nvidia/gp108/sec2/image.bin
+firmware:       nvidia/gp108/sec2/desc.bin
+firmware:       nvidia/tu117/sec2/sig.bin
+firmware:       nvidia/tu117/sec2/image.bin
+firmware:       nvidia/tu117/sec2/desc.bin
+firmware:       nvidia/tu116/sec2/sig.bin
+firmware:       nvidia/tu116/sec2/image.bin
+firmware:       nvidia/tu116/sec2/desc.bin
+firmware:       nvidia/tu106/sec2/sig.bin
+firmware:       nvidia/tu106/sec2/image.bin
+firmware:       nvidia/tu106/sec2/desc.bin
+firmware:       nvidia/tu104/sec2/sig.bin
+firmware:       nvidia/tu104/sec2/image.bin
+firmware:       nvidia/tu104/sec2/desc.bin
+firmware:       nvidia/tu102/sec2/sig.bin
+firmware:       nvidia/tu102/sec2/image.bin
+firmware:       nvidia/tu102/sec2/desc.bin
+firmware:       nvidia/ga107/sec2/hs_bl_sig.bin
+firmware:       nvidia/ga107/sec2/sig.bin
+firmware:       nvidia/ga107/sec2/image.bin
+firmware:       nvidia/ga107/sec2/desc.bin
+firmware:       nvidia/ga106/sec2/hs_bl_sig.bin
+firmware:       nvidia/ga106/sec2/sig.bin
+firmware:       nvidia/ga106/sec2/image.bin
+firmware:       nvidia/ga106/sec2/desc.bin
+firmware:       nvidia/ga104/sec2/hs_bl_sig.bin
+firmware:       nvidia/ga104/sec2/sig.bin
+firmware:       nvidia/ga104/sec2/image.bin
+firmware:       nvidia/ga104/sec2/desc.bin
+firmware:       nvidia/ga103/sec2/hs_bl_sig.bin
+firmware:       nvidia/ga103/sec2/sig.bin
+firmware:       nvidia/ga103/sec2/image.bin
+firmware:       nvidia/ga103/sec2/desc.bin
+firmware:       nvidia/ga102/sec2/hs_bl_sig.bin
+firmware:       nvidia/ga102/sec2/sig.bin
+firmware:       nvidia/ga102/sec2/image.bin
+firmware:       nvidia/ga102/sec2/desc.bin
+license:        GPL and additional rights
+description:    nVidia Riva/TNT/GeForce/Quadro/Tesla/Tegra K1+
+author:         Nouveau Project
+srcversion:     C1C9EE5ECA3CB2C8A3D5A1E
+alias:          pci:v000012D2d*sv*sd*bc03sc*i*
+alias:          pci:v000010DEd*sv*sd*bc03sc*i*
+depends:        drm_display_helper,ttm,gpu-sched,drm_gpuvm,video,drm_ttm_helper,drm_exec,mxm-wmi,i2c-algo-bit,wmi
+intree:         Y
+name:           nouveau
+retpoline:      Y
+vermagic:       7.3.9-arch1-1 SMP preempt mod_unload 
+sig_id:         PKCS#7
+signer:         Build time autogenerated kernel key
+sig_key:        3D:AD:AE:42:EC:D4:13:FC:7A:6A:0E:18:B4:24:FA:35:F7:AE:19:31
+sig_hashalgo:   sha512
+signature:      30:65:02:31:00:AF:E4:6B:8A:F0:CD:62:C1:4A:B8:58:B1:03:D8:47:
+		A3:26:96:9B:64:DA:EB:D3:06:CB:9C:5A:0B:4F:95:7C:92:00:0A:1B:
+		53:2D:2C:72:BE:70:04:68:36:3C:36:BE:F0:02:30:13:8B:DE:4B:89:
+		42:59:94:68:52:01:AE:7C:ED:79:B3:3C:B6:C4:27:54:89:34:58:4E:
+		35:C8:E0:66:B0:C1:0D:D5:76:9C:44:11:37:3E:AA:FF:BD:21:CE:2D:
+		20:0F:61
+parm:           vram_pushbuf:Create DMA push buffers in VRAM (int)
+parm:           kms_vram_pushbuf:Place EVO/NVD push buffers in VRAM (default: auto) (int)
+parm:           tv_norm:Default TV norm.
+		Supported: PAL, PAL-M, PAL-N, PAL-Nc, NTSC-M, NTSC-J,
+			hd480i, hd480p, hd576i, hd576p, hd720p, hd1080i.
+		Default: PAL
+		*NOTE* Ignored for cards with external TV encoders. (charp)
+parm:           mst:Enable DisplayPort multi-stream (default: enabled) (int)
+parm:           tv_disable:Disable TV-out detection (int)
+parm:           ignorelid:Ignore ACPI lid status (int)
+parm:           duallink:Allow dual-link TMDS (default: enabled) (int)
+parm:           hdmimhz:Force a maximum HDMI pixel clock (in MHz) (int)
+parm:           config:option string to pass to driver core (charp)
+parm:           debug:debug string to pass to driver core (charp)
+parm:           noaccel:disable kernel/abi16 acceleration (int)
+parm:           modeset:enable driver (default: auto, 0 = disabled, 1 = enabled, 2 = headless) (int)
+parm:           atomic:Expose atomic ioctl (default: disabled) (int)
+parm:           runpm:disable (0), force enable (1), optimus only default (-1) (int)
+parm:           NVreg_RegistryDwords:A semicolon-separated list of key=integer pairs of GSP-RM registry keys (charp)
+parm:           keep_gsp_logging:Migrate the GSP-RM logging debugfs entries upon exit (bool)
+===== simpledrm =====
+name:           simpledrm
+filename:       (builtin)
+license:        GPL v2
+file:           drivers/gpu/drm/sysfb/simpledrm
+description:    DRM driver for simple-framebuffer platform devices
+===== drm =====
+name:           drm
+filename:       (builtin)
+license:        GPL and additional rights
+file:           drivers/gpu/drm/drm
+description:    DRM bridge infrastructure
+author:         Ajay Kumar <ajaykumar.rs@samsung.com>
+license:        GPL and additional rights
+file:           drivers/gpu/drm/drm
+description:    DRM shared core routines
+author:         Gareth Hughes, Leif Delgass, José Fonseca, Jon Smirl
+import_ns:      DMA_BUF
+license:        GPL and additional rights
+file:           drivers/gpu/drm/drm
+description:    DRM panel infrastructure
+author:         Thierry Reding <treding@nvidia.com>
+license:        GPL
+file:           drivers/gpu/drm/drm
+description:    DRM panic handler
+author:         Jocelyn Falempe
+parm:           panic_qr_version:maximum version (size) of the QR code (uint)
+parm:           panic_screen:Choose what will be displayed by drm_panic, 'user', 'kmsg' or 'qr_code' [default=qr_code]
+parm:           edid_firmware:Do not probe monitor, use specified EDID blob from /lib/firmware instead. (string)
+parm:           vblankoffdelay:Delay until vblank irq auto-disable [msecs] (0: never disable, <0: disable immediately) (int)
+parm:           timestamp_precision_usec:Max. error on timestamps [usecs] (int)
+parm:           debug:Enable debug output, where each bit enables a debug category.
+		Bit 0 (0x01)  will enable CORE messages (drm core code)
+		Bit 1 (0x02)  will enable DRIVER messages (drm controller code)
+		Bit 2 (0x04)  will enable KMS messages (modesetting code)
+		Bit 3 (0x08)  will enable PRIME messages (prime code)
+		Bit 4 (0x10)  will enable ATOMIC messages (atomic code)
+		Bit 5 (0x20)  will enable VBL messages (vblank code)
+		Bit 6 (0x40)  will enable STATE messages (atomic state code)
+		Bit 7 (0x80)  will enable LEASE messages (leasing code)
+		Bit 8 (0x100) will enable DP messages (displayport code)
+		Bit 9 (0x200) will enable DRMRES messages (managed resources code) (ulong)
+parm:           edid_fixup:Minimum number of valid EDID header bytes (0-8, default 6) (int)
+
+[exit status: 0]

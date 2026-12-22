@@ -1,0 +1,31 @@
+dec 22 16:58:57.745997 archlinux systemd[1]: Starting Light Display Manager...
+dec 22 16:58:57.806071 archlinux lightdm[632]: error: unexpectedly disconnected from boot status daemon
+dec 22 16:58:57.827443 archlinux systemd[1]: Started Light Display Manager.
+dec 22 16:58:58.198317 archlinux Xorg[636]: Xorg :0[636]: 
+                                            XLibre X Server 1.25.2
+dec 22 16:58:58.198455 archlinux Xorg[636]: Xorg :0[636]: .3
+dec 22 16:58:58.198496 archlinux Xorg[636]: Xorg :0[636]: 
+                                            X Protocol Version 11, Revision 0
+dec 22 16:58:58.198537 archlinux Xorg[636]: Xorg :0[636]: Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+dec 22 16:58:58.198597 archlinux Xorg[636]: Xorg :0[636]: Kernel command line:
+dec 22 16:58:58.198653 archlinux Xorg[636]: Xorg :0[636]: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=sub
+dec 22 16:58:58.198689 archlinux Xorg[636]: Xorg :0[636]: vol=@ rw rootfstype=btrfs quiet splash
+dec 22 16:58:58.198733 archlinux Xorg[636]: Xorg :0[636]: Current version of pixman: 0.46.4
+dec 22 16:58:58.198775 archlinux Xorg[636]: Xorg :0[636]: Markers:
+dec 22 16:58:58.198817 archlinux Xorg[636]: Xorg :0[636]: (--) probed,
+dec 22 16:58:58.198847 archlinux Xorg[636]: Xorg :0[636]: (**) from config file,
+dec 22 16:58:58.198898 archlinux Xorg[636]: Xorg :0[636]: (==) default setting,
+dec 22 16:58:58.198930 archlinux Xorg[636]: Xorg :0[636]: (++) from command line,
+dec 22 16:58:58.198960 archlinux Xorg[636]: Xorg :0[636]: (!!) notice,
+dec 22 16:58:58.198989 archlinux Xorg[636]: Xorg :0[636]: (II) informational,
+dec 22 16:58:58.199018 archlinux Xorg[636]: Xorg :0[636]: (WW) warning,
+dec 22 16:58:58.199048 archlinux Xorg[636]: Xorg :0[636]: (EE) error,
+dec 22 16:58:58.199078 archlinux Xorg[636]: Xorg :0[636]: (NI) not implemented,
+dec 22 16:58:58.199108 archlinux Xorg[636]: Xorg :0[636]: (??) unknown.
+dec 22 16:58:58.199161 archlinux Xorg[636]: Xorg :0[636]: (==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 22 16:58:58 2026
+dec 22 16:58:58.328259 archlinux Xorg[636]: Xorg :0[636]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+dec 22 16:58:58.328386 archlinux Xorg[636]: Xorg :0[636]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+dec 22 16:59:12.283592 archlinux Xorg[636]: Xorg :0[636]: resize called 1920 1200
+dec 22 16:59:13.624021 archlinux lightdm[654]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)
+dec 22 16:59:18.661532 archlinux lightdm[780]: pam_unix(lightdm:session): session opened for user testelek(uid=1000) by testelek(uid=0)
+dec 22 16:59:24.792267 archlinux Xorg[636]: Xorg :0[636]: resize called 1920 1200

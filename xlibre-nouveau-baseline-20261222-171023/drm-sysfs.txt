@@ -1,0 +1,70 @@
+===== /sys/class/drm/card0 =====
+REALPATH: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0
+226:0
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+DRIVER: /sys/bus/pci/drivers/nouveau
+
+===== /sys/class/drm/card0-DVI-D-1 =====
+REALPATH: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0/card0-DVI-D-1
+DEVTYPE=drm_connector
+
+===== /sys/class/drm/card0-DVI-I-1 =====
+REALPATH: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0/card0-DVI-I-1
+DEVTYPE=drm_connector
+
+===== /sys/class/drm/card0-HDMI-A-1 =====
+REALPATH: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0/card0-HDMI-A-1
+DEVTYPE=drm_connector
+
+===== /sys/class/drm/card0-HDMI-A-2 =====
+REALPATH: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0/card0-HDMI-A-2
+DEVTYPE=drm_connector
+
+===== DRM CONNECTORS =====
+===== /sys/class/drm/card0-DVI-D-1 =====
+--- status
+connected
+--- enabled
+enabled
+--- modes
+1920x1200
+1680x1050
+1280x1024
+1280x1024
+1440x900
+1280x960
+1152x864
+1024x768
+1024x768
+1024x768
+832x624
+800x600
+800x600
+800x600
+800x600
+640x480
+640x480
+640x480
+640x480
+720x400
+===== /sys/class/drm/card0-DVI-I-1 =====
+--- status
+disconnected
+--- enabled
+disabled
+--- modes
+===== /sys/class/drm/card0-HDMI-A-1 =====
+--- status
+disconnected
+--- enabled
+disabled
+--- modes
+===== /sys/class/drm/card0-HDMI-A-2 =====
+--- status
+disconnected
+--- enabled
+disabled
+--- modes
