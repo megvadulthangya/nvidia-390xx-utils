@@ -1,0 +1,692 @@
+[2026-12-22 09:38:38] 
+XLibre X Server 1.25.1.11
+X Protocol Version 11, Revision 0
+[2026-12-22 09:38:38] Current Operating System: Linux manjaro 6.18.66-1-MANJARO #1 SMP PREEMPT_DYNAMIC Mon, 30 Nov 2026 15:59:41 +0000 x86_64
+[2026-12-22 09:38:38] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+[2026-12-22 09:38:38] Current version of pixman: 0.46.4
+[2026-12-22 09:38:38] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[2026-12-22 09:38:38] (==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 22 09:38:38 2026
+[2026-12-22 09:38:38] (==) Using config directory: "/etc/X11/xorg.conf.d"
+[2026-12-22 09:38:38] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[2026-12-22 09:38:38] (==) Automatically adding devices
+[2026-12-22 09:38:38] (==) Automatically enabling devices
+[2026-12-22 09:38:38] (==) Automatically adding GPU devices
+[2026-12-22 09:38:38] (==) Automatically binding GPU devices
+[2026-12-22 09:38:38] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[2026-12-22 09:38:38] (==) ServerLayout "Layout0"
+[2026-12-22 09:38:38] (**) |-->Screen "Screen0" (0)
+[2026-12-22 09:38:38] (**) |   |-->Monitor "Monitor0"
+[2026-12-22 09:38:38] (**) |   |-->Device "Device0"
+[2026-12-22 09:38:38] (**) |-->Input Device "Keyboard0"
+[2026-12-22 09:38:38] (**) |-->Input Device "Mouse0"
+[2026-12-22 09:38:38] (WW) The directory "/usr/share/fonts/Type1" does not exist.
+[2026-12-22 09:38:38] 	Entry deleted from font path.
+[2026-12-22 09:38:38] (WW) The directory "/usr/share/fonts/100dpi" does not exist.
+[2026-12-22 09:38:38] 	Entry deleted from font path.
+[2026-12-22 09:38:38] (WW) The directory "/usr/share/fonts/75dpi" does not exist.
+[2026-12-22 09:38:38] 	Entry deleted from font path.
+[2026-12-22 09:38:38] (==) FontPath set to:
+	/usr/share/fonts/misc,
+	/usr/share/fonts/TTF,
+	/usr/share/fonts/OTF
+[2026-12-22 09:38:38] (==) ModulePath set to "/usr/lib/xorg/modules"
+[2026-12-22 09:38:38] (WW) Ignoring unrecognized extension "(null)"
+[2026-12-22 09:38:38] (WW) Hotplugging is on, devices using drivers 'kbd', 'mouse' or 'vmmouse' will be disabled.
+[2026-12-22 09:38:38] (WW) Disabling Keyboard0
+[2026-12-22 09:38:38] (WW) Disabling Mouse0
+[2026-12-22 09:38:38] (II) Module ABI versions:
+[2026-12-22 09:38:38] 	X.Org ANSI C Emulation: 1.4
+[2026-12-22 09:38:38] 	X.Org Video Driver: 28.1
+[2026-12-22 09:38:38] 	X.Org XInput driver : 26.0
+[2026-12-22 09:38:38] 	X.Org Server Extension : 11.0
+[2026-12-22 09:38:38] (++) using VT number 7
+
+[2026-12-22 09:38:38] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[2026-12-22 09:38:38] (II) xfree86: Adding drm device (/dev/dri/card1)
+[2026-12-22 09:38:38] (II) Platform probe for /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+[2026-12-22 09:38:38] (**) OutputClass "nvidia" ModulePath for driver nvidia overridden with "/usr/lib/nvidia/xorg,/usr/lib/xorg/modules,/usr/lib/xorg/modules"
+[2026-12-22 09:38:38] (**) OutputClass "NVidia-modules" ModulePath for modules glx,glxserver_nvidia overridden with "/usr/lib/nvidia/xorg,/usr/lib/xorg/modules"
+[2026-12-22 09:38:38] (**) OutputClass "NVidia" ModulePath for driver nvidia overridden with "/usr/lib/nvidia/xorg,/usr/lib/xorg/modules"
+[2026-12-22 09:38:38] (--) PCI:*(1@0:0:0) 10de:1380:1458:36ca rev 162, Mem @ 0xf6000000/16777216, 0xe0000000/268435456, 0xf0000000/33554432, I/O @ 0xe000/128, BIOS @ 0x????????/131072
+[2026-12-22 09:38:38] (II) "glx" will be loaded. This was enabled by default and also specified in the config file.
+[2026-12-22 09:38:38] (II) LoadModule: "dbe"
+[2026-12-22 09:38:38] (II) Module "dbe" already built-in
+[2026-12-22 09:38:38] (II) LoadModule: "extmod"
+[2026-12-22 09:38:38] (II) Module "extmod" already built-in
+[2026-12-22 09:38:38] (II) LoadModule: "glx"
+[2026-12-22 09:38:38] (II) Loading /usr/lib/xorg/modules/xlibre-25/extensions/libglx.so
+[2026-12-22 09:38:38] (II) Module glx: vendor="X.Org Foundation"
+[2026-12-22 09:38:38] 	compiled for 1.25.1.11, module version = 1.0.0
+[2026-12-22 09:38:38] 	ABI class: X.Org Server Extension, version 11.0
+[2026-12-22 09:38:38] (II) LoadModule: "nvidia"
+[2026-12-22 09:38:38] (WW) LoadModule: If you are using one of the legacy branches of the nvidia proprierary DDX driver (e.g. 470, 390, 340, etc.)
+[2026-12-22 09:38:38] (WW) LoadModule: you need to build Xlibre with -Dlegacy_nvidia_padding=true
+[2026-12-22 09:38:38] (WW) LoadModule: Otherwise, you will get a segmentation fault due to the abi mismatch between the new X server abi and the one these old drivers are compiled against.
+[2026-12-22 09:38:38] (WW) LoadModule: If you are using one of the maintained branches of the nvidia nvidia kernel drivers,
+[2026-12-22 09:38:38] (WW) LoadModule: you can try using the in-tree, open-source modesetting DDX driver instead of the proprietary nvidia DDX driver.
+[2026-12-22 09:38:38] (WW) LoadModule: Implicitly ignoring abi mismatch for the nvidia proprierary DDX driver
+[2026-12-22 09:38:38] (II) Loading /usr/lib/xorg/modules/drivers/nvidia_drv.so
+[2026-12-22 09:38:38] (II) Module nvidia: vendor="NVIDIA Corporation"
+[2026-12-22 09:38:38] 	compiled for 1.6.99.901, module version = 1.0.0
+[2026-12-22 09:38:38] 	Module class: X.Org Video Driver
+[2026-12-22 09:38:38] (WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+[2026-12-22 09:38:38] (II) NVIDIA dlloader X Driver  580.196.07  Wed Oct  7 19:02:00 UTC 2026
+[2026-12-22 09:38:38] (II) NVIDIA Unified Driver for all Supported NVIDIA GPUs
+[2026-12-22 09:38:38] (II)  Platform device "/dev/dri/card1" at 0@1:0:0 can be claimed.
+[2026-12-22 09:38:38] (II) Loading sub module "fb"
+[2026-12-22 09:38:38] (II) LoadModule: "fb"
+[2026-12-22 09:38:38] (II) Module "fb" already built-in
+[2026-12-22 09:38:38] (II) Loading sub module "wfb"
+[2026-12-22 09:38:38] (II) LoadModule: "wfb"
+[2026-12-22 09:38:38] (II) Loading /usr/lib/xorg/modules/xlibre-25/libwfb.so
+[2026-12-22 09:38:38] (II) Module wfb: vendor="X.Org Foundation"
+[2026-12-22 09:38:38] 	compiled for 1.25.1.11, module version = 1.0.0
+[2026-12-22 09:38:38] 	ABI class: X.Org ANSI C Emulation, version 1.4
+[2026-12-22 09:38:38] (II)  Platform device "/dev/dri/card1" skipped because
+[2026-12-22 09:38:38] (II)   PCI bus id 0@1:0:0 has already been claimed by "Device0".
+[2026-12-22 09:38:38] (**) NVIDIA(0): Depth 24, (--) framebuffer bpp 32
+[2026-12-22 09:38:38] (==) NVIDIA(0): RGB weight 888
+[2026-12-22 09:38:38] (==) NVIDIA(0): Default visual is TrueColor
+[2026-12-22 09:38:38] (==) NVIDIA(0): Using gamma correction (1.00, 1.00, 1.00)
+[2026-12-22 09:38:38] (II) Applying OutputClass "nvidia" options to /dev/dri/card1
+[2026-12-22 09:38:38] (II) Applying OutputClass "NVidia" options to /dev/dri/card1
+[2026-12-22 09:38:38] (**) NVIDIA(0): Option "AllowEmptyInitialConfiguration"
+[2026-12-22 09:38:38] (**) NVIDIA(0): Enabling 2D acceleration
+[2026-12-22 09:38:38] (II) Loading sub module "glxserver_nvidia"
+[2026-12-22 09:38:38] (II) LoadModule: "glxserver_nvidia"
+[2026-12-22 09:38:38] (II) Loading /usr/lib/nvidia/xorg/libglxserver_nvidia.so
+[2026-12-22 09:38:38] (II) Module glxserver_nvidia: vendor="NVIDIA Corporation"
+[2026-12-22 09:38:38] 	compiled for 1.6.99.901, module version = 1.0.0
+[2026-12-22 09:38:38] 	Module class: X.Org Server Extension
+[2026-12-22 09:38:38] (II) NVIDIA GLX Module  580.196.07  Wed Oct  7 19:03:21 UTC 2026
+[2026-12-22 09:38:38] (II) NVIDIA: The X server supports PRIME Render Offload.
+[2026-12-22 09:38:38] (--) NVIDIA(0): Valid display device(s) on GPU-0 at PCI:1:0:0
+[2026-12-22 09:38:38] (--) NVIDIA(0):     CRT-0
+[2026-12-22 09:38:38] (--) NVIDIA(0):     DFP-0
+[2026-12-22 09:38:38] (--) NVIDIA(0):     DFP-1
+[2026-12-22 09:38:38] (--) NVIDIA(0):     DFP-2
+[2026-12-22 09:38:38] (--) NVIDIA(0):     DFP-3 (boot)
+[2026-12-22 09:38:38] (II) NVIDIA(0): NVIDIA GPU NVIDIA GeForce GTX 750 Ti (GM107-A) at PCI:1:0:0
+[2026-12-22 09:38:38] (II) NVIDIA(0):     (GPU-0)
+[2026-12-22 09:38:38] (--) NVIDIA(0): Memory: 4194304 kBytes
+[2026-12-22 09:38:38] (--) NVIDIA(0): VideoBIOS: 82.07.55.00.b5
+[2026-12-22 09:38:38] (II) NVIDIA(0): Detected PCI Express Link width: 16X
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:38] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:38] (==) NVIDIA(0): 
+[2026-12-22 09:38:38] (==) NVIDIA(0): No modes were requested; the default mode "nvidia-auto-select"
+[2026-12-22 09:38:38] (==) NVIDIA(0):     will be used as the requested mode.
+[2026-12-22 09:38:38] (==) NVIDIA(0): 
+[2026-12-22 09:38:38] (II) NVIDIA(0): Validated MetaModes:
+[2026-12-22 09:38:38] (II) NVIDIA(0):     "DFP-3:nvidia-auto-select"
+[2026-12-22 09:38:38] (II) NVIDIA(0): Virtual screen size determined to be 1920 x 1200
+[2026-12-22 09:38:38] (--) NVIDIA(0): DPI set to (88, 89); computed from "UseEdidDpi" X config
+[2026-12-22 09:38:38] (--) NVIDIA(0):     option
+[2026-12-22 09:38:38] (II) NVIDIA: Reserving 6144.00 MB of virtual memory for indirect memory
+[2026-12-22 09:38:38] (II) NVIDIA:     access.
+[2026-12-22 09:38:38] (II) NVIDIA(0): ACPI: failed to connect to the ACPI event daemon; the daemon
+[2026-12-22 09:38:38] (II) NVIDIA(0):     may not be running or the "AcpidSocketPath" X
+[2026-12-22 09:38:38] (II) NVIDIA(0):     configuration option may not be set correctly.  When the
+[2026-12-22 09:38:38] (II) NVIDIA(0):     ACPI event daemon is available, the NVIDIA X driver will
+[2026-12-22 09:38:38] (II) NVIDIA(0):     try to use it to receive ACPI event notifications.  For
+[2026-12-22 09:38:38] (II) NVIDIA(0):     details, please see the "ConnectToAcpid" and
+[2026-12-22 09:38:38] (II) NVIDIA(0):     "AcpidSocketPath" X configuration options in Appendix B: X
+[2026-12-22 09:38:38] (II) NVIDIA(0):     Config Options in the README.
+[2026-12-22 09:38:38] (II) NVIDIA(GPU-0): Implicit sync not fully supported.
+[2026-12-22 09:38:38] (II) NVIDIA(0): Setting mode "DFP-3:nvidia-auto-select"
+[2026-12-22 09:38:38] (==) NVIDIA(0): Disabling shared memory pixmaps
+[2026-12-22 09:38:38] (==) NVIDIA(0): Backing store enabled
+[2026-12-22 09:38:38] (==) NVIDIA(0): Silken mouse enabled
+[2026-12-22 09:38:38] (**) NVIDIA(0): DPMS enabled
+[2026-12-22 09:38:38] (WW) NVIDIA(0): Option "NoLogo" is not used
+[2026-12-22 09:38:38] (II) Loading sub module "dri2"
+[2026-12-22 09:38:38] (II) LoadModule: "dri2"
+[2026-12-22 09:38:38] (II) Module "dri2" already built-in
+[2026-12-22 09:38:38] (II) NVIDIA(0): [DRI2] Setup complete
+[2026-12-22 09:38:38] (II) NVIDIA(0): [DRI2]   VDPAU driver: nvidia
+[2026-12-22 09:38:38] (II) Output(s) initialized
+[2026-12-22 09:38:38] (II) Initializing extension Generic Event Extension
+[2026-12-22 09:38:38] (II) Initializing extension SHAPE
+[2026-12-22 09:38:38] (II) Initializing extension MIT-SHM
+[2026-12-22 09:38:38] (II) Initializing extension XInputExtension
+[2026-12-22 09:38:38] (II) Initializing extension XTEST
+[2026-12-22 09:38:38] (II) Initializing extension BIG-REQUESTS
+[2026-12-22 09:38:38] (II) Initializing extension SYNC
+[2026-12-22 09:38:38] (II) Initializing extension XKEYBOARD
+[2026-12-22 09:38:38] (II) Initializing extension XC-MISC
+[2026-12-22 09:38:38] (II) Initializing extension SECURITY
+[2026-12-22 09:38:38] (II) Initializing extension XFIXES
+[2026-12-22 09:38:38] (II) Initializing extension RENDER
+[2026-12-22 09:38:38] (II) Initializing extension RANDR
+[2026-12-22 09:38:38] (II) Initializing extension COMPOSITE
+[2026-12-22 09:38:38] (II) Initializing extension DAMAGE
+[2026-12-22 09:38:38] (II) Initializing extension MIT-SCREEN-SAVER
+[2026-12-22 09:38:38] (II) Initializing extension DOUBLE-BUFFER
+[2026-12-22 09:38:38] (II) Initializing extension RECORD
+[2026-12-22 09:38:38] (II) Initializing extension DPMS
+[2026-12-22 09:38:38] (II) Initializing extension Present
+[2026-12-22 09:38:38] (II) Initializing extension DRI3
+[2026-12-22 09:38:38] (II) Initializing extension X-Resource
+[2026-12-22 09:38:38] (II) Initializing extension XVideo
+[2026-12-22 09:38:38] (II) Initializing extension XVideo-MotionCompensation
+[2026-12-22 09:38:38] (II) Initializing extension GLX
+[2026-12-22 09:38:38] (II) Initializing extension GLX
+[2026-12-22 09:38:38] (II) Indirect GLX disabled.
+[2026-12-22 09:38:38] (II) GLX: Another vendor is already registered for screen 0
+[2026-12-22 09:38:38] (II) Initializing extension XFree86-VidModeExtension
+[2026-12-22 09:38:38] (II) Initializing extension XFree86-DGA
+[2026-12-22 09:38:38] (II) Initializing extension XFree86-DRI
+[2026-12-22 09:38:38] (II) Initializing extension DRI2
+[2026-12-22 09:38:38] (II) Initializing extension NV-GLX
+[2026-12-22 09:38:38] (II) Initializing extension NV-CONTROL
+[2026-12-22 09:38:38] (II) Initializing extension XINERAMA
+[2026-12-22 09:38:38] (II) Extensions initialized
+[2026-12-22 09:38:38] (II) Screen(s) initialized
+[2026-12-22 09:38:38] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event15)
+[2026-12-22 09:38:38] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:38] (II) This device may have been added with another device file.
+[2026-12-22 09:38:38] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event17)
+[2026-12-22 09:38:38] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:38] (II) This device may have been added with another device file.
+[2026-12-22 09:38:38] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event22)
+[2026-12-22 09:38:38] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:38] (II) This device may have been added with another device file.
+[2026-12-22 09:38:38] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event23)
+[2026-12-22 09:38:38] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:38] (II) This device may have been added with another device file.
+[2026-12-22 09:38:38] (II) config/udev: Adding input device Conexant Sennheiser Main Audio Consumer Control (/dev/input/event3)
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:38] (II) LoadModule: "libinput"
+[2026-12-22 09:38:38] (II) Loading /usr/lib/xorg/modules/xlibre-25/input/libinput_drv.so
+[2026-12-22 09:38:38] (II) Module libinput: vendor="X.Org Foundation"
+[2026-12-22 09:38:38] 	compiled for 1.25.1.11, module version = 25.0.1
+[2026-12-22 09:38:38] 	Module class: X.Org XInput Driver
+[2026-12-22 09:38:38] 	ABI class: X.Org XInput driver, version 26.0
+[2026-12-22 09:38:38] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio Consumer Control'
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio Consumer Control: always reports core events
+[2026-12-22 09:38:38] (**) Option "Device" "/dev/input/event3"
+[2026-12-22 09:38:38] (II) event3  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event3  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-22 09:38:38] (II) event3  - Conexant Sennheiser Main Audio Consumer Control: device removed
+[2026-12-22 09:38:38] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input3/event3"
+[2026-12-22 09:38:38] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio Consumer Control" (type: KEYBOARD, id 6)
+[2026-12-22 09:38:38] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:38] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:38] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:38] (II) event3  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event3  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-22 09:38:38] (II) config/udev: Adding input device Conexant Sennheiser Main Audio (/dev/input/event4)
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:38] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio'
+[2026-12-22 09:38:38] (**) Conexant Sennheiser Main Audio: always reports core events
+[2026-12-22 09:38:38] (**) Option "Device" "/dev/input/event4"
+[2026-12-22 09:38:38] (II) event4  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event4  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-22 09:38:38] (II) event4  - Conexant Sennheiser Main Audio: device removed
+[2026-12-22 09:38:38] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4/event4"
+[2026-12-22 09:38:38] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio" (type: KEYBOARD, id 7)
+[2026-12-22 09:38:38] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:38] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:38] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:38] (II) event4  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event4  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-22 09:38:38] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event5)
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "system-keyboard"
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:38] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-22 09:38:38] (**) Option "Device" "/dev/input/event5"
+[2026-12-22 09:38:38] (II) event5  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event5  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-22 09:38:38] (II) event5  - COMPANY  USB DEVICE  : device removed
+[2026-12-22 09:38:38] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/event5"
+[2026-12-22 09:38:38] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: KEYBOARD, id 8)
+[2026-12-22 09:38:38] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:38] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:38] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:38] (II) event5  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-22 09:38:38] (II) event5  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-22 09:38:38] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event6)
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "evdev pointer catchall"
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput pointer catchall"
+[2026-12-22 09:38:38] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-22 09:38:38] (**) Option "Device" "/dev/input/event6"
+[2026-12-22 09:38:38] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-22 09:38:38] (II) event6  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-22 09:38:38] (II) event6  - COMPANY  USB DEVICE  : device removed
+[2026-12-22 09:38:38] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:38] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:38] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:38] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input7/event6"
+[2026-12-22 09:38:38] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: MOUSE, id 9)
+[2026-12-22 09:38:38] (**) Option "AccelerationScheme" "none"
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : (accel) selected scheme none/0
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : (accel) acceleration factor: 2.00
+[2026-12-22 09:38:38] (**) COMPANY  USB DEVICE  : (accel) acceleration threshold: 4
+[2026-12-22 09:38:39] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-22 09:38:39] (II) event6  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-22 09:38:39] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/mouse0)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event9)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device COMPANY  USB DEVICE   Keyboard (/dev/input/event7)
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event7"
+[2026-12-22 09:38:39] (II) event7  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event7  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-22 09:38:39] (II) event7  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-22 09:38:39] (II) libinput: COMPANY  USB DEVICE   Keyboard: needs a virtual subdevice
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input8/event7"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: MOUSE, id 10)
+[2026-12-22 09:38:39] (**) Option "AccelerationScheme" "none"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: (accel) selected scheme none/0
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration factor: 2.00
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration threshold: 4
+[2026-12-22 09:38:39] (II) event7  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event7  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device COMPANY  USB DEVICE   Mouse (/dev/input/event8)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Barcode Reader  (/dev/input/event10)
+[2026-12-22 09:38:39] (**) Barcode Reader : Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader : Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader : Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Barcode Reader : Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Barcode Reader '
+[2026-12-22 09:38:39] (**) Barcode Reader : always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event10"
+[2026-12-22 09:38:39] (II) event10 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event10 - Barcode Reader : device is a keyboard
+[2026-12-22 09:38:39] (II) event10 - Barcode Reader : device removed
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11/event10"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Barcode Reader " (type: KEYBOARD, id 11)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (II) event10 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event10 - Barcode Reader : device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/event11)
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: Applying InputClass "evdev pointer catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: Applying InputClass "libinput pointer catchall"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Barcode Reader  Mouse'
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event11"
+[2026-12-22 09:38:39] (II) event11 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-22 09:38:39] (II) event11 - Barcode Reader  Mouse: device is a pointer
+[2026-12-22 09:38:39] (II) event11 - Barcode Reader  Mouse: device removed
+[2026-12-22 09:38:39] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:39] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:39] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input12/event11"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Barcode Reader  Mouse" (type: MOUSE, id 12)
+[2026-12-22 09:38:39] (**) Option "AccelerationScheme" "none"
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: (accel) selected scheme none/0
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: (accel) acceleration factor: 2.00
+[2026-12-22 09:38:39] (**) Barcode Reader  Mouse: (accel) acceleration threshold: 4
+[2026-12-22 09:38:39] (II) event11 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-22 09:38:39] (II) event11 - Barcode Reader  Mouse: device is a pointer
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/mouse1)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Barcode Reader  System Control (/dev/input/event12)
+[2026-12-22 09:38:39] (**) Barcode Reader  System Control: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  System Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  System Control: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Barcode Reader  System Control: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Barcode Reader  System Control'
+[2026-12-22 09:38:39] (**) Barcode Reader  System Control: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event12"
+[2026-12-22 09:38:39] (II) event12 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event12 - Barcode Reader  System Control: device is a keyboard
+[2026-12-22 09:38:39] (II) event12 - Barcode Reader  System Control: device removed
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13/event12"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Barcode Reader  System Control" (type: KEYBOARD, id 13)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (II) event12 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event12 - Barcode Reader  System Control: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Barcode Reader  Consumer Control (/dev/input/event13)
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event13"
+[2026-12-22 09:38:39] (II) event13 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event13 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-22 09:38:39] (II) event13 - Barcode Reader  Consumer Control: device removed
+[2026-12-22 09:38:39] (II) libinput: Barcode Reader  Consumer Control: needs a virtual subdevice
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14/event13"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: MOUSE, id 14)
+[2026-12-22 09:38:39] (**) Option "AccelerationScheme" "none"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: (accel) selected scheme none/0
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: (accel) acceleration factor: 2.00
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: (accel) acceleration threshold: 4
+[2026-12-22 09:38:39] (II) event13 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event13 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event16)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event18)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event19)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event20)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event21)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-22 09:38:39] (**) Power Button: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event2"
+[2026-12-22 09:38:39] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event2  - Power Button: device is a keyboard
+[2026-12-22 09:38:39] (II) event2  - Power Button: device removed
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/platform/LNXPWRBN:00/input/input2/event2"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 15)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event2  - Power Button: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Power Button: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-22 09:38:39] (**) Power Button: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event1"
+[2026-12-22 09:38:39] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event1  - Power Button: device is a keyboard
+[2026-12-22 09:38:39] (II) event1  - Power Button: device removed
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0C:00/input/input1/event1"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 16)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event1  - Power Button: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[2026-12-22 09:38:39] (**) Sleep Button: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Sleep Button: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Sleep Button: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Sleep Button'
+[2026-12-22 09:38:39] (**) Sleep Button: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event0"
+[2026-12-22 09:38:39] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-22 09:38:39] (II) event0  - Sleep Button: device removed
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0E:00/input/input0/event0"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 17)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-22 09:38:39] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-22 09:38:39] (II) config/udev: Adding input device PC Speaker (/dev/input/event14)
+[2026-12-22 09:38:39] (II) No input driver specified, ignoring this device.
+[2026-12-22 09:38:39] (II) This device may have been added with another device file.
+[2026-12-22 09:38:39] (II) Input(s) initialized
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-22 09:38:39] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event7"
+[2026-12-22 09:38:39] (II) libinput: COMPANY  USB DEVICE   Keyboard: is a virtual subdevice
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input8/event7"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: KEYBOARD, id 18)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "evdev keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: Applying InputClass "Keyboard Defaults"
+[2026-12-22 09:38:39] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-22 09:38:39] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-22 09:38:39] (**) Option "Device" "/dev/input/event13"
+[2026-12-22 09:38:39] (II) libinput: Barcode Reader  Consumer Control: is a virtual subdevice
+[2026-12-22 09:38:39] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14/event13"
+[2026-12-22 09:38:39] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: KEYBOARD, id 19)
+[2026-12-22 09:38:39] (**) Option "xkb_model" "pc105"
+[2026-12-22 09:38:39] (**) Option "xkb_layout" "hu"
+[2026-12-22 09:38:39] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:41] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:43] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:38:47] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:02] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): CRT-0: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): CRT-0: 400.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-0: 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-1: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: disconnected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): DFP-2: 165.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): connected
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): Internal TMDS
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): Ancor Communications Inc ASUS VK266H (DFP-3): 330.0 MHz maximum pixel clock
+[2026-12-22 09:39:27] (--) NVIDIA(GPU-0): 

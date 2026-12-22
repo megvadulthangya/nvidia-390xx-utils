@@ -1,0 +1,26 @@
+123:[   11.080203] archlinux kernel: e820: update [mem 0xcb0fb000-0xcb13ffff] System RAM ==> device reserved
+138:[   11.081925] archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xcb0fb000-0xcb13ffff]
+482:[   11.119013] archlinux kernel: e820: register RAM buffer resource [mem 0xcb0fb000-0xcbffffff]
+609:[   11.130131] archlinux kernel: ACPI: bus type drm_connector registered
+655:[   11.134838] archlinux kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+656:[   11.134978] archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+657:[   11.134994] archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+658:[   11.135015] archlinux kernel: fbcon: Deferring console take-over
+659:[   11.135156] archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+927:[   11.151203] archlinux systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+948:[   11.524074] archlinux kernel: nvidia_wq: loading out-of-tree module taints kernel.
+949:[   11.524156] archlinux kernel: nvidia_wq: module verification failed: signature and/or required key missing - tainting kernel
+952:[   13.238051] archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+954:[   13.238107] archlinux kernel: nvidia: module license taints kernel.
+955:[   13.495041] archlinux kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 240
+956:[   13.496015] archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+957:[   13.496241] archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  390.157  Wed Oct 12 09:19:07 UTC 2022 (using threaded interrupts)
+959:[   13.928034] archlinux kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  390.157  Wed Oct 12 09:15:25 UTC 2022
+965:[   14.232098] archlinux kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+974:[   14.929026] archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+990:[   15.732013] archlinux kernel: nvidia-uvm: Loaded the UVM driver in 8 mode, major device number 237
+997:[   16.052041] archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input16
+998:[   16.052091] archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+999:[   16.052117] archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+1000:[   16.052156] archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+1028:[   77.306176] archlinux kernel: fbcon: Taking over console

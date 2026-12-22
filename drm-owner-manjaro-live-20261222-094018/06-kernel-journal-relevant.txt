@@ -1,0 +1,33 @@
+2:[   19.359181] manjaro kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+138:[   19.360892] manjaro kernel: e820: update [mem 0xcb0fb000-0xcb13ffff] usable ==> reserved
+151:[   19.361031] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xcb0fb000-0xcb13ffff]
+162:[   19.361150] manjaro kernel: Kernel command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+475:[   19.380823] manjaro kernel: e820: reserve RAM buffer [mem 0xcb0fb000-0xcbffffff]
+595:[   19.394472] manjaro kernel: ACPI: bus type drm_connector registered
+642:[   19.398921] manjaro kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+643:[   19.399055] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+644:[   19.399068] manjaro kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+645:[   19.399076] manjaro kernel: fbcon: Deferring console take-over
+646:[   19.399208] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+1055:[   19.417809] manjaro kernel: fbcon: Taking over console
+1177:[   19.420486] manjaro systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+1258:[   23.720069] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input15
+1260:[   23.726718] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input16
+1265:[   23.733438] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input17
+1266:[   23.748590] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input18
+1331:[   63.560107] manjaro kernel: audit: type=1116 audit(1797932292.113:444): pid=2376 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-group acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+1333:[   63.560135] manjaro kernel: audit: type=1114 audit(1797932292.113:445): pid=2376 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-user acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+1340:[   84.223371] manjaro kernel: nvidia: loading out-of-tree module taints kernel.
+1341:[   84.223433] manjaro kernel: nvidia: module license 'NVIDIA' taints kernel.
+1343:[   84.223457] manjaro kernel: nvidia: module verification failed: signature and/or required key missing - tainting kernel
+1344:[   84.223467] manjaro kernel: nvidia: module license taints kernel.
+1345:[   84.683417] manjaro kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 235
+1347:[   84.690084] manjaro kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+1348:[   84.803347] manjaro kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  580.196.07  Wed Oct  7 19:57:28 UTC 2026
+1349:[   84.826683] manjaro kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  580.196.07  Wed Oct  7 18:59:34 UTC 2026
+1350:[   84.833370] manjaro kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+1351:[   85.186697] manjaro kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+1353:[   85.260030] manjaro kernel: nvidia 0000:01:00.0: vgaarb: deactivate vga console
+1354:[   85.273365] manjaro kernel: fbcon: nvidia-drmdrmfb (fb0) is primary device
+1356:[   85.273481] manjaro kernel: nvidia 0000:01:00.0: [drm] fb0: nvidia-drmdrmfb frame buffer device
+1357:[   85.310034] manjaro kernel: nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.

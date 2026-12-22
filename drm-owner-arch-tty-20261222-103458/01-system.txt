@@ -1,0 +1,40 @@
+========== SYSTEM ==========
+2026-12-22T10:34:58+01:00
+Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64 GNU/Linux
+
+========== OS RELEASE ==========
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archlinux.org/"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://gitlab.archlinux.org/groups/archlinux/-/issues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
+
+========== KERNEL COMMAND LINE ==========
+root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+
+========== UPTIME ==========
+ 10:34:58 up  1:25,  1 user,  load average: 0,00, 0,00, 0,00
+
+========== MACHINE IDENTITY ==========
+ Static hostname: archlinux
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: db78f6edea2842b684153442ca2566d4
+         Boot ID: a45a3da040ee4baab68d839e6b66d1c6
+    Product UUID: 03d502e0-045e-0560-2c06-020700080009
+Operating System: Arch Linux
+          Kernel: Linux 7.3.9-arch1-1
+    Architecture: x86-64
+ Hardware Vendor: Gigabyte Technology Co., Ltd.
+  Hardware Model: B250M-D2V
+ Hardware Serial: Default string
+Hardware Version: x.x
+Firmware Version: F8
+   Firmware Date: Tue 2018-04-10
+    Firmware Age: 8y 8month 1w 5d

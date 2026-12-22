@@ -1,0 +1,41 @@
+========== SYSTEM ==========
+2026-12-22T09:40:18+00:00
+Linux manjaro 6.18.66-1-MANJARO #1 SMP PREEMPT_DYNAMIC Mon, 30 Nov 2026 15:59:41 +0000 x86_64 GNU/Linux
+
+========== OS RELEASE ==========
+NAME="Manjaro Linux"
+PRETTY_NAME="Manjaro Linux"
+ID=manjaro
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="32;1;24;144;200"
+HOME_URL="https://manjaro.org/"
+DOCUMENTATION_URL="https://wiki.manjaro.org/"
+SUPPORT_URL="https://forum.manjaro.org/"
+BUG_REPORT_URL="https://manjaro.org/help/"
+PRIVACY_POLICY_URL="https://manjaro.org/privacy-policy/"
+LOGO=manjarolinux
+
+========== KERNEL COMMAND LINE ==========
+BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+
+========== UPTIME ==========
+ 09:40:18 up 3 min,  1 user,  load average: 0.99, 0.81, 0.35
+
+========== MACHINE IDENTITY ==========
+ Static hostname: manjaro
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: d6029853bfed494eb45bd1e53983e85a
+         Boot ID: d46ff9d94be944dbbd795f1e6a4c5892
+    Product UUID: 03d502e0-045e-0560-2c06-020700080009
+Operating System: Manjaro Linux
+          Kernel: Linux 6.18.66-1-MANJARO
+    Architecture: x86-64
+ Hardware Vendor: Gigabyte Technology Co., Ltd.
+  Hardware Model: B250M-D2V
+ Hardware Serial: Default string
+Hardware Version: x.x
+Firmware Version: F8
+   Firmware Date: Tue 2018-04-10
+    Firmware Age: 8y 8month 1w 5d

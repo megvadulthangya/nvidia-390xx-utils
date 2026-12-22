@@ -1,0 +1,24 @@
+========== RUNNING KERNEL CONFIGURATION ==========
+CONFIG_SYSFB=y
+CONFIG_SYSFB_SIMPLEFB=y
+CONFIG_DRM_KMS_HELPER=y
+CONFIG_DRM_FBDEV_EMULATION=y
+CONFIG_DRM_SIMPLEDRM=y
+
+========== BOOT FRAMEBUFFER ==========
+0 nvidia-drmdrmfb
+
+========== FRAMEBUFFER DEVICES ==========
+
+DEVICE: /sys/class/graphics/fb0
+name: nvidia-drmdrmfb
+virtual_size: 1920,1200
+bits_per_pixel: 32
+stride: 7680
+mode: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+/sys/bus/pci/drivers/nvidia
+
+DEVICE: /sys/class/graphics/fbcon
+/sys/devices/virtual/graphics/fbcon/device
+
+========== KERNEL IOMEM FRAMEBUFFER ENTRIES ==========
