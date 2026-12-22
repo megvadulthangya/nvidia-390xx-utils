@@ -119,6 +119,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
         'nvidia-390xx-utils.conf'
         'nvidia-390xx-utils-modules-load.conf'
         'nvidia-drm-outputclass.conf'
+        '90-nvidia-390xx.conf'
         'systemd-homed-override.conf'
         'systemd-suspend-override.conf'
         '10_nvidia.json'
@@ -126,7 +127,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
         "${_debian_patches[@]}"
 )
 
-# SHA-256 checksums cover all source entries (11 fixed inputs and 90 patch files).
+# SHA-256 checksums cover all source entries (12 fixed inputs and 90 patch files).
 sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
             'aaf9a99c1e5a1d78d6cc2d0b4f5ced001972d77af723963330eac3b2b5c9514a'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
@@ -134,6 +135,7 @@ sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
             '942bb852968290c7e6dfc6b79c3fea8af19429a30c9bad4d433b890b13e0dd7d'
             '089d6dc247c9091b320c418b0d91ae6adda65e170934d178cdd4e9bd0785b182'
+            '11b491512532b6301f4d50ec1a392dcc831ba22af8eb118a995bcf9f3ae85ee6'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             '9e6f14afaa7523370ad96e6675d3357441ee3985e60405cb3e0ced30b2ddaf76'
@@ -539,6 +541,10 @@ package_nvidia-390xx-utils-debian-based() {
     # Xorg OutputClass configuration
     install -Dm644 "${srcdir}/nvidia-drm-outputclass.conf" \
         "${pkgdir}/usr/share/X11/xorg.conf.d/10-nvidia-drm-outputclass.conf"
+
+    # Explicit NVIDIA primary-screen layout (tested with XLibre and NVIDIA 390).
+    install -Dm644 "${srcdir}/90-nvidia-390xx.conf" \
+        "${pkgdir}/usr/share/X11/xorg.conf.d/90-nvidia-390xx.conf"
 
     # udev rules
     install -Dm644 "${srcdir}/nvidia-390xx.rules" \
