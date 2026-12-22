@@ -1,0 +1,23 @@
+Command: bash -c 
+    PID="$(pgrep -u lightdm -x lightdm-gtk-greeter | head -n1)"
+
+    if [[ -z "$PID" ]]; then
+        echo "lightdm-gtk-greeter process not found"
+        exit 1
+    fi
+
+    echo "Greeter PID: $PID"
+    echo
+    echo "Selected environment variables:"
+
+    tr "\0" "\n" < "/proc/$PID/environ" |
+        grep -E "^(DISPLAY|XAUTHORITY|XDG_RUNTIME_DIR|XDG_SESSION_TYPE|GDK_BACKEND|GDK_GL|LIBGL|__GLX_VENDOR_LIBRARY_NAME)=" \
+        || true
+
+Date: 2026-12-22T09:37:13+01:00
+
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+lightdm-gtk-greeter process not found
+
+Exit status: 1

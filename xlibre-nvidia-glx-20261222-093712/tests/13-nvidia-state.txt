@@ -1,0 +1,52 @@
+Command: bash -c 
+    echo "NVIDIA:"
+    nvidia-smi 2>&1 || true
+
+    echo
+    echo "Loaded modules:"
+    lsmod | grep -E "^(nvidia|nouveau|drm)" || true
+
+    echo
+    echo "DRM connectors:"
+    for status in /sys/class/drm/card*-*/status; do
+        [[ -f "$status" ]] || continue
+        printf "%s: " "$status"
+        cat "$status"
+    done
+
+Date: 2026-12-22T09:37:13+01:00
+
+NVIDIA:
+Tue Dec 22 09:37:13 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 390.157                Driver Version: 390.157                   |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|===============================+======================+======================|
+|   0  GeForce GTX 750 Ti  Off  | 00000000:01:00.0 Off |                  N/A |
+| 39%   33C    P8     1W /  46W |     15MiB /  4043MiB |      0%      Default |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                       GPU Memory |
+|  GPU       PID   Type   Process name                             Usage      |
+|=============================================================================|
+|    0       623      G   /usr/lib/Xorg                                 12MiB |
++-----------------------------------------------------------------------------+
+
+Loaded modules:
+nvidia_uvm           2072576  0
+nvidia_drm             69632  1
+nvidia_modeset       1351680  3 nvidia_drm
+nvidia              19918848  69 nvidia_uvm,nvidia_modeset
+nvidia_wq              12288  1 nvidia
+
+DRM connectors:
+/sys/class/drm/card0-Unknown-1/status: connected
+/sys/class/drm/card1-DVI-D-1/status: connected
+/sys/class/drm/card1-DVI-I-1/status: disconnected
+/sys/class/drm/card1-HDMI-A-1/status: disconnected
+/sys/class/drm/card1-HDMI-A-2/status: disconnected
+
+Exit status: 0

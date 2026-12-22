@@ -1,0 +1,409 @@
+Command: env DISPLAY=:0 XAUTHORITY=/run/lightdm/root/:0 LIBGL_DEBUG=verbose timeout 20s glxinfo -B
+Date: 2026-12-22T09:37:12+01:00
+
+screen 0 does not appear to be DRI3 capable
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x2
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x4
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x8
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x10
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+WARNING: unknown fbconfig attribute from server: tag 0x20b3 value 0x0
+libGL: Warning in /usr/share/drirc.d/00-msm-defaults.conf line -1, column -1: unknown device attribute: device_name.
+libGL: Can't open configuration file /etc/drirc: No such file or directory.
+libGL: Can't open configuration file /root/.drirc: No such file or directory.
+libGL: Warning in /usr/share/drirc.d/00-msm-defaults.conf line -1, column -1: unknown device attribute: device_name.
+libGL: Can't open configuration file /etc/drirc: No such file or directory.
+libGL: Can't open configuration file /root/.drirc: No such file or directory.
+Not downgrading visual rating
+Disabling server's aux buffer support
+Disabling server's tfp mipmap support
+screen 1 does not appear to be DRI3 capable
+glx: failed to create drisw screen
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+display: :0  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: Mesa (0xffffffff)
+    Device: llvmpipe (LLVM 23.1.7, 256 bits) (0xffffffff)
+    Version: 26.3.2
+    Accelerated: no
+    Video memory: 32046MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 4.6
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 0 MB, largest block: 0 MB
+    VBO free aux. memory - total: 31301 MB, largest block: 31301 MB
+    Texture free memory - total: 0 MB, largest block: 0 MB
+    Texture free aux. memory - total: 31301 MB, largest block: 31301 MB
+    Renderbuffer free memory - total: 0 MB, largest block: 0 MB
+    Renderbuffer free aux. memory - total: 31301 MB, largest block: 31301 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 0 MB
+    Total available memory: 32046 MB
+    Currently available dedicated video memory: 0 MB
+OpenGL vendor string: Mesa
+OpenGL renderer string: llvmpipe (LLVM 23.1.7, 256 bits)
+OpenGL core profile version string: 4.6 (Core Profile) Mesa 26.3.2-arch1.2
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.6 (Compatibility Profile) Mesa 26.3.2-arch1.2
+OpenGL shading language version string: 4.60
+OpenGL context flags: (none)
+OpenGL profile mask: compatibility profile
+
+OpenGL ES profile version string: OpenGL ES 3.2 Mesa 26.3.2-arch1.2
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
+
+
+
+
+Exit status: 0

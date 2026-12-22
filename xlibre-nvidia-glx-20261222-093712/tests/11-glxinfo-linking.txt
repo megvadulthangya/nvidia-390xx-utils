@@ -1,0 +1,15 @@
+Command: ldd /usr/bin/glxinfo
+Date: 2026-12-22T09:37:13+01:00
+
+	linux-vdso.so.1 (0x00007fdbf744b000)
+	libGL.so.1 => /usr/lib/libGL.so.1 (0x00007fdbf7383000)
+	libX11.so.6 => /usr/lib/libX11.so.6 (0x00007fdbf7231000)
+	libc.so.6 => /usr/lib/libc.so.6 (0x00007fdbf7000000)
+	libGLdispatch.so.0 => /usr/lib/libGLdispatch.so.0 (0x00007fdbf6f86000)
+	libGLX.so.0 => /usr/lib/libGLX.so.0 (0x00007fdbf6f54000)
+	libxcb.so.1 => /usr/lib/libxcb.so.1 (0x00007fdbf6f29000)
+	/lib64/ld-linux-x86-64.so.2 => /usr/lib64/ld-linux-x86-64.so.2 (0x00007fdbf744d000)
+	libXau.so.6 => /usr/lib/libXau.so.6 (0x00007fdbf722a000)
+	libXdmcp.so.6 => /usr/lib/libXdmcp.so.6 (0x00007fdbf6f21000)
+
+Exit status: 0

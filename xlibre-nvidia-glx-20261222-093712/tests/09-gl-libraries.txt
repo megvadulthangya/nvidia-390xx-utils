@@ -1,0 +1,159 @@
+Command: bash -c 
+    echo "Relevant installed packages:"
+    pacman -Q | grep -Ei \
+        "^(mesa|libglvnd|nvidia-390xx|lib32-nvidia-390xx)" || true
+
+    echo
+    echo "Dynamic linker libraries:"
+    ldconfig -p 2>/dev/null |
+        grep -Ei "libGLX|libGL\\.so|libEGL|nvidia" || true
+
+    echo
+    echo "GLVND vendor configuration:"
+    for file in /usr/share/glvnd/egl_vendor.d/*.json; do
+        [[ -f "$file" ]] || continue
+        echo
+        echo "FILE: $file"
+        cat "$file"
+    done
+
+    echo
+    echo "Relevant DRI files:"
+    find /usr/lib/dri -maxdepth 1 -type f \
+        \( -iname "*swrast*" -o -iname "*nouveau*" -o -iname "*zink*" \) \
+        -print 2>/dev/null || true
+
+    echo
+    echo "Relevant NVIDIA GLX files:"
+    find /usr/lib/nvidia /usr/lib -maxdepth 3 -type f \
+        \( -name "libGLX_nvidia.so*" -o -name "libglx.so" -o -name "libGL.so*" \) \
+        -print 2>/dev/null || true
+
+Date: 2026-12-22T09:37:13+01:00
+
+Relevant installed packages:
+lib32-nvidia-390xx-utils-debian-based 390.157-1
+libglvnd 1.7.1-1
+mesa 1:26.3.2-2
+mesa-utils 9.0.0-7
+nvidia-390xx-dkms-debian-based 390.157-10
+nvidia-390xx-settings-debian-based 390.157-1
+nvidia-390xx-settings-debian-based-debug 390.157-1
+nvidia-390xx-utils-debian-based 390.157-10
+
+Dynamic linker libraries:
+	libnvidia-tls.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-tls.so.390.157
+	libnvidia-tls.so.390.157 (libc6) => /usr/lib32/libnvidia-tls.so.390.157
+	libnvidia-tls.so (libc6,x86-64) => /usr/lib/libnvidia-tls.so
+	libnvidia-tls.so (libc6) => /usr/lib32/libnvidia-tls.so
+	libnvidia-ptxjitcompiler.so.1 (libc6,x86-64) => /usr/lib/libnvidia-ptxjitcompiler.so.1
+	libnvidia-ptxjitcompiler.so.1 (libc6) => /usr/lib32/libnvidia-ptxjitcompiler.so.1
+	libnvidia-ptxjitcompiler.so (libc6,x86-64) => /usr/lib/libnvidia-ptxjitcompiler.so
+	libnvidia-ptxjitcompiler.so (libc6) => /usr/lib32/libnvidia-ptxjitcompiler.so
+	libnvidia-opencl.so.1 (libc6,x86-64) => /usr/lib/libnvidia-opencl.so.1
+	libnvidia-opencl.so.1 (libc6) => /usr/lib32/libnvidia-opencl.so.1
+	libnvidia-opencl.so (libc6,x86-64) => /usr/lib/libnvidia-opencl.so
+	libnvidia-opencl.so (libc6) => /usr/lib32/libnvidia-opencl.so
+	libnvidia-ml.so.1 (libc6,x86-64) => /usr/lib/libnvidia-ml.so.1
+	libnvidia-ml.so.1 (libc6) => /usr/lib32/libnvidia-ml.so.1
+	libnvidia-ml.so (libc6,x86-64) => /usr/lib/libnvidia-ml.so
+	libnvidia-ml.so (libc6) => /usr/lib32/libnvidia-ml.so
+	libnvidia-ifr.so.1 (libc6,x86-64) => /usr/lib/libnvidia-ifr.so.1
+	libnvidia-ifr.so.1 (libc6) => /usr/lib32/libnvidia-ifr.so.1
+	libnvidia-ifr.so (libc6,x86-64) => /usr/lib/libnvidia-ifr.so
+	libnvidia-ifr.so (libc6) => /usr/lib32/libnvidia-ifr.so
+	libnvidia-gtk3.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-gtk3.so.390.157
+	libnvidia-glsi.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-glsi.so.390.157
+	libnvidia-glsi.so.390.157 (libc6) => /usr/lib32/libnvidia-glsi.so.390.157
+	libnvidia-glsi.so (libc6,x86-64) => /usr/lib/libnvidia-glsi.so
+	libnvidia-glsi.so (libc6) => /usr/lib32/libnvidia-glsi.so
+	libnvidia-glcore.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-glcore.so.390.157
+	libnvidia-glcore.so.390.157 (libc6) => /usr/lib32/libnvidia-glcore.so.390.157
+	libnvidia-glcore.so (libc6,x86-64) => /usr/lib/libnvidia-glcore.so
+	libnvidia-glcore.so (libc6) => /usr/lib32/libnvidia-glcore.so
+	libnvidia-fbc.so.1 (libc6,x86-64) => /usr/lib/libnvidia-fbc.so.1
+	libnvidia-fbc.so.1 (libc6) => /usr/lib32/libnvidia-fbc.so.1
+	libnvidia-fbc.so (libc6,x86-64) => /usr/lib/libnvidia-fbc.so
+	libnvidia-fbc.so (libc6) => /usr/lib32/libnvidia-fbc.so
+	libnvidia-fatbinaryloader.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-fatbinaryloader.so.390.157
+	libnvidia-fatbinaryloader.so.390.157 (libc6) => /usr/lib32/libnvidia-fatbinaryloader.so.390.157
+	libnvidia-fatbinaryloader.so (libc6,x86-64) => /usr/lib/libnvidia-fatbinaryloader.so
+	libnvidia-fatbinaryloader.so (libc6) => /usr/lib32/libnvidia-fatbinaryloader.so
+	libnvidia-encode.so.1 (libc6,x86-64) => /usr/lib/libnvidia-encode.so.1
+	libnvidia-encode.so.1 (libc6) => /usr/lib32/libnvidia-encode.so.1
+	libnvidia-encode.so (libc6,x86-64) => /usr/lib/libnvidia-encode.so
+	libnvidia-encode.so (libc6) => /usr/lib32/libnvidia-encode.so
+	libnvidia-eglcore.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-eglcore.so.390.157
+	libnvidia-eglcore.so.390.157 (libc6) => /usr/lib32/libnvidia-eglcore.so.390.157
+	libnvidia-eglcore.so (libc6,x86-64) => /usr/lib/libnvidia-eglcore.so
+	libnvidia-eglcore.so (libc6) => /usr/lib32/libnvidia-eglcore.so
+	libnvidia-egl-wayland.so.1 (libc6,x86-64) => /usr/lib/libnvidia-egl-wayland.so.1
+	libnvidia-egl-wayland.so (libc6,x86-64) => /usr/lib/libnvidia-egl-wayland.so
+	libnvidia-compiler.so.390.157 (libc6,x86-64) => /usr/lib/libnvidia-compiler.so.390.157
+	libnvidia-compiler.so.390.157 (libc6) => /usr/lib32/libnvidia-compiler.so.390.157
+	libnvidia-compiler.so (libc6,x86-64) => /usr/lib/libnvidia-compiler.so
+	libnvidia-compiler.so (libc6) => /usr/lib32/libnvidia-compiler.so
+	libnvidia-cfg.so.1 (libc6,x86-64) => /usr/lib/libnvidia-cfg.so.1
+	libnvidia-cfg.so (libc6,x86-64) => /usr/lib/libnvidia-cfg.so
+	libGLX_nvidia.so.0 (libc6,x86-64) => /usr/lib/libGLX_nvidia.so.0
+	libGLX_nvidia.so.0 (libc6) => /usr/lib32/libGLX_nvidia.so.0
+	libGLX_nvidia.so (libc6,x86-64) => /usr/lib/libGLX_nvidia.so
+	libGLX_nvidia.so (libc6) => /usr/lib32/libGLX_nvidia.so
+	libGLX_mesa.so.0 (libc6,x86-64) => /usr/lib/libGLX_mesa.so.0
+	libGLX_mesa.so.0 (libc6) => /usr/lib32/libGLX_mesa.so.0
+	libGLX_mesa.so (libc6,x86-64) => /usr/lib/libGLX_mesa.so
+	libGLX_mesa.so (libc6) => /usr/lib32/libGLX_mesa.so
+	libGLX.so.0 (libc6,x86-64) => /usr/lib/libGLX.so.0
+	libGLX.so.0 (libc6) => /usr/lib32/libGLX.so.0
+	libGLX.so (libc6,x86-64) => /usr/lib/libGLX.so
+	libGLX.so (libc6) => /usr/lib32/libGLX.so
+	libGLESv2_nvidia.so.2 (libc6,x86-64) => /usr/lib/libGLESv2_nvidia.so.2
+	libGLESv2_nvidia.so.2 (libc6) => /usr/lib32/libGLESv2_nvidia.so.2
+	libGLESv2_nvidia.so (libc6,x86-64) => /usr/lib/libGLESv2_nvidia.so
+	libGLESv2_nvidia.so (libc6) => /usr/lib32/libGLESv2_nvidia.so
+	libGLESv1_CM_nvidia.so.1 (libc6,x86-64) => /usr/lib/libGLESv1_CM_nvidia.so.1
+	libGLESv1_CM_nvidia.so.1 (libc6) => /usr/lib32/libGLESv1_CM_nvidia.so.1
+	libGLESv1_CM_nvidia.so (libc6,x86-64) => /usr/lib/libGLESv1_CM_nvidia.so
+	libGLESv1_CM_nvidia.so (libc6) => /usr/lib32/libGLESv1_CM_nvidia.so
+	libGL.so.1 (libc6,x86-64) => /usr/lib/libGL.so.1
+	libGL.so.1 (libc6) => /usr/lib32/libGL.so.1
+	libGL.so (libc6,x86-64) => /usr/lib/libGL.so
+	libGL.so (libc6) => /usr/lib32/libGL.so
+	libEGL_nvidia.so.0 (libc6,x86-64) => /usr/lib/libEGL_nvidia.so.0
+	libEGL_nvidia.so.0 (libc6) => /usr/lib32/libEGL_nvidia.so.0
+	libEGL_nvidia.so (libc6,x86-64) => /usr/lib/libEGL_nvidia.so
+	libEGL_nvidia.so (libc6) => /usr/lib32/libEGL_nvidia.so
+	libEGL_mesa.so.0 (libc6,x86-64) => /usr/lib/libEGL_mesa.so.0
+	libEGL_mesa.so.0 (libc6) => /usr/lib32/libEGL_mesa.so.0
+	libEGL_mesa.so (libc6,x86-64) => /usr/lib/libEGL_mesa.so
+	libEGL_mesa.so (libc6) => /usr/lib32/libEGL_mesa.so
+	libEGL.so.1 (libc6,x86-64) => /usr/lib/libEGL.so.1
+	libEGL.so.1 (libc6) => /usr/lib32/libEGL.so.1
+	libEGL.so (libc6,x86-64) => /usr/lib/libEGL.so
+	libEGL.so (libc6) => /usr/lib32/libEGL.so
+
+GLVND vendor configuration:
+
+FILE: /usr/share/glvnd/egl_vendor.d/10_nvidia.json
+{
+    "file_format_version" : "1.0.0",
+    "ICD" : {
+        "library_path" : "libEGL_nvidia.so.0"
+    }
+}
+
+FILE: /usr/share/glvnd/egl_vendor.d/50_mesa.json
+{
+    "file_format_version" : "1.0.0",
+    "ICD" : {
+        "library_path" : "libEGL_mesa.so.0"
+    }
+}
+
+Relevant DRI files:
+
+Relevant NVIDIA GLX files:
+/usr/lib/libGL.so.1.7.0
+/usr/lib/libGLX_nvidia.so.390.157
+
+Exit status: 0

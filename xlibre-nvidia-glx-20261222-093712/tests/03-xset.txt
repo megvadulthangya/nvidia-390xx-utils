@@ -1,0 +1,6 @@
+Command: env DISPLAY=:0 XAUTHORITY=/run/lightdm/root/:0 timeout 15s xset -q
+Date: 2026-12-22T09:37:12+01:00
+
+timeout: a(z) ”xset” parancs futtatása meghiúsult: Nincs ilyen fájl vagy könyvtár
+
+Exit status: 127

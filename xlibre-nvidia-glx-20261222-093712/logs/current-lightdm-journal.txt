@@ -1,0 +1,63 @@
+2026-12-22T09:10:09+01:00 archlinux systemd[1]: Starting Light Display Manager...
+2026-12-22T09:10:10+01:00 archlinux systemd[1]: Started Light Display Manager.
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: 
+                                               XLibre X Server 25.1.12
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: 
+                                               X Protocol Version 11, Revision 0
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Kernel command line:
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=sub
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: vol=@ rw rootfstype=btrfs quiet splash
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Current version of pixman: 0.46.4
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Markers:
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (--) probed,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (**) from config file,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) default setting,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (++) from command line,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (!!) notice,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (II) informational,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (WW) warning,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (EE) error,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (NI) not implemented,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (??) unknown.
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 22 09:10:11 2026
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] calling internal function: xf86MsgVerb()
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:23+01:00 archlinux lightdm[648]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)

@@ -1,0 +1,78 @@
+2026-12-22T09:09:59+01:00 archlinux kernel: ACPI: bus type drm_connector registered
+2026-12-22T09:09:59+01:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+2026-12-22T09:09:59+01:00 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+2026-12-22T09:09:59+01:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+2026-12-22T09:09:59+01:00 archlinux systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+2026-12-22T09:09:59+01:00 archlinux kernel: nvidia_wq: loading out-of-tree module taints kernel.
+2026-12-22T09:09:59+01:00 archlinux kernel: nvidia_wq: module verification failed: signature and/or required key missing - tainting kernel
+2026-12-22T09:10:01+01:00 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+2026-12-22T09:10:01+01:00 archlinux kernel: nvidia: module license taints kernel.
+2026-12-22T09:10:01+01:00 archlinux kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 240
+2026-12-22T09:10:01+01:00 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+2026-12-22T09:10:01+01:00 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  390.157  Wed Oct 12 09:19:07 UTC 2022 (using threaded interrupts)
+2026-12-22T09:10:02+01:00 archlinux kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  390.157  Wed Oct 12 09:15:25 UTC 2022
+2026-12-22T09:10:02+01:00 archlinux kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+2026-12-22T09:10:03+01:00 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+2026-12-22T09:10:03+01:00 archlinux kernel: nvidia-uvm: Loaded the UVM driver in 8 mode, major device number 237
+2026-12-22T09:10:03+01:00 archlinux systemd-modules-load[320]: Inserted module 'nvidia_uvm'
+2026-12-22T09:10:04+01:00 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input16
+2026-12-22T09:10:04+01:00 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+2026-12-22T09:10:04+01:00 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+2026-12-22T09:10:04+01:00 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+2026-12-22T09:10:05+01:00 archlinux kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+2026-12-22T09:10:05+01:00 archlinux kernel: cfg80211: failed to load regulatory.db
+2026-12-22T09:10:10+01:00 archlinux dbus-broker-launch[566]: Activation request for 'org.freedesktop.home1' failed: The systemd unit 'dbus-org.freedesktop.home1.service' could not be found.
+2026-12-22T09:10:10+01:00 archlinux accounts-daemon[624]: couldn't list homed users: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not activate remote peer 'org.freedesktop.home1': activation request failed: unknown unit
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: 
+                                               XLibre X Server 25.1.12
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: 
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Kernel command line:
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=sub
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: vol=@ rw rootfstype=btrfs quiet splash
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Current version of pixman: 0.46.4
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: Markers:
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (--) probed,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (**) from config file,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) default setting,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (++) from command line,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (!!) notice,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (II) informational,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (WW) warning,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (EE) error,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (NI) not implemented,
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (??) unknown.
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 22 09:10:11 2026
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: Xorg :0[623]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+2026-12-22T09:10:11+01:00 archlinux Xorg[623]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux Xorg[623]: (WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:13+01:00 archlinux @[623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+2026-12-22T09:10:22+01:00 archlinux [623]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+2026-12-22T09:10:23+01:00 archlinux lightdm[648]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)
+2026-12-22T09:10:23+01:00 archlinux systemd-logind[568]: New session 'c1' of user 'lightdm' with class 'greeter' and type 'x11'.
+2026-12-22T09:10:23+01:00 archlinux (systemd)[664]: pam_unix(systemd-user:session): session opened for user lightdm(uid=967) by lightdm(uid=0)
+2026-12-22T09:10:23+01:00 archlinux systemd-logind[568]: New session '1' of user 'lightdm' with class 'manager-early' and type 'unspecified'.
+2026-12-22T09:10:24+01:00 archlinux systemd[1]: Started Session c1 of User lightdm.
+2026-12-22T09:11:15+01:00 archlinux accounts-daemon[624]: couldn't list homed users: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not activate remote peer 'org.freedesktop.home1': activation request failed: unknown unit
+2026-12-22T09:11:41+01:00 archlinux sudo[871]: testelek : TTY=tty2 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/systemctl status lightdm
+2026-12-22T09:25:31+01:00 archlinux sudo[956]: testelek : TTY=tty2 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/bash xlibre-nvidia-lightdm-diagnostic.sh
+2026-12-22T09:37:12+01:00 archlinux sudo[1273]: testelek : TTY=tty2 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/bash xlibre-nvidia-glx-diagnostic.sh

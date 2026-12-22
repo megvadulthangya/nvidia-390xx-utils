@@ -1,0 +1,79 @@
+Command: bash -c 
+    echo "LightDM account:"
+    id lightdm
+
+    echo
+    echo "DRM device permissions:"
+    ls -la /dev/dri 2>&1
+
+    echo
+    if command -v getfacl >/dev/null 2>&1; then
+        getfacl -p /dev/dri/card0 /dev/dri/card1 /dev/dri/renderD128
+    else
+        echo "getfacl not installed"
+    fi
+
+    echo
+    echo "LightDM session:"
+    loginctl list-sessions --no-legend
+    echo
+    loginctl show-session c1 \
+        -p Name -p User -p Active -p State -p Type -p Class -p Seat -p VTNr \
+        2>&1 || true
+
+Date: 2026-12-22T09:37:13+01:00
+
+LightDM account:
+uid=967(lightdm) gid=967(lightdm) csoportok=967(lightdm)
+
+DRM device permissions:
+összesen 0
+drwxr-xr-x   3 root root        120 dec   22 09.10 .
+drwxr-xr-x  20 root root       4440 dec   22 09.10 ..
+drwxr-xr-x   2 root root        100 dec   22 09.10 by-path
+crw-rw----+  1 root video  226,   0 dec   22 09.11 card0
+crw-rw----+  1 root video  226,   1 dec   22 09.11 card1
+crw-rw-rw-   1 root render 226, 128 dec   22 09.10 renderD128
+
+# file: /dev/dri/card0
+# owner: root
+# group: video
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+# file: /dev/dri/card1
+# owner: root
+# group: video
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+# file: /dev/dri/renderD128
+# owner: root
+# group: render
+user::rw-
+group::rw-
+other::rw-
+
+
+LightDM session:
+ 1  967 lightdm  -     664 manager-early -    no -
+ 2 1000 testelek seat0 815 user          tty2 no -
+ 3 1000 testelek -     841 manager       -    no -
+c1  967 lightdm  seat0 648 greeter       -    no -
+
+User=967
+Name=lightdm
+VTNr=7
+Seat=seat0
+Type=x11
+Class=greeter
+Active=no
+State=online
+
+Exit status: 0

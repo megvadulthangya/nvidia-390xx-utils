@@ -1,0 +1,31 @@
+Command: bash -c 
+    ps -ef | grep -Ei \
+        "[l]ightdm|[X]org|[g]reeter|[n]vidia"
+
+Date: 2026-12-22T09:37:13+01:00
+
+root          71       2  0 09:09 ?        00:00:00 [kworker/1:1-nvidia-390xx]
+root         408       2  0 09:10 ?        00:00:00 [nvidia-modeset]
+root         421       2  0 09:10 ?        00:00:01 [irq/134-nvidia]
+root         422       2  0 09:10 ?        00:00:00 [nvidia]
+root         605       1  0 09:10 ?        00:00:00 /usr/bin/lightdm
+root         623     605  0 09:10 tty7     00:00:02 /usr/lib/Xorg :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root         648     605  0 09:10 ?        00:00:00 lightdm --session-child 17 20
+lightdm      664       1  0 09:10 ?        00:00:00 /usr/lib/systemd/systemd --user
+lightdm      666     664  0 09:10 ?        00:00:00 (sd-pam)
+lightdm      673     648  0 09:10 ?        00:00:00 /usr/bin/lightdm-gtk-greeter
+lightdm      676     664  0 09:10 ?        00:00:00 /usr/bin/dbus-broker-launch --scope user
+lightdm      677     676  0 09:10 ?        00:00:00 dbus-broker --log 11 --controller 10 --machine-id db78f6edea2842b684153442ca2566d4 --max-bytes 100000000000000 --max-fds 25000000000000 --max-matches 5000000000
+lightdm      678     664  0 09:10 ?        00:00:00 /usr/lib/at-spi-bus-launcher
+lightdm      682     664  0 09:10 ?        00:00:00 /usr/lib/gvfsd
+lightdm      688     664  0 09:10 ?        00:00:00 /usr/lib/gvfsd-fuse /run/user/967/gvfs -f
+lightdm      691     678  0 09:10 ?        00:00:00 /usr/bin/dbus-broker-launch --config-file=/usr/share/defaults/at-spi2/accessibility.conf --scope user
+lightdm      692     691  0 09:10 ?        00:00:00 dbus-broker --log 10 --controller 9 --machine-id db78f6edea2842b684153442ca2566d4 --max-bytes 100000000000000 --max-fds 6400000 --max-matches 5000000000
+lightdm      721     664  0 09:10 ?        00:00:00 /usr/lib/gvfsd-metadata
+root         771     605  0 09:10 ?        00:00:00 lightdm --session-child 13 20
+lightdm      772     664  0 09:10 ?        00:00:00 /usr/lib/at-spi2-registryd --use-gnome-session
+root        1273     849  0 09:37 tty2     00:00:00 sudo bash xlibre-nvidia-glx-diagnostic.sh
+root        1277    1273  0 09:37 pts/0    00:00:00 sudo bash xlibre-nvidia-glx-diagnostic.sh
+root        1278    1277  0 09:37 pts/0    00:00:00 bash xlibre-nvidia-glx-diagnostic.sh
+
+Exit status: 0
