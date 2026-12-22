@@ -1,0 +1,135 @@
+========== DRM DEVICE OWNERSHIP ==========
+
+----------------------------------------
+DRM DEVICE: card0
+----------------------------------------
+Sysfs device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+Bound driver: /sys/bus/platform/drivers/simple-framebuffer
+Kernel module: /sys/bus/platform/drivers/simple-framebuffer/module
+
+DRM uevent:
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+
+Device uevent:
+DRIVER=simple-framebuffer
+MODALIAS=platform:simple-framebuffer
+
+Device driver:
+../../../../../bus/platform/drivers/simple-framebuffer
+
+Device module:
+readlink: /sys/class/drm/card0/device/driver/module: No such file or directory
+
+Device permissions:
+  File: /dev/dri/card0
+  Size: 0         	Blocks: 0          IO Block: 4096   character special file
+Device: 0,6	Inode: 151         Links: 1     Device type: 226,0
+Access: (0660/crw-rw----)  Uid: (    0/    root)   Gid: (  983/   video)
+Access: 2026-12-22 14:23:28.646361778 +0000
+Modify: 2026-12-22 14:23:28.646361778 +0000
+Change: 2026-12-22 14:23:28.648076713 +0000
+ Birth: 2026-12-22 14:22:13.500000000 +0000
+
+Udev information:
+P: /devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+M: simple-framebuffer.0
+R: 0
+J: +platform:simple-framebuffer.0
+U: platform
+V: simple-framebuffer
+E: DEVPATH=/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+E: DRIVER=simple-framebuffer
+E: MODALIAS=platform:simple-framebuffer
+E: SUBSYSTEM=platform
+E: USEC_INITIALIZED=26599759
+E: ID_PATH=pci-0000:01:00.0-platform-simple-framebuffer.0
+E: ID_PATH_TAG=pci-0000_01_00_0-platform-simple-framebuffer_0
+
+
+----------------------------------------
+DRM DEVICE: card1
+----------------------------------------
+Sysfs device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+Bound driver: /sys/bus/pci/drivers/nvidia
+Kernel module: /sys/module/nvidia
+
+DRM uevent:
+MAJOR=226
+MINOR=1
+DEVNAME=dri/card1
+DEVTYPE=drm_minor
+
+Device uevent:
+DRIVER=nvidia
+PCI_CLASS=30000
+PCI_ID=10DE:1380
+PCI_SUBSYS_ID=1458:36CA
+PCI_SLOT_NAME=0000:01:00.0
+MODALIAS=pci:v000010DEd00001380sv00001458sd000036CAbc03sc00i00
+
+Device driver:
+../../../../bus/pci/drivers/nvidia
+
+Device module:
+../../../../module/nvidia
+
+Device permissions:
+  File: /dev/dri/card1
+  Size: 0         	Blocks: 0          IO Block: 4096   character special file
+Device: 0,6	Inode: 1641        Links: 1     Device type: 226,1
+Access: (0660/crw-rw----)  Uid: (    0/    root)   Gid: (  983/   video)
+Access: 2026-12-22 14:23:28.646361778 +0000
+Modify: 2026-12-22 14:23:28.646361778 +0000
+Change: 2026-12-22 14:23:28.647779182 +0000
+ Birth: 2026-12-22 14:23:26.266279239 +0000
+
+Udev information:
+P: /devices/pci0000:00/0000:00:01.0/0000:01:00.0
+M: 0000:01:00.0
+R: 0
+J: +pci:0000:01:00.0
+U: pci
+V: nvidia
+E: DEVPATH=/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+E: DRIVER=nvidia
+E: PCI_CLASS=30000
+E: PCI_ID=10DE:1380
+E: PCI_SUBSYS_ID=1458:36CA
+E: PCI_SLOT_NAME=0000:01:00.0
+E: MODALIAS=pci:v000010DEd00001380sv00001458sd000036CAbc03sc00i00
+E: SUBSYSTEM=pci
+E: USEC_INITIALIZED=26599747
+E: ID_PCI_CLASS_FROM_DATABASE=Display controller
+E: ID_PCI_SUBCLASS_FROM_DATABASE=VGA compatible controller
+E: ID_PCI_INTERFACE_FROM_DATABASE=VGA controller
+E: ID_VENDOR_FROM_DATABASE=NVIDIA Corporation
+E: ID_MODEL_FROM_DATABASE=GM107 [GeForce GTX 750 Ti]
+E: ID_PATH=pci-0000:01:00.0
+E: ID_PATH_TAG=pci-0000_01_00_0
+
+
+========== /dev/dri ==========
+total 0
+drwxr-xr-x   3 root root        120 Dec 22 14:23 .
+drwxr-xr-x  20 root root       4680 Dec 22 14:23 ..
+drwxr-xr-x   2 root root        100 Dec 22 14:23 by-path
+crw-rw----+  1 root video  226,   0 Dec 22 14:23 card0
+crw-rw----+  1 root video  226,   1 Dec 22 14:23 card1
+crw-rw-rw-   1 root render 226, 128 Dec 22 14:23 renderD128
+
+========== DRM CLASS ==========
+total 0
+drwxr-xr-x  2 root root    0 Dec 22 14:27 .
+drwxr-xr-x 70 root root    0 Dec 22 14:27 ..
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card0 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card0-Unknown-1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/card0-Unknown-1
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card1-DVI-D-1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-DVI-D-1
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card1-DVI-I-1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-DVI-I-1
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card1-HDMI-A-1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-HDMI-A-1
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 card1-HDMI-A-2 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-HDMI-A-2
+lrwxrwxrwx  1 root root    0 Dec 22 14:27 renderD128 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/renderD128
+-r--r--r--  1 root root 4096 Dec 22 14:27 version

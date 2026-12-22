@@ -1,0 +1,96 @@
+========== PCI DISPLAY DEVICES ==========
+00:00.0 Host bridge [0600]: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:590f] (rev 06)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+	Kernel driver in use: skl_uncore
+	Kernel modules: ie31200_edac
+00:01.0 PCI bridge [0604]: Intel Corporation 6th-10th Gen Core Processor PCIe Controller (x16) [8086:1901] (rev 06)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:08.0 System peripheral [0880]: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [8086:1911]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5000]
+00:14.0 USB controller [0c03]: Intel Corporation 200 Series/Z370 Chipset Family USB 3.0 xHCI Controller [8086:a2af]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5007]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+00:16.0 Communication controller [0780]: Intel Corporation 200 Series/Z370 Chipset Family MEI #1 [8086:a2ba]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:1c3a]
+	Kernel driver in use: mei_me
+	Kernel modules: mei_me
+00:17.0 SATA controller [0106]: Intel Corporation 200 Series/Z370 Chipset Family SATA Controller (AHCI) [8086:a282]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:b005]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+00:1b.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #21 [8086:a2eb] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #5 [8086:a294] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.5 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #6 [8086:a295] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.6 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #7 [8086:a296] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.7 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #8 [8086:a297] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1d.0 PCI bridge [0604]: Intel Corporation 200 Series/Z370 Chipset Family PCIe Root Port #9 [8086:a298] (rev f0)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1f.0 ISA bridge [0601]: Intel Corporation B250 Chipset LPC/eSPI Controller [8086:a2c8]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+00:1f.2 Memory controller [0580]: Intel Corporation 200 Series/Z370 Chipset Family PMC [8086:a2a1]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+00:1f.3 Audio device [0403]: Intel Corporation 200 Series/Z370 Chipset Family HD Audio [8086:a2f0]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:a182]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_soc_avs, snd_hda_intel
+00:1f.4 SMBus [0c05]: Intel Corporation 200 Series/Z370 Chipset Family SMBus [8086:a2a3]
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:5001]
+	Kernel driver in use: i801_smbus
+	Kernel modules: i2c_i801
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] [10de:1380] (rev a2)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia_drm, nvidia
+01:00.1 Audio device [0403]: NVIDIA Corporation GM107 High Definition Audio Controller [GeForce 940MX] [10de:0fbc] (rev a1)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_hda_intel
+03:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 0c)
+	Subsystem: Gigabyte Technology Co., Ltd Onboard Ethernet [1458:e000]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+
+========== LOADED KERNEL MODULES ==========
+nvidia_uvm           2076672  0
+nvidia_drm             65536  1
+nvidia_modeset       1351680  7 nvidia_drm
+nvidia              19914752  282 nvidia_uvm,nvidia_modeset
+nvidia_wq              12288  1 nvidia
+ipmi_msghandler        94208  2 ipmi_devintf,nvidia
+drm_gpuvm              53248  0
+drm_ttm_helper         16384  0
+ttm                   126976  1 drm_ttm_helper
+drm_exec               12288  1 drm_gpuvm
+drm_display_helper    278528  0
+cec                    98304  1 drm_display_helper
+video                  81920  1 nvidia
+
+========== SIMPLEDRM MODULE INFORMATION ==========
+name:           simpledrm
+filename:       (builtin)
+license:        GPL v2
+file:           drivers/gpu/drm/sysfb/simpledrm
+description:    DRM driver for simple-framebuffer platform devices
+
+========== SYSFB MODULE INFORMATION ==========
+modinfo: ERROR: Module alias sysfb: No such file or directory.

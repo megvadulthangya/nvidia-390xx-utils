@@ -1,0 +1,45 @@
+[+0.00s] DEBUG: Logging to /var/log/lightdm/lightdm.log
+[+0.00s] DEBUG: Starting Light Display Manager 1.33.1, UID=0 PID=9605
+[+0.00s] DEBUG: Loading configuration dirs from /usr/share/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration dirs from /usr/local/share/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration dirs from /var/lib/flatpak/exports/share/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration dirs from /etc/xdg/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration from /etc/lightdm/lightdm.conf
+[+0.00s] DEBUG: Registered seat module local
+[+0.00s] DEBUG: Registered seat module xremote
+[+0.00s] DEBUG: Using D-Bus name org.freedesktop.DisplayManager
+[+0.00s] DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+[+0.01s] DEBUG: Monitoring logind for seats
+[+0.01s] DEBUG: New seat added from logind: seat0
+[+0.01s] DEBUG: Seat seat0: Loading properties from config section Seat:*
+[+0.01s] DEBUG: Seat seat0: Starting
+[+0.01s] DEBUG: Seat seat0: Creating user session
+[+0.09s] DEBUG: Loading users from org.freedesktop.Accounts
+[+0.09s] DEBUG: User /org/freedesktop/Accounts/User1000 added
+[+0.18s] DEBUG: Seat seat0: Creating display server of type x
+[+0.18s] DEBUG: Using VT 7
+[+0.18s] DEBUG: Seat seat0: Starting local X display on VT 7
+[+0.18s] DEBUG: XServer 0: Logging to /var/log/lightdm/x-0.log
+[+0.18s] DEBUG: XServer 0: Writing X server authority to /run/lightdm/root/:0
+[+0.18s] DEBUG: XServer 0: Launching X Server
+[+0.18s] DEBUG: Launching process 9617: /usr/bin/X :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+[+0.18s] DEBUG: XServer 0: Waiting for ready signal from X server :0
+[+0.18s] DEBUG: Acquired bus name org.freedesktop.DisplayManager
+[+0.18s] DEBUG: Registering seat with bus path /org/freedesktop/DisplayManager/Seat0
+[+1.14s] DEBUG: Got signal 10 from process 9617
+[+1.14s] DEBUG: XServer 0: Got signal from X server :0
+[+1.14s] DEBUG: XServer 0: Connecting to XServer :0
+[+1.14s] DEBUG: Seat seat0: Display server ready, starting session authentication
+[+1.15s] DEBUG: Session pid=9622: Started with service 'lightdm-autologin', username 'manjaro'
+[+1.23s] DEBUG: Session pid=9622: Authentication complete with return value 0: Success
+[+1.23s] DEBUG: Seat seat0: Session authenticated, running command
+[+1.23s] DEBUG: Registering session with bus path /org/freedesktop/DisplayManager/Session0
+[+1.23s] DEBUG: Session pid=9622: Running command /etc/lightdm/Xsession startxfce4
+[+1.23s] DEBUG: Creating shared data directory /var/lib/lightdm-data/manjaro
+[+1.23s] DEBUG: Session pid=9622: Logging to .xsession-errors
+[+1.88s] DEBUG: Activating VT 7
+[+1.88s] DEBUG: Activating login1 session 1
+[+1.88s] DEBUG: Seat seat0 changes active session to 1
+[+1.88s] DEBUG: Session 1 is already active
+[+1.88s] DEBUG: Seat seat0 changes active session to 1
+[+1.88s] DEBUG: Session 1 is already active

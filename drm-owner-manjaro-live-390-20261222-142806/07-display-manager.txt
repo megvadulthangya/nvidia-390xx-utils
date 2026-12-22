@@ -1,0 +1,177 @@
+========== DISPLAY MANAGER ==========
+● lightdm.service - Light Display Manager
+     Loaded: loaded (/usr/lib/systemd/system/lightdm.service; enabled; preset: disabled)
+     Active: active (running) since Tue 2026-12-22 14:23:27 UTC; 4min 38s ago
+ Invocation: a1148b20799b4eef96abbc4e1f987450
+       Docs: man:lightdm(1)
+   Main PID: 9605 (lightdm)
+      Tasks: 6 (limit: 38206)
+     Memory: 29.8M (peak: 30.2M)
+        CPU: 19.759s
+     CGroup: /system.slice/lightdm.service
+             ├─9605 /usr/bin/lightdm
+             └─9617 /usr/lib/Xorg :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+Dec 22 14:23:27 manjaro [9617]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+Dec 22 14:23:28 manjaro lightdm[9622]: pam_succeed_if(lightdm-autologin:auth): requirement "user ingroup autologin" was met by user "manjaro"
+Dec 22 14:23:28 manjaro lightdm[9622]: gkr-pam: no password is available for user
+Dec 22 14:23:28 manjaro lightdm[9622]: pam_unix(lightdm-autologin:session): session opened for user manjaro(uid=1000) by manjaro(uid=0)
+Dec 22 14:23:29 manjaro lightdm[9622]: gkr-pam: couldn't unlock the login keyring.
+
+========== DISPLAY MANAGER UNIT ==========
+# /usr/lib/systemd/system/lightdm.service
+[Unit]
+Description=Light Display Manager
+Documentation=man:lightdm(1)
+Conflicts=getty@tty1.service
+After=getty@tty1.service systemd-user-sessions.service plymouth-quit.service acpid.service
+
+[Service]
+ExecStart=/usr/bin/lightdm
+Restart=always
+IgnoreSIGPIPE=no
+BusName=org.freedesktop.DisplayManager
+
+[Install]
+Alias=display-manager.service
+
+========== RUNNING DISPLAY PROCESSES ==========
+root        9605  0.0  0.0 307592  8068 ?        Ssl  14:23   0:00 /usr/bin/lightdm
+root        9617  7.0  0.2 316232 67912 tty7     Ssl+ 14:23   0:19 /usr/lib/Xorg :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root        9622  0.0  0.0 176132 12612 ?        Sl   14:23   0:00 lightdm --session-child 13 16
+
+========== LOGIN SEAT ==========
+seat0
+Sessions: *1
+ Devices: n/a
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+         │ [MASTER] drm:card1
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-DVI-D-1
+         │ │ [MASTER] drm:card1-DVI-D-1
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-DVI-I-1
+         │ │ [MASTER] drm:card1-DVI-I-1
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-HDMI-A-1
+         │ │ [MASTER] drm:card1-HDMI-A-1
+         │ └─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/card1-HDMI-A-2
+         │   [MASTER] drm:card1-HDMI-A-2
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+         │ [MASTER] drm:card0
+         │ └─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/card0-Unknown-1
+         │   [MASTER] drm:card0-Unknown-1
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/graphics/fb0
+         │ graphics:fb0 "simpledrmdrmfb"
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2
+         │ sound:card2 "NVidia"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input15
+         │ │ input:input15 "HDA NVidia HDMI/DP,pcm=3"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input16
+         │ │ input:input16 "HDA NVidia HDMI/DP,pcm=7"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input17
+         │ │ input:input17 "HDA NVidia HDMI/DP,pcm=8"
+         │ └─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input18
+         │   input:input18 "HDA NVidia HDMI/DP,pcm=9"
+         ├─/sys/devices/pci0000:00/0000:00:14.0/usb1
+         │ usb:usb1
+         │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3
+         │ │ usb:1-3
+         │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7
+         │ │ usb:1-7
+         │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1
+         │ │ │ usb:1-7.1
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.0/sound/card1
+         │ │ │ │ sound:card1 "Audio"
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/hidraw/hidraw0
+         │ │ │ │ hidraw:hidraw0
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input3
+         │ │ │ │ input:input3 "Conexant Sennheiser Main Audio Consumer Control"
+         │ │ │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4
+         │ │ │   input:input4 "Conexant Sennheiser Main Audio"
+         │ │ │   └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4/input4::mute
+         │ │ │     leds:input4::mute
+         │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3
+         │ │ │ usb:1-7.3
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/hidraw/hidraw1
+         │ │ │ │ hidraw:hidraw1
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6
+         │ │ │ │ input:input6 "COMPANY  USB DEVICE  "
+         │ │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/input6::capslock
+         │ │ │ │ │ leds:input6::capslock
+         │ │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/input6::compose
+         │ │ │ │ │ leds:input6::compose
+         │ │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/input6::kana
+         │ │ │ │ │ leds:input6::kana
+         │ │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/input6::numlock
+         │ │ │ │ │ leds:input6::numlock
+         │ │ │ │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6/input6::scrolllock
+         │ │ │ │   leds:input6::scrolllock
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/hidraw/hidraw2
+         │ │ │ │ hidraw:hidraw2
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input7
+         │ │ │ │ input:input7 "COMPANY  USB DEVICE  "
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/hidraw/hidraw3
+         │ │ │ │ hidraw:hidraw3
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input10
+         │ │ │ │ input:input10 "COMPANY  USB DEVICE  "
+         │ │ │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input8
+         │ │ │ │ input:input8 "COMPANY  USB DEVICE   Keyboard"
+         │ │ │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9
+         │ │ │   input:input9 "COMPANY  USB DEVICE   Mouse"
+         │ │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4
+         │ │   usb:1-7.4
+         │ │   ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/hidraw/hidraw4
+         │ │   │ hidraw:hidraw4
+         │ │   ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11
+         │ │   │ input:input11 "Barcode Reader "
+         │ │   │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11/input11::capslock
+         │ │   │ │ leds:input11::capslock
+         │ │   │ ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11/input11::numlock
+         │ │   │ │ leds:input11::numlock
+         │ │   │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11/input11::scrolllock
+         │ │   │   leds:input11::scrolllock
+         │ │   ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/hidraw/hidraw5
+         │ │   │ hidraw:hidraw5
+         │ │   ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input12
+         │ │   │ input:input12 "Barcode Reader  Mouse"
+         │ │   ├─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13
+         │ │   │ input:input13 "Barcode Reader  System Control"
+         │ │   └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14
+         │ │     input:input14 "Barcode Reader  Consumer Control"
+         │ └─/sys/devices/pci0000:00/0000:00:14.0/usb1/1-9
+         │   usb:1-9
+         ├─/sys/devices/pci0000:00/0000:00:14.0/usb2
+         │ usb:usb2
+         ├─/sys/devices/pci0000:00/0000:00:1c.0/0000:03:00.0/net/enp3s0/enp3s0-0::lan
+         │ leds:enp3s0-0::lan
+         ├─/sys/devices/pci0000:00/0000:00:1c.0/0000:03:00.0/net/enp3s0/enp3s0-1::lan
+         │ leds:enp3s0-1::lan
+         ├─/sys/devices/pci0000:00/0000:00:1c.0/0000:03:00.0/net/enp3s0/enp3s0-2::lan
+         │ leds:enp3s0-2::lan
+         ├─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0
+         │ sound:card0 "PCH"
+         │ ├─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0/input20
+         │ │ input:input20 "HDA Intel PCH Rear Mic"
+         │ ├─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0/input21
+         │ │ input:input21 "HDA Intel PCH Front Mic"
+         │ ├─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0/input22
+         │ │ input:input22 "HDA Intel PCH Line"
+         │ ├─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0/input23
+         │ │ input:input23 "HDA Intel PCH Line Out"
+         │ └─/sys/devices/pci0000:00/0000:00:1f.3/sound/card0/input24
+         │   input:input24 "HDA Intel PCH Front Headphone"
+         ├─/sys/devices/platform/LNXPWRBN:00/input/input2
+         │ input:input2 "Power Button"
+         ├─/sys/devices/platform/PNP0C0C:00/input/input1
+         │ input:input1 "Power Button"
+         ├─/sys/devices/platform/PNP0C0E:00/input/input0
+         │ input:input0 "Sleep Button"
+         ├─/sys/devices/platform/pcspkr/input/input19
+         │ input:input19 "PC Speaker"
+         ├─/sys/devices/virtual/misc/rfkill
+         │ misc:rfkill
+         └─/sys/devices/virtual/misc/udmabuf
+           misc:udmabuf

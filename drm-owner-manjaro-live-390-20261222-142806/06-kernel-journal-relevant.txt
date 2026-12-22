@@ -1,0 +1,30 @@
+2:[   23.914060] manjaro kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+138:[   23.915733] manjaro kernel: e820: update [mem 0xcb0fb000-0xcb13ffff] usable ==> reserved
+151:[   23.915865] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xcb0fb000-0xcb13ffff]
+162:[   23.915981] manjaro kernel: Kernel command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+475:[   23.937830] manjaro kernel: e820: reserve RAM buffer [mem 0xcb0fb000-0xcbffffff]
+596:[   23.949306] manjaro kernel: ACPI: bus type drm_connector registered
+642:[   23.954425] manjaro kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+643:[   23.954561] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+644:[   23.954576] manjaro kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+645:[   23.954586] manjaro kernel: fbcon: Deferring console take-over
+646:[   23.954721] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+1046:[   23.977962] manjaro kernel: fbcon: Taking over console
+1167:[   23.980243] manjaro systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+1235:[   27.580019] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input15
+1236:[   27.580083] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input16
+1237:[   27.583346] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input17
+1238:[   27.583391] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input18
+1320:[   51.843504] manjaro kernel: audit: type=1116 audit(1797949385.275:444): pid=2408 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-group acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+1322:[   51.843649] manjaro kernel: audit: type=1114 audit(1797949385.275:445): pid=2408 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-user acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+1342:[   72.530060] manjaro kernel: nvidia_wq: loading out-of-tree module taints kernel.
+1343:[   72.530089] manjaro kernel: nvidia_wq: module verification failed: signature and/or required key missing - tainting kernel
+1344:[   72.576684] manjaro kernel: nvidia: module license 'NVIDIA' taints kernel.
+1346:[   72.576753] manjaro kernel: nvidia: module license taints kernel.
+1347:[   72.810036] manjaro kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 236
+1348:[   72.810082] manjaro kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+1349:[   72.810328] manjaro kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  390.157  Wed Oct 12 09:19:07 UTC 2022 (using threaded interrupts)
+1350:[   72.830022] manjaro kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  390.157  Wed Oct 12 09:15:25 UTC 2022
+1351:[   72.834412] manjaro kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+1352:[   73.451356] manjaro kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+1353:[   73.503341] manjaro kernel: nvidia-uvm: Loaded the UVM driver in 8 mode, major device number 235

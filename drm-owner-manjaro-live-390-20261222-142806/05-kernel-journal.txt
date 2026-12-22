@@ -1,0 +1,1434 @@
+[   23.913987] manjaro kernel: Linux version 6.18.68-1-MANJARO (linux618@manjaro) (gcc (GCC) 16.2.1 20260810, GNU ld (GNU Binutils) 2.47) #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 18:34:14 +0000
+[   23.914060] manjaro kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+[   23.914085] manjaro kernel: x86/CPU: Running old microcode
+[   23.914103] manjaro kernel: BIOS-provided physical RAM map:
+[   23.914119] manjaro kernel: BIOS-e820: [mem 0x0000000000000000-0x0000000000057fff] usable
+[   23.914134] manjaro kernel: BIOS-e820: [mem 0x0000000000058000-0x0000000000058fff] reserved
+[   23.914153] manjaro kernel: BIOS-e820: [mem 0x0000000000059000-0x000000000009efff] usable
+[   23.914168] manjaro kernel: BIOS-e820: [mem 0x000000000009f000-0x00000000000fffff] reserved
+[   23.914183] manjaro kernel: BIOS-e820: [mem 0x0000000000100000-0x00000000c6139fff] usable
+[   23.914198] manjaro kernel: BIOS-e820: [mem 0x00000000c613a000-0x00000000c613afff] ACPI NVS
+[   23.914212] manjaro kernel: BIOS-e820: [mem 0x00000000c613b000-0x00000000c613bfff] reserved
+[   23.914227] manjaro kernel: BIOS-e820: [mem 0x00000000c613c000-0x00000000ce709fff] usable
+[   23.914242] manjaro kernel: BIOS-e820: [mem 0x00000000ce70a000-0x00000000cea3dfff] reserved
+[   23.914258] manjaro kernel: BIOS-e820: [mem 0x00000000cea3e000-0x00000000cea6ffff] ACPI data
+[   23.914278] manjaro kernel: BIOS-e820: [mem 0x00000000cea70000-0x00000000cf258fff] ACPI NVS
+[   23.914293] manjaro kernel: BIOS-e820: [mem 0x00000000cf259000-0x00000000cf7fefff] reserved
+[   23.914308] manjaro kernel: BIOS-e820: [mem 0x00000000cf7ff000-0x00000000cf7fffff] usable
+[   23.914323] manjaro kernel: BIOS-e820: [mem 0x00000000cf800000-0x00000000cfffffff] reserved
+[   23.914337] manjaro kernel: BIOS-e820: [mem 0x00000000f8000000-0x00000000fbffffff] reserved
+[   23.914352] manjaro kernel: BIOS-e820: [mem 0x00000000fe000000-0x00000000fe010fff] reserved
+[   23.914367] manjaro kernel: BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff] reserved
+[   23.914382] manjaro kernel: BIOS-e820: [mem 0x00000000fed00000-0x00000000fed00fff] reserved
+[   23.914396] manjaro kernel: BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff] reserved
+[   23.914411] manjaro kernel: BIOS-e820: [mem 0x00000000ff000000-0x00000000ffffffff] reserved
+[   23.914426] manjaro kernel: BIOS-e820: [mem 0x0000000100000000-0x000000082effffff] usable
+[   23.914440] manjaro kernel: NX (Execute Disable) protection: active
+[   23.914457] manjaro kernel: APIC: Static calls initialized
+[   23.914471] manjaro kernel: efi: EFI v2.5 by American Megatrends
+[   23.914485] manjaro kernel: efi: ACPI 2.0=0xceead000 ACPI=0xceead000 SMBIOS=0xcf6d2000 SMBIOS 3.0=0xcf6d1000 ESRT=0xcd4e0718 MOKvar=0xcf365000 INITRD=0xc61f6c18 
+[   23.914500] manjaro kernel: efi: Remove mem46: MMIO range=[0xf8000000-0xfbffffff] (64MB) from e820 map
+[   23.914517] manjaro kernel: e820: remove [mem 0xf8000000-0xfbffffff] reserved
+[   23.914535] manjaro kernel: efi: Not removing mem47: MMIO range=[0xfe000000-0xfe010fff] (68KB) from e820 map
+[   23.914550] manjaro kernel: efi: Not removing mem48: MMIO range=[0xfec00000-0xfec00fff] (4KB) from e820 map
+[   23.914565] manjaro kernel: efi: Not removing mem49: MMIO range=[0xfed00000-0xfed00fff] (4KB) from e820 map
+[   23.914580] manjaro kernel: efi: Not removing mem50: MMIO range=[0xfee00000-0xfee00fff] (4KB) from e820 map
+[   23.914596] manjaro kernel: efi: Remove mem51: MMIO range=[0xff000000-0xffffffff] (16MB) from e820 map
+[   23.914613] manjaro kernel: e820: remove [mem 0xff000000-0xffffffff] reserved
+[   23.914629] manjaro kernel: SMBIOS 3.0.0 present.
+[   23.914644] manjaro kernel: DMI: Gigabyte Technology Co., Ltd. B250M-D2V/B250M-D2V-CF, BIOS F8 04/10/2018
+[   23.914660] manjaro kernel: DMI: Memory slots populated: 2/4
+[   23.914680] manjaro kernel: tsc: Detected 3900.000 MHz processor
+[   23.914698] manjaro kernel: tsc: Detected 3899.938 MHz TSC
+[   23.914708] manjaro kernel: e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[   23.914721] manjaro kernel: e820: remove [mem 0x000a0000-0x000fffff] usable
+[   23.914734] manjaro kernel: last_pfn = 0x82f000 max_arch_pfn = 0x400000000
+[   23.914746] manjaro kernel: MTRR map: 4 entries (3 fixed + 1 variable; max 23), built from 10 variable MTRRs
+[   23.914758] manjaro kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[   23.914771] manjaro kernel: last_pfn = 0xcf800 max_arch_pfn = 0x400000000
+[   23.914782] manjaro kernel: found SMP MP-table at [mem 0x000fcc80-0x000fcc8f]
+[   23.914794] manjaro kernel: esrt: Reserving ESRT space from 0x00000000cd4e0718 to 0x00000000cd4e0750.
+[   23.914806] manjaro kernel: e820: update [mem 0xcd4e0000-0xcd4e0fff] usable ==> reserved
+[   23.914816] manjaro kernel: Using GB pages for direct mapping
+[   23.914829] manjaro kernel: Secure boot disabled
+[   23.914841] manjaro kernel: RAMDISK: [mem 0x756ba000-0x81ff7fff]
+[   23.914853] manjaro kernel: ACPI: Early table checksum verification disabled
+[   23.914865] manjaro kernel: ACPI: RSDP 0x00000000CEEAD000 000024 (v02 ALASKA)
+[   23.914874] manjaro kernel: ACPI: XSDT 0x00000000CEEAD0A8 0000CC (v01 ALASKA A M I    01072009 AMI  00010013)
+[   23.914884] manjaro kernel: ACPI: FACP 0x00000000CEED3B00 000114 (v06 ALASKA A M I    01072009 AMI  00010013)
+[   23.914896] manjaro kernel: ACPI: DSDT 0x00000000CEEAD208 0268F6 (v02 ALASKA A M I    01072009 INTL 20160422)
+[   23.914906] manjaro kernel: ACPI: FACS 0x00000000CF258C40 000040
+[   23.914918] manjaro kernel: ACPI: APIC 0x00000000CEED3C18 000084 (v03 ALASKA A M I    01072009 AMI  00010013)
+[   23.914931] manjaro kernel: ACPI: FPDT 0x00000000CEED3CA0 000044 (v01 ALASKA A M I    01072009 AMI  00010013)
+[   23.914943] manjaro kernel: ACPI: MCFG 0x00000000CEED3CE8 00003C (v01 ALASKA A M I    01072009 MSFT 00000097)
+[   23.914953] manjaro kernel: ACPI: SSDT 0x00000000CEED3D28 0003BC (v01 ALASKA A M I    00001000 INTL 20160422)
+[   23.914962] manjaro kernel: ACPI: FIDT 0x00000000CEED40E8 00009C (v01 ALASKA A M I    01072009 AMI  00010013)
+[   23.914973] manjaro kernel: ACPI: SSDT 0x00000000CEED4188 003159 (v02 ALASKA A M I    00003000 INTL 20160422)
+[   23.914983] manjaro kernel: ACPI: SSDT 0x00000000CEED72E8 00255F (v02 ALASKA A M I    00001000 INTL 20160422)
+[   23.914994] manjaro kernel: ACPI: HPET 0x00000000CEED9848 000038 (v01 ALASKA A M I    00000001 MSFT 0000005F)
+[   23.915006] manjaro kernel: ACPI: SSDT 0x00000000CEED9880 000DE5 (v02 ALASKA A M I    00001000 INTL 20160422)
+[   23.915021] manjaro kernel: ACPI: SSDT 0x00000000CEEDA668 002AD7 (v02 ALASKA A M I    00000000 INTL 20160422)
+[   23.915032] manjaro kernel: ACPI: UEFI 0x00000000CEEDD140 000042 (v01 ALASKA A M I    00000002      01000013)
+[   23.915045] manjaro kernel: ACPI: SSDT 0x00000000CEEDD188 000EDE (v02 ALASKA A M I    00003000 INTL 20160422)
+[   23.915056] manjaro kernel: ACPI: LPIT 0x00000000CEEDE068 000094 (v01 ALASKA A M I    00000000 MSFT 0000005F)
+[   23.915068] manjaro kernel: ACPI: WSMT 0x00000000CEEDE100 000028 (v01 ALASKA A M I    00000000 MSFT 0000005F)
+[   23.915078] manjaro kernel: ACPI: SSDT 0x00000000CEEDE128 00029F (v02 ALASKA A M I    00000000 INTL 20160422)
+[   23.915089] manjaro kernel: ACPI: SSDT 0x00000000CEEDE3C8 003002 (v02 ALASKA A M I    00001000 INTL 20160422)
+[   23.915101] manjaro kernel: ACPI: DBGP 0x00000000CEEE13D0 000034 (v01 ALASKA A M I    00000002 MSFT 0000005F)
+[   23.915112] manjaro kernel: ACPI: DBG2 0x00000000CEEE1408 000054 (v00 ALASKA A M I    00000002 MSFT 0000005F)
+[   23.915125] manjaro kernel: ACPI: DMAR 0x00000000CEEE1460 000070 (v01 ALASKA A M I    00000001 INTL 00000001)
+[   23.915136] manjaro kernel: ACPI: BGRT 0x00000000CEEE14D0 000038 (v01 ALASKA A M I    01072009 AMI  00010013)
+[   23.915147] manjaro kernel: ACPI: Reserving FACP table memory at [mem 0xceed3b00-0xceed3c13]
+[   23.915159] manjaro kernel: ACPI: Reserving DSDT table memory at [mem 0xceead208-0xceed3afd]
+[   23.915170] manjaro kernel: ACPI: Reserving FACS table memory at [mem 0xcf258c40-0xcf258c7f]
+[   23.915181] manjaro kernel: ACPI: Reserving APIC table memory at [mem 0xceed3c18-0xceed3c9b]
+[   23.915187] manjaro kernel: ACPI: Reserving FPDT table memory at [mem 0xceed3ca0-0xceed3ce3]
+[   23.915199] manjaro kernel: ACPI: Reserving MCFG table memory at [mem 0xceed3ce8-0xceed3d23]
+[   23.915208] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceed3d28-0xceed40e3]
+[   23.915220] manjaro kernel: ACPI: Reserving FIDT table memory at [mem 0xceed40e8-0xceed4183]
+[   23.915227] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceed4188-0xceed72e0]
+[   23.915236] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceed72e8-0xceed9846]
+[   23.915245] manjaro kernel: ACPI: Reserving HPET table memory at [mem 0xceed9848-0xceed987f]
+[   23.915256] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceed9880-0xceeda664]
+[   23.915265] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceeda668-0xceedd13e]
+[   23.915275] manjaro kernel: ACPI: Reserving UEFI table memory at [mem 0xceedd140-0xceedd181]
+[   23.915284] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceedd188-0xceede065]
+[   23.915295] manjaro kernel: ACPI: Reserving LPIT table memory at [mem 0xceede068-0xceede0fb]
+[   23.915302] manjaro kernel: ACPI: Reserving WSMT table memory at [mem 0xceede100-0xceede127]
+[   23.915315] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceede128-0xceede3c6]
+[   23.915324] manjaro kernel: ACPI: Reserving SSDT table memory at [mem 0xceede3c8-0xceee13c9]
+[   23.915336] manjaro kernel: ACPI: Reserving DBGP table memory at [mem 0xceee13d0-0xceee1403]
+[   23.915344] manjaro kernel: ACPI: Reserving DBG2 table memory at [mem 0xceee1408-0xceee145b]
+[   23.915356] manjaro kernel: ACPI: Reserving DMAR table memory at [mem 0xceee1460-0xceee14cf]
+[   23.915363] manjaro kernel: ACPI: Reserving BGRT table memory at [mem 0xceee14d0-0xceee1507]
+[   23.915372] manjaro kernel: No NUMA configuration found
+[   23.915383] manjaro kernel: Faking a node at [mem 0x0000000000000000-0x000000082effffff]
+[   23.915395] manjaro kernel: NODE_DATA(0) allocated [mem 0x82efd5280-0x82effffff]
+[   23.915407] manjaro kernel: Zone ranges:
+[   23.915418] manjaro kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[   23.915427] manjaro kernel:   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[   23.915439] manjaro kernel:   Normal   [mem 0x0000000100000000-0x000000082effffff]
+[   23.915449] manjaro kernel:   Device   empty
+[   23.915461] manjaro kernel: Movable zone start for each node
+[   23.915469] manjaro kernel: Early memory node ranges
+[   23.915478] manjaro kernel:   node   0: [mem 0x0000000000001000-0x0000000000057fff]
+[   23.915487] manjaro kernel:   node   0: [mem 0x0000000000059000-0x000000000009efff]
+[   23.915497] manjaro kernel:   node   0: [mem 0x0000000000100000-0x00000000c6139fff]
+[   23.915509] manjaro kernel:   node   0: [mem 0x00000000c613c000-0x00000000ce709fff]
+[   23.915521] manjaro kernel:   node   0: [mem 0x00000000cf7ff000-0x00000000cf7fffff]
+[   23.915533] manjaro kernel:   node   0: [mem 0x0000000100000000-0x000000082effffff]
+[   23.915543] manjaro kernel: Initmem setup node 0 [mem 0x0000000000001000-0x000000082effffff]
+[   23.915555] manjaro kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+[   23.915567] manjaro kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+[   23.915577] manjaro kernel: On node 0, zone DMA: 97 pages in unavailable ranges
+[   23.915587] manjaro kernel: On node 0, zone DMA32: 2 pages in unavailable ranges
+[   23.915598] manjaro kernel: On node 0, zone DMA32: 4341 pages in unavailable ranges
+[   23.915607] manjaro kernel: On node 0, zone Normal: 2048 pages in unavailable ranges
+[   23.915617] manjaro kernel: On node 0, zone Normal: 4096 pages in unavailable ranges
+[   23.915629] manjaro kernel: ACPI: PM-Timer IO Port: 0x1808
+[   23.915640] manjaro kernel: ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+[   23.915652] manjaro kernel: ACPI: LAPIC_NMI (acpi_id[0x02] high edge lint[0x1])
+[   23.915662] manjaro kernel: ACPI: LAPIC_NMI (acpi_id[0x03] high edge lint[0x1])
+[   23.915671] manjaro kernel: ACPI: LAPIC_NMI (acpi_id[0x04] high edge lint[0x1])
+[   23.915680] manjaro kernel: IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-119
+[   23.915692] manjaro kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[   23.915701] manjaro kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[   23.915711] manjaro kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+[   23.915723] manjaro kernel: ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[   23.915733] manjaro kernel: e820: update [mem 0xcb0fb000-0xcb13ffff] usable ==> reserved
+[   23.915744] manjaro kernel: TSC deadline timer available
+[   23.915753] manjaro kernel: CPU topo: Max. logical packages:   1
+[   23.915765] manjaro kernel: CPU topo: Max. logical dies:       1
+[   23.915775] manjaro kernel: CPU topo: Max. dies per package:   1
+[   23.915784] manjaro kernel: CPU topo: Max. threads per core:   2
+[   23.915793] manjaro kernel: CPU topo: Num. cores per package:     2
+[   23.915801] manjaro kernel: CPU topo: Num. threads per package:   4
+[   23.915813] manjaro kernel: CPU topo: Allowing 4 present CPUs plus 0 hotplug CPUs
+[   23.915821] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[   23.915832] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0x00058000-0x00058fff]
+[   23.915843] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[   23.915856] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xc613a000-0xc613bfff]
+[   23.915865] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xcb0fb000-0xcb13ffff]
+[   23.915875] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xcd4e0000-0xcd4e0fff]
+[   23.915885] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xce70a000-0xcf7fefff]
+[   23.915897] manjaro kernel: PM: hibernation: Registered nosave memory: [mem 0xcf800000-0xffffffff]
+[   23.915907] manjaro kernel: [mem 0xd0000000-0xfdffffff] available for PCI devices
+[   23.915920] manjaro kernel: Booting paravirtualized kernel on bare hardware
+[   23.915929] manjaro kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370452778343963 ns
+[   23.915941] manjaro kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:4 nr_cpu_ids:4 nr_node_ids:1
+[   23.915953] manjaro kernel: percpu: Embedded 63 pages/cpu s221184 r8192 d28672 u524288
+[   23.915962] manjaro kernel: pcpu-alloc: s221184 r8192 d28672 u524288 alloc=1*2097152
+[   23.915969] manjaro kernel: pcpu-alloc: [0] 0 1 2 3 
+[   23.915981] manjaro kernel: Kernel command line: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+[   23.915993] manjaro kernel: Unknown kernel command line parameters "splash lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_RESPIN driver=nonfree", will be passed to user space.
+[   23.916002] manjaro kernel: random: crng init done
+[   23.916015] manjaro kernel: printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[   23.916023] manjaro kernel: Dentry cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+[   23.916032] manjaro kernel: Inode-cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[   23.916042] manjaro kernel: software IO TLB: area num 4.
+[   23.916053] manjaro kernel: Fallback order for Node 0: 0 
+[   23.916065] manjaro kernel: Built 1 zonelists, mobility grouping on.  Total pages: 8378022
+[   23.916078] manjaro kernel: Policy zone: Normal
+[   23.916088] manjaro kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[   23.916101] manjaro kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[   23.916110] manjaro kernel: Kernel/User page tables isolation: enabled
+[   23.916120] manjaro kernel: ftrace: allocating 57511 entries in 228 pages
+[   23.916132] manjaro kernel: ftrace: allocated 228 pages with 4 groups
+[   23.916144] manjaro kernel: Dynamic Preempt: voluntary
+[   23.916156] manjaro kernel: rcu: Preemptible hierarchical RCU implementation.
+[   23.916169] manjaro kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=4.
+[   23.916179] manjaro kernel: rcu:         RCU priority boosting: priority 1 delay 500 ms.
+[   23.916190] manjaro kernel:         Trampoline variant of Tasks RCU enabled.
+[   23.916198] manjaro kernel:         Rude variant of Tasks RCU enabled.
+[   23.916207] manjaro kernel:         Tracing variant of Tasks RCU enabled.
+[   23.916216] manjaro kernel: rcu: RCU calculated value of scheduler-enlistment delay is 30 jiffies.
+[   23.916226] manjaro kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[   23.916233] manjaro kernel: RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[   23.916245] manjaro kernel: RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[   23.916254] manjaro kernel: RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[   23.916263] manjaro kernel: NR_IRQS: 524544, nr_irqs: 1024, preallocated irqs: 16
+[   23.916276] manjaro kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[   23.916286] manjaro kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+[   23.916295] manjaro kernel: kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+[   23.916304] manjaro kernel: Console: colour dummy device 80x25
+[   23.916314] manjaro kernel: printk: legacy console [tty0] enabled
+[   23.916323] manjaro kernel: ACPI: Core revision 20250807
+[   23.916334] manjaro kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 79635855245 ns
+[   23.916344] manjaro kernel: APIC: Switch to symmetric I/O mode setup
+[   23.916353] manjaro kernel: DMAR: Host address width 39
+[   23.916362] manjaro kernel: DMAR: DRHD base: 0x000000fed90000 flags: 0x1
+[   23.916371] manjaro kernel: DMAR: dmar0: reg_base_addr fed90000 ver 1:0 cap d2008c40660462 ecap f050da
+[   23.916380] manjaro kernel: DMAR: RMRR base: 0x000000ce9c8000 end: 0x000000ce9e7fff
+[   23.916390] manjaro kernel: DMAR-IR: IOAPIC id 2 under DRHD base  0xfed90000 IOMMU 0
+[   23.916399] manjaro kernel: DMAR-IR: HPET id 0 under DRHD base 0xfed90000
+[   23.916407] manjaro kernel: DMAR-IR: Queued invalidation will be enabled to support x2apic and Intr-remapping.
+[   23.916417] manjaro kernel: DMAR-IR: Enabled IRQ remapping in x2apic mode
+[   23.916429] manjaro kernel: x2apic enabled
+[   23.916441] manjaro kernel: APIC: Switched APIC routing to: cluster x2apic
+[   23.916451] manjaro kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[   23.916460] manjaro kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x706e415f437, max_idle_ns: 881590810834 ns
+[   23.916471] manjaro kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 7802.87 BogoMIPS (lpj=12999793)
+[   23.916480] manjaro kernel: x86/cpu: SGX disabled or unsupported by BIOS.
+[   23.916491] manjaro kernel: CPU0: Thermal monitoring enabled (TM1)
+[   23.916499] manjaro kernel: Last level iTLB entries: 4KB 64, 2MB 8, 4MB 8
+[   23.916508] manjaro kernel: Last level dTLB entries: 4KB 64, 2MB 32, 4MB 32, 1GB 4
+[   23.916521] manjaro kernel: process: using mwait in idle threads
+[   23.916530] manjaro kernel: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+[   23.916539] manjaro kernel: Speculative Store Bypass: Vulnerable
+[   23.916548] manjaro kernel: SRBDS: Vulnerable: No microcode
+[   23.916557] manjaro kernel: Spectre V2 : Mitigation: IBRS
+[   23.916565] manjaro kernel: RETBleed: Mitigation: IBRS
+[   23.916576] manjaro kernel: Spectre V2 : User space: Mitigation: STIBP via prctl
+[   23.916588] manjaro kernel: MDS: Vulnerable: Clear CPU buffers attempted, no microcode
+[   23.916597] manjaro kernel: MMIO Stale Data: Vulnerable: Clear CPU buffers attempted, no microcode
+[   23.916606] manjaro kernel: VMSCAPE: Mitigation: IBPB before exit to userspace
+[   23.916618] manjaro kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[   23.916625] manjaro kernel: Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+[   23.916637] manjaro kernel: Spectre V2 : Enabling IBPB for BPF
+[   23.916646] manjaro kernel: Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[   23.916655] manjaro kernel: GDS: Vulnerable: No microcode
+[   23.916691] manjaro kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[   23.916704] manjaro kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[   23.916715] manjaro kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[   23.916725] manjaro kernel: x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+[   23.916737] manjaro kernel: x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+[   23.916744] manjaro kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[   23.916756] manjaro kernel: x86/fpu: xstate_offset[3]:  832, xstate_sizes[3]:   64
+[   23.916765] manjaro kernel: x86/fpu: xstate_offset[4]:  896, xstate_sizes[4]:   64
+[   23.916773] manjaro kernel: x86/fpu: Enabled xstate features 0x1f, context size is 960 bytes, using 'compacted' format.
+[   23.916782] manjaro kernel: Freeing SMP alternatives memory: 56K
+[   23.916794] manjaro kernel: pid_max: default: 32768 minimum: 301
+[   23.916804] manjaro kernel: LSM: initializing lsm=capability,landlock,lockdown,yama,bpf,apparmor
+[   23.916818] manjaro kernel: landlock: Up and running.
+[   23.916828] manjaro kernel: Yama: becoming mindful.
+[   23.916837] manjaro kernel: LSM support for eBPF active
+[   23.916848] manjaro kernel: AppArmor: AppArmor initialized
+[   23.916855] manjaro kernel: VFS: Disk quotas dquot_6.6.0
+[   23.916864] manjaro kernel: VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[   23.916876] manjaro kernel: Mount-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[   23.916885] manjaro kernel: Mountpoint-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[   23.916894] manjaro kernel: smpboot: CPU0: Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz (family: 0x6, model: 0x9e, stepping: 0x9)
+[   23.916906] manjaro kernel: Performance Events: PEBS fmt3+, Skylake events, 32-deep LBR, full-width counters, Intel PMU driver.
+[   23.916915] manjaro kernel: ... version:                   4
+[   23.916927] manjaro kernel: ... bit width:                 48
+[   23.916938] manjaro kernel: ... generic counters:          4
+[   23.916948] manjaro kernel: ... generic bitmap:            000000000000000f
+[   23.916955] manjaro kernel: ... fixed-purpose counters:    3
+[   23.916964] manjaro kernel: ... fixed-purpose bitmap:      0000000000000007
+[   23.916975] manjaro kernel: ... value mask:                0000ffffffffffff
+[   23.916984] manjaro kernel: ... max period:                00007fffffffffff
+[   23.916994] manjaro kernel: ... global_ctrl mask:          000000070000000f
+[   23.917002] manjaro kernel: signal: max sigframe size: 2032
+[   23.917011] manjaro kernel: Estimated ratio of average max frequency by base frequency (times 1024): 1024
+[   23.917022] manjaro kernel: rcu: Hierarchical SRCU implementation.
+[   23.917031] manjaro kernel: rcu:         Max phase no-delay instances is 1000.
+[   23.917042] manjaro kernel: Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[   23.917051] manjaro kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+[   23.917058] manjaro kernel: smp: Bringing up secondary CPUs ...
+[   23.917067] manjaro kernel: smpboot: x86: Booting SMP configuration:
+[   23.917080] manjaro kernel: .... node  #0, CPUs:      #1 #2 #3
+[   23.917089] manjaro kernel: MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.
+[   23.917100] manjaro kernel: MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+[   23.917108] manjaro kernel: VMSCAPE: SMT on, STIBP is required for full protection. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/vmscape.html for more details.
+[   23.917116] manjaro kernel: smp: Brought up 1 node, 4 CPUs
+[   23.917125] manjaro kernel: smpboot: Total of 4 processors activated (31211.48 BogoMIPS)
+[   23.917134] manjaro kernel: Memory: 32434032K/33512088K available (21592K kernel code, 2944K rwdata, 16444K rodata, 4780K init, 5520K bss, 1066740K reserved, 0K cma-reserved)
+[   23.917144] manjaro kernel: devtmpfs: initialized
+[   23.917155] manjaro kernel: x86/mm: Memory block size: 128MB
+[   23.917162] manjaro kernel: ACPI: PM: Registering ACPI NVS region [mem 0xc613a000-0xc613afff] (4096 bytes)
+[   23.917174] manjaro kernel: ACPI: PM: Registering ACPI NVS region [mem 0xcea70000-0xcf258fff] (8294400 bytes)
+[   23.917183] manjaro kernel: posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[   23.917189] manjaro kernel: futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[   23.917198] manjaro kernel: pinctrl core: initialized pinctrl subsystem
+[   23.917206] manjaro kernel: PM: RTC time: 14:22:13, date: 2026-12-22
+[   23.917213] manjaro kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[   23.917224] manjaro kernel: DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+[   23.917236] manjaro kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[   23.917244] manjaro kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[   23.917254] manjaro kernel: audit: initializing netlink subsys (disabled)
+[   23.917265] manjaro kernel: audit: type=2000 audit(1797949333.056:1): state=initialized audit_enabled=0 res=1
+[   23.917273] manjaro kernel: thermal_sys: Registered thermal governor 'fair_share'
+[   23.917280] manjaro kernel: thermal_sys: Registered thermal governor 'bang_bang'
+[   23.917286] manjaro kernel: thermal_sys: Registered thermal governor 'step_wise'
+[   23.917295] manjaro kernel: thermal_sys: Registered thermal governor 'user_space'
+[   23.917302] manjaro kernel: thermal_sys: Registered thermal governor 'power_allocator'
+[   23.917308] manjaro kernel: cpuidle: using governor ladder
+[   23.917315] manjaro kernel: cpuidle: using governor menu
+[   23.917323] manjaro kernel: efi: Freeing EFI boot services memory: 156776K
+[   23.917332] manjaro kernel: ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+[   23.917343] manjaro kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[   23.917350] manjaro kernel: PCI: ECAM [mem 0xf8000000-0xfbffffff] (base 0xf8000000) for domain 0000 [bus 00-3f]
+[   23.917362] manjaro kernel: PCI: Using configuration type 1 for base access
+[   23.917371] manjaro kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[   23.917378] manjaro kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[   23.917385] manjaro kernel: HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[   23.917393] manjaro kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[   23.917402] manjaro kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[   23.917408] manjaro kernel: raid6: skipped pq benchmark and selected avx2x4
+[   23.917415] manjaro kernel: raid6: using avx2x2 recovery algorithm
+[   23.917424] manjaro kernel: ACPI: Added _OSI(Module Device)
+[   23.917432] manjaro kernel: ACPI: Added _OSI(Processor Device)
+[   23.917440] manjaro kernel: ACPI: Added _OSI(Processor Aggregator Device)
+[   23.917449] manjaro kernel: ACPI: 9 ACPI AML tables successfully acquired and loaded
+[   23.917462] manjaro kernel: ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+[   23.917473] manjaro kernel: ACPI: Dynamic OEM Table Load:
+[   23.917485] manjaro kernel: ACPI: SSDT 0xFFFF8885C1ED5C00 0003FF (v02 PmRef  Cpu0Cst  00003001 INTL 20160422)
+[   23.917492] manjaro kernel: ACPI: Dynamic OEM Table Load:
+[   23.917499] manjaro kernel: ACPI: SSDT 0xFFFF8885C0CCD000 00079B (v02 PmRef  Cpu0Ist  00003000 INTL 20160422)
+[   23.917508] manjaro kernel: ACPI: Dynamic OEM Table Load:
+[   23.917517] manjaro kernel: ACPI: SSDT 0xFFFF8885C0CCA000 00065C (v02 PmRef  ApIst    00003000 INTL 20160422)
+[   23.917526] manjaro kernel: ACPI: Dynamic OEM Table Load:
+[   23.917534] manjaro kernel: ACPI: SSDT 0xFFFF8885C0E4B800 00018A (v02 PmRef  ApCst    00003000 INTL 20160422)
+[   23.917546] manjaro kernel: ACPI: Interpreter enabled
+[   23.917557] manjaro kernel: ACPI: PM: (supports S0 S3 S4 S5)
+[   23.917566] manjaro kernel: ACPI: Using IOAPIC for interrupt routing
+[   23.917576] manjaro kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[   23.917585] manjaro kernel: PCI: Using E820 reservations for host bridge windows
+[   23.917596] manjaro kernel: ACPI: Enabled 6 GPEs in block 00 to 7F
+[   23.917605] manjaro kernel: ACPI: \_SB_.PCI0.PEG0.PG00: New power resource
+[   23.917615] manjaro kernel: ACPI: \_SB_.PCI0.PEG1.PG01: New power resource
+[   23.917624] manjaro kernel: ACPI: \_SB_.PCI0.PEG2.PG02: New power resource
+[   23.917632] manjaro kernel: ACPI: \_SB_.PCI0.RP09.PXSX.WRST: New power resource
+[   23.917643] manjaro kernel: ACPI: \_SB_.PCI0.RP10.PXSX.WRST: New power resource
+[   23.917654] manjaro kernel: ACPI: \_SB_.PCI0.RP11.PXSX.WRST: New power resource
+[   23.917663] manjaro kernel: ACPI: \_SB_.PCI0.RP12.PXSX.WRST: New power resource
+[   23.917670] manjaro kernel: ACPI: \_SB_.PCI0.RP13.PXSX.WRST: New power resource
+[   23.917679] manjaro kernel: ACPI: \_SB_.PCI0.RP01.PXSX.WRST: New power resource
+[   23.917688] manjaro kernel: ACPI: \_SB_.PCI0.RP02.PXSX.WRST: New power resource
+[   23.917695] manjaro kernel: ACPI: \_SB_.PCI0.RP03.PXSX.WRST: New power resource
+[   23.917701] manjaro kernel: ACPI: \_SB_.PCI0.RP04.PXSX.WRST: New power resource
+[   23.917710] manjaro kernel: ACPI: \_SB_.PCI0.RP05.PXSX.WRST: New power resource
+[   23.917720] manjaro kernel: ACPI: \_SB_.PCI0.RP06.PXSX.WRST: New power resource
+[   23.917729] manjaro kernel: ACPI: \_SB_.PCI0.RP07.PXSX.WRST: New power resource
+[   23.917738] manjaro kernel: ACPI: \_SB_.PCI0.RP08.PXSX.WRST: New power resource
+[   23.917747] manjaro kernel: ACPI: \_SB_.PCI0.RP17.PXSX.WRST: New power resource
+[   23.917754] manjaro kernel: ACPI: \_SB_.PCI0.RP18.PXSX.WRST: New power resource
+[   23.917764] manjaro kernel: ACPI: \_SB_.PCI0.RP19.PXSX.WRST: New power resource
+[   23.917771] manjaro kernel: ACPI: \_SB_.PCI0.RP20.PXSX.WRST: New power resource
+[   23.917782] manjaro kernel: ACPI: \_SB_.PCI0.RP14.PXSX.WRST: New power resource
+[   23.917791] manjaro kernel: ACPI: \_SB_.PCI0.RP15.PXSX.WRST: New power resource
+[   23.917803] manjaro kernel: ACPI: \_SB_.PCI0.RP16.PXSX.WRST: New power resource
+[   23.917814] manjaro kernel: ACPI: \_TZ_.FN00: New power resource
+[   23.917825] manjaro kernel: ACPI: \_TZ_.FN01: New power resource
+[   23.917843] manjaro kernel: ACPI: \_TZ_.FN02: New power resource
+[   23.917853] manjaro kernel: ACPI: \_TZ_.FN03: New power resource
+[   23.917862] manjaro kernel: ACPI: \_TZ_.FN04: New power resource
+[   23.917869] manjaro kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-3e])
+[   23.918071] manjaro kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[   23.918211] manjaro kernel: acpi PNP0A08:00: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+[   23.918343] manjaro kernel: acpi PNP0A08:00: _OSC: platform willing to grant [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+[   23.918474] manjaro kernel: acpi PNP0A08:00: _OSC: platform retains control of PCIe features (AE_ERROR)
+[   23.918490] manjaro kernel: PCI host bridge to bus 0000:00
+[   23.918617] manjaro kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[   23.918739] manjaro kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[   23.918857] manjaro kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[   23.918976] manjaro kernel: pci_bus 0000:00: root bus resource [mem 0xd0000000-0xf7ffffff window]
+[   23.919095] manjaro kernel: pci_bus 0000:00: root bus resource [mem 0xfd000000-0xfe7fffff window]
+[   23.919208] manjaro kernel: pci_bus 0000:00: root bus resource [bus 00-3e]
+[   23.919347] manjaro kernel: pci 0000:00:00.0: [8086:590f] type 00 class 0x060000 conventional PCI endpoint
+[   23.919481] manjaro kernel: pci 0000:00:01.0: [8086:1901] type 01 class 0x060400 PCIe Root Port
+[   23.919607] manjaro kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   23.919738] manjaro kernel: pci 0000:00:01.0:   bridge window [io  0xe000-0xefff]
+[   23.919863] manjaro kernel: pci 0000:00:01.0:   bridge window [mem 0xf6000000-0xf70fffff]
+[   23.919993] manjaro kernel: pci 0000:00:01.0:   bridge window [mem 0xe0000000-0xf1ffffff 64bit pref]
+[   23.920880] manjaro kernel: pci 0000:00:01.0: PME# supported from D0 D3hot D3cold
+[   23.921050] manjaro kernel: pci 0000:00:08.0: [8086:1911] type 00 class 0x088000 conventional PCI endpoint
+[   23.921240] manjaro kernel: pci 0000:00:08.0: BAR 0 [mem 0xf722e000-0xf722efff 64bit]
+[   23.921465] manjaro kernel: pci 0000:00:14.0: [8086:a2af] type 00 class 0x0c0330 conventional PCI endpoint
+[   23.921700] manjaro kernel: pci 0000:00:14.0: BAR 0 [mem 0xf7210000-0xf721ffff 64bit]
+[   23.921932] manjaro kernel: pci 0000:00:14.0: PME# supported from D3hot D3cold
+[   23.922152] manjaro kernel: pci 0000:00:16.0: [8086:a2ba] type 00 class 0x078000 conventional PCI endpoint
+[   23.922346] manjaro kernel: pci 0000:00:16.0: BAR 0 [mem 0xf722d000-0xf722dfff 64bit]
+[   23.922532] manjaro kernel: pci 0000:00:16.0: PME# supported from D3hot
+[   23.922740] manjaro kernel: pci 0000:00:17.0: [8086:a282] type 00 class 0x010601 conventional PCI endpoint
+[   23.922939] manjaro kernel: pci 0000:00:17.0: BAR 0 [mem 0xf7228000-0xf7229fff]
+[   23.923124] manjaro kernel: pci 0000:00:17.0: BAR 1 [mem 0xf722c000-0xf722c0ff]
+[   23.923374] manjaro kernel: pci 0000:00:17.0: BAR 2 [io  0xf050-0xf057]
+[   23.923599] manjaro kernel: pci 0000:00:17.0: BAR 3 [io  0xf040-0xf043]
+[   23.923818] manjaro kernel: pci 0000:00:17.0: BAR 4 [io  0xf020-0xf03f]
+[   23.924008] manjaro kernel: pci 0000:00:17.0: BAR 5 [mem 0xf722b000-0xf722b7ff]
+[   23.924202] manjaro kernel: pci 0000:00:17.0: PME# supported from D3hot
+[   23.924405] manjaro kernel: pci 0000:00:1b.0: [8086:a2eb] type 01 class 0x060400 PCIe Root Port
+[   23.924617] manjaro kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+[   23.924853] manjaro kernel: pci 0000:00:1b.0: PME# supported from D0 D3hot D3cold
+[   23.925077] manjaro kernel: pci 0000:00:1c.0: [8086:a294] type 01 class 0x060400 PCIe Root Port
+[   23.925307] manjaro kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+[   23.925540] manjaro kernel: pci 0000:00:1c.0:   bridge window [io  0xd000-0xdfff]
+[   23.925762] manjaro kernel: pci 0000:00:1c.0:   bridge window [mem 0xf7100000-0xf71fffff]
+[   23.926003] manjaro kernel: pci 0000:00:1c.0:   bridge window [mem 0xf2100000-0xf21fffff 64bit pref]
+[   23.926252] manjaro kernel: pci 0000:00:1c.0: PME# supported from D0 D3hot D3cold
+[   23.926496] manjaro kernel: pci 0000:00:1c.5: [8086:a295] type 01 class 0x060400 PCIe Root Port
+[   23.926850] manjaro kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+[   23.927064] manjaro kernel: pci 0000:00:1c.5: PME# supported from D0 D3hot D3cold
+[   23.927278] manjaro kernel: pci 0000:00:1c.6: [8086:a296] type 01 class 0x060400 PCIe Root Port
+[   23.927497] manjaro kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+[   23.927710] manjaro kernel: pci 0000:00:1c.6: PME# supported from D0 D3hot D3cold
+[   23.927917] manjaro kernel: pci 0000:00:1c.7: [8086:a297] type 01 class 0x060400 PCIe Root Port
+[   23.928142] manjaro kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+[   23.928356] manjaro kernel: pci 0000:00:1c.7: PME# supported from D0 D3hot D3cold
+[   23.928572] manjaro kernel: pci 0000:00:1d.0: [8086:a298] type 01 class 0x060400 PCIe Root Port
+[   23.928767] manjaro kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+[   23.928996] manjaro kernel: pci 0000:00:1d.0: PME# supported from D0 D3hot D3cold
+[   23.929206] manjaro kernel: pci 0000:00:1f.0: [8086:a2c8] type 00 class 0x060100 conventional PCI endpoint
+[   23.929445] manjaro kernel: pci 0000:00:1f.2: [8086:a2a1] type 00 class 0x058000 conventional PCI endpoint
+[   23.929679] manjaro kernel: pci 0000:00:1f.2: BAR 0 [mem 0xf7224000-0xf7227fff]
+[   23.929905] manjaro kernel: pci 0000:00:1f.3: [8086:a2f0] type 00 class 0x040300 conventional PCI endpoint
+[   23.930209] manjaro kernel: pci 0000:00:1f.3: BAR 0 [mem 0xf7220000-0xf7223fff 64bit]
+[   23.930576] manjaro kernel: pci 0000:00:1f.3: BAR 4 [mem 0xf7200000-0xf720ffff 64bit]
+[   23.930953] manjaro kernel: pci 0000:00:1f.3: PME# supported from D3hot D3cold
+[   23.931226] manjaro kernel: pci 0000:00:1f.4: [8086:a2a3] type 00 class 0x0c0500 conventional PCI endpoint
+[   23.931467] manjaro kernel: pci 0000:00:1f.4: BAR 0 [mem 0xf722a000-0xf722a0ff 64bit]
+[   23.931698] manjaro kernel: pci 0000:00:1f.4: BAR 4 [io  0xf000-0xf01f]
+[   23.931934] manjaro kernel: pci 0000:01:00.0: [10de:1380] type 00 class 0x030000 PCIe Legacy Endpoint
+[   23.932174] manjaro kernel: pci 0000:01:00.0: BAR 0 [mem 0xf6000000-0xf6ffffff]
+[   23.932405] manjaro kernel: pci 0000:01:00.0: BAR 1 [mem 0xe0000000-0xefffffff 64bit pref]
+[   23.932647] manjaro kernel: pci 0000:01:00.0: BAR 3 [mem 0xf0000000-0xf1ffffff 64bit pref]
+[   23.932884] manjaro kernel: pci 0000:01:00.0: BAR 5 [io  0xe000-0xe07f]
+[   23.933133] manjaro kernel: pci 0000:01:00.0: ROM [mem 0xf7000000-0xf707ffff pref]
+[   23.933385] manjaro kernel: pci 0000:01:00.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[   23.933624] manjaro kernel: pci 0000:01:00.0: 32.000 Gb/s available PCIe bandwidth, limited by 2.5 GT/s PCIe x16 link at 0000:00:01.0 (capable of 126.016 Gb/s with 8.0 GT/s PCIe x16 link)
+[   23.933863] manjaro kernel: pci 0000:01:00.1: [10de:0fbc] type 00 class 0x040300 PCIe Endpoint
+[   23.934116] manjaro kernel: pci 0000:01:00.1: BAR 0 [mem 0xf7080000-0xf7083fff]
+[   23.934350] manjaro kernel: pci 0000:00:01.0: ASPM: current common clock configuration is inconsistent, reconfiguring
+[   23.934586] manjaro kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   23.934852] manjaro kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+[   23.935122] manjaro kernel: pci 0000:03:00.0: [10ec:8168] type 00 class 0x020000 PCIe Endpoint
+[   23.935372] manjaro kernel: pci 0000:03:00.0: BAR 0 [io  0xd000-0xd0ff]
+[   23.935620] manjaro kernel: pci 0000:03:00.0: BAR 2 [mem 0xf7100000-0xf7100fff 64bit]
+[   23.935839] manjaro kernel: pci 0000:03:00.0: BAR 4 [mem 0xf2100000-0xf2103fff 64bit pref]
+[   23.936057] manjaro kernel: pci 0000:03:00.0: supports D1 D2
+[   23.936295] manjaro kernel: pci 0000:03:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[   23.936532] manjaro kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+[   23.936805] manjaro kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+[   23.937010] manjaro kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+[   23.937181] manjaro kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+[   23.937356] manjaro kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+[   23.937375] manjaro kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 11
+[   23.937393] manjaro kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[   23.937407] manjaro kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[   23.937424] manjaro kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[   23.937438] manjaro kernel: ACPI: PCI: Interrupt link LNKE configured for IRQ 11
+[   23.937457] manjaro kernel: ACPI: PCI: Interrupt link LNKF configured for IRQ 11
+[   23.937473] manjaro kernel: ACPI: PCI: Interrupt link LNKG configured for IRQ 11
+[   23.937490] manjaro kernel: ACPI: PCI: Interrupt link LNKH configured for IRQ 11
+[   23.937508] manjaro kernel: iommu: Default domain type: Translated
+[   23.937523] manjaro kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+[   23.937539] manjaro kernel: SCSI subsystem initialized
+[   23.937554] manjaro kernel: libata version 3.00 loaded.
+[   23.937571] manjaro kernel: ACPI: bus type USB registered
+[   23.937589] manjaro kernel: usbcore: registered new interface driver usbfs
+[   23.937606] manjaro kernel: usbcore: registered new interface driver hub
+[   23.937624] manjaro kernel: usbcore: registered new device driver usb
+[   23.937638] manjaro kernel: EDAC MC: Ver: 3.0.0
+[   23.937653] manjaro kernel: efivars: Registered efivars operations
+[   23.937668] manjaro kernel: NetLabel: Initializing
+[   23.937684] manjaro kernel: NetLabel:  domain hash size = 128
+[   23.937697] manjaro kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[   23.937712] manjaro kernel: NetLabel:  unlabeled traffic allowed by default
+[   23.937728] manjaro kernel: mctp: management component transport protocol core
+[   23.937741] manjaro kernel: NET: Registered PF_MCTP protocol family
+[   23.937755] manjaro kernel: PCI: Using ACPI for IRQ routing
+[   23.937768] manjaro kernel: PCI: pci_cache_line_size set to 64 bytes
+[   23.937782] manjaro kernel: e820: reserve RAM buffer [mem 0x00058000-0x0005ffff]
+[   23.937800] manjaro kernel: e820: reserve RAM buffer [mem 0x0009f000-0x0009ffff]
+[   23.937816] manjaro kernel: e820: reserve RAM buffer [mem 0xc613a000-0xc7ffffff]
+[   23.937830] manjaro kernel: e820: reserve RAM buffer [mem 0xcb0fb000-0xcbffffff]
+[   23.937847] manjaro kernel: e820: reserve RAM buffer [mem 0xcd4e0000-0xcfffffff]
+[   23.937865] manjaro kernel: e820: reserve RAM buffer [mem 0xce70a000-0xcfffffff]
+[   23.937881] manjaro kernel: e820: reserve RAM buffer [mem 0xcf800000-0xcfffffff]
+[   23.937901] manjaro kernel: e820: reserve RAM buffer [mem 0x82f000000-0x82fffffff]
+[   23.938076] manjaro kernel: pci 0000:01:00.0: vgaarb: setting as boot VGA device
+[   23.938252] manjaro kernel: pci 0000:01:00.0: vgaarb: bridge control possible
+[   23.938424] manjaro kernel: pci 0000:01:00.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[   23.938441] manjaro kernel: vgaarb: loaded
+[   23.938455] manjaro kernel: hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0
+[   23.938473] manjaro kernel: hpet0: 8 comparators, 64-bit 24.000000 MHz counter
+[   23.938492] manjaro kernel: clocksource: Switched to clocksource tsc-early
+[   23.938506] manjaro kernel: AppArmor: AppArmor Filesystem Enabled
+[   23.938520] manjaro kernel: pnp: PnP ACPI init
+[   23.938671] manjaro kernel: system 00:00: [io  0x0a00-0x0a2f] has been reserved
+[   23.938820] manjaro kernel: system 00:00: [io  0x0a30-0x0a3f] has been reserved
+[   23.938964] manjaro kernel: system 00:00: [io  0x0a40-0x0a4f] has been reserved
+[   23.939115] manjaro kernel: pnp 00:01: [dma 0 disabled]
+[   23.939261] manjaro kernel: system 00:02: [io  0x0680-0x069f] has been reserved
+[   23.939407] manjaro kernel: system 00:02: [io  0xffff] has been reserved
+[   23.939553] manjaro kernel: system 00:02: [io  0xffff] has been reserved
+[   23.939725] manjaro kernel: system 00:02: [io  0xffff] has been reserved
+[   23.939883] manjaro kernel: system 00:02: [io  0x1800-0x18fe] could not be reserved
+[   23.940100] manjaro kernel: system 00:02: [io  0x164e-0x164f] has been reserved
+[   23.940266] manjaro kernel: system 00:03: [io  0x0800-0x087f] has been reserved
+[   23.940440] manjaro kernel: system 00:04: [mem 0xfed10000-0xfed17fff] has been reserved
+[   23.940633] manjaro kernel: system 00:04: [mem 0xfed18000-0xfed18fff] has been reserved
+[   23.940829] manjaro kernel: system 00:04: [mem 0xfed19000-0xfed19fff] has been reserved
+[   23.941022] manjaro kernel: system 00:04: [mem 0xf8000000-0xfbffffff] has been reserved
+[   23.941226] manjaro kernel: system 00:04: [mem 0xfed20000-0xfed3ffff] has been reserved
+[   23.941435] manjaro kernel: system 00:04: [mem 0xfed90000-0xfed93fff] could not be reserved
+[   23.941636] manjaro kernel: system 00:04: [mem 0xfed45000-0xfed8ffff] has been reserved
+[   23.941852] manjaro kernel: system 00:04: [mem 0xff000000-0xffffffff] has been reserved
+[   23.942062] manjaro kernel: system 00:04: [mem 0xfee00000-0xfeefffff] could not be reserved
+[   23.942212] manjaro kernel: system 00:04: [mem 0xf7fe0000-0xf7ffffff] has been reserved
+[   23.942374] manjaro kernel: system 00:05: [mem 0xfd000000-0xfdabffff] has been reserved
+[   23.942526] manjaro kernel: system 00:05: [mem 0xfdad0000-0xfdadffff] has been reserved
+[   23.942677] manjaro kernel: system 00:05: [mem 0xfdb00000-0xfdffffff] has been reserved
+[   23.942821] manjaro kernel: system 00:05: [mem 0xfe000000-0xfe01ffff] could not be reserved
+[   23.942970] manjaro kernel: system 00:05: [mem 0xfe036000-0xfe03bfff] has been reserved
+[   23.943114] manjaro kernel: system 00:05: [mem 0xfe03d000-0xfe3fffff] has been reserved
+[   23.943267] manjaro kernel: system 00:05: [mem 0xfe410000-0xfe7fffff] has been reserved
+[   23.943445] manjaro kernel: system 00:06: [io  0xff00-0xfffe] has been reserved
+[   23.943577] manjaro kernel: system 00:07: [mem 0xfdaf0000-0xfdafffff] has been reserved
+[   23.943700] manjaro kernel: system 00:07: [mem 0xfdae0000-0xfdaeffff] has been reserved
+[   23.943824] manjaro kernel: system 00:07: [mem 0xfdac0000-0xfdacffff] has been reserved
+[   23.943835] manjaro kernel: pnp: PnP ACPI: found 8 devices
+[   23.943846] manjaro kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[   23.943853] manjaro kernel: NET: Registered PF_INET protocol family
+[   23.943861] manjaro kernel: IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[   23.943870] manjaro kernel: tcp_listen_portaddr_hash hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[   23.943878] manjaro kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[   23.943888] manjaro kernel: TCP established hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[   23.943897] manjaro kernel: TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[   23.943905] manjaro kernel: TCP: Hash tables configured (established 262144 bind 65536)
+[   23.943918] manjaro kernel: MPTCP token hash table entries: 32768 (order: 8, 786432 bytes, linear)
+[   23.943927] manjaro kernel: UDP hash table entries: 16384 (order: 8, 1048576 bytes, linear)
+[   23.943937] manjaro kernel: UDP-Lite hash table entries: 16384 (order: 8, 1048576 bytes, linear)
+[   23.943946] manjaro kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+[   23.943955] manjaro kernel: NET: Registered PF_XDP protocol family
+[   23.944086] manjaro kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   23.944238] manjaro kernel: pci 0000:00:01.0:   bridge window [io  0xe000-0xefff]
+[   23.944477] manjaro kernel: pci 0000:00:01.0:   bridge window [mem 0xf6000000-0xf70fffff]
+[   23.944719] manjaro kernel: pci 0000:00:01.0:   bridge window [mem 0xe0000000-0xf1ffffff 64bit pref]
+[   23.944966] manjaro kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+[   23.945208] manjaro kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+[   23.945437] manjaro kernel: pci 0000:00:1c.0:   bridge window [io  0xd000-0xdfff]
+[   23.945644] manjaro kernel: pci 0000:00:1c.0:   bridge window [mem 0xf7100000-0xf71fffff]
+[   23.945843] manjaro kernel: pci 0000:00:1c.0:   bridge window [mem 0xf2100000-0xf21fffff 64bit pref]
+[   23.946061] manjaro kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+[   23.946235] manjaro kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+[   23.946403] manjaro kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+[   23.946569] manjaro kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+[   23.946748] manjaro kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[   23.946872] manjaro kernel: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[   23.946990] manjaro kernel: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[   23.947111] manjaro kernel: pci_bus 0000:00: resource 7 [mem 0xd0000000-0xf7ffffff window]
+[   23.947230] manjaro kernel: pci_bus 0000:00: resource 8 [mem 0xfd000000-0xfe7fffff window]
+[   23.947359] manjaro kernel: pci_bus 0000:01: resource 0 [io  0xe000-0xefff]
+[   23.947486] manjaro kernel: pci_bus 0000:01: resource 1 [mem 0xf6000000-0xf70fffff]
+[   23.947611] manjaro kernel: pci_bus 0000:01: resource 2 [mem 0xe0000000-0xf1ffffff 64bit pref]
+[   23.947743] manjaro kernel: pci_bus 0000:03: resource 0 [io  0xd000-0xdfff]
+[   23.947894] manjaro kernel: pci_bus 0000:03: resource 1 [mem 0xf7100000-0xf71fffff]
+[   23.948018] manjaro kernel: pci_bus 0000:03: resource 2 [mem 0xf2100000-0xf21fffff 64bit pref]
+[   23.948153] manjaro kernel: pci 0000:01:00.1: extending delay after power-on from D3hot to 20 msec
+[   23.948287] manjaro kernel: pci 0000:01:00.1: D0 power state depends on 0000:01:00.0
+[   23.948301] manjaro kernel: PCI: CLS 64 bytes, default 64
+[   23.948352] manjaro kernel: pci 0000:00:1f.1: [8086:a2a0] type 00 class 0x058000 conventional PCI endpoint
+[   23.948401] manjaro kernel: pci 0000:00:1f.1: BAR 0 [mem 0xfd000000-0xfdffffff 64bit]
+[   23.948410] manjaro kernel: PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[   23.948420] manjaro kernel: software IO TLB: mapped [mem 0x00000000be613000-0x00000000c2613000] (64MB)
+[   23.948428] manjaro kernel: Trying to unpack rootfs image as initramfs...
+[   23.948440] manjaro kernel: Initialise system trusted keyrings
+[   23.948447] manjaro kernel: Key type blacklist registered
+[   23.948458] manjaro kernel: workingset: timestamp_bits=36 max_order=23 bucket_order=0
+[   23.948468] manjaro kernel: fuse: init (API version 7.45)
+[   23.948477] manjaro kernel: integrity: Platform Keyring initialized
+[   23.948485] manjaro kernel: integrity: Machine keyring initialized
+[   23.948494] manjaro kernel: xor: automatically using best checksumming function   avx       
+[   23.948506] manjaro kernel: Key type asymmetric registered
+[   23.948514] manjaro kernel: Asymmetric key parser 'x509' registered
+[   23.948521] manjaro kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[   23.948530] manjaro kernel: io scheduler mq-deadline registered
+[   23.948541] manjaro kernel: io scheduler kyber registered
+[   23.948550] manjaro kernel: io scheduler bfq registered
+[   23.948560] manjaro kernel: Freeing initrd memory: 206072K
+[   23.948579] manjaro kernel: ledtrig-cpu: registered to indicate activity on CPUs
+[   23.948598] manjaro kernel: input: Sleep Button as /devices/platform/PNP0C0E:00/input/input0
+[   23.948617] manjaro kernel: ACPI: button: Sleep Button [SLPB]
+[   23.948638] manjaro kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input1
+[   23.948656] manjaro kernel: ACPI: button: Power Button [PWRB]
+[   23.948674] manjaro kernel: input: Power Button as /devices/platform/LNXPWRBN:00/input/input2
+[   23.948694] manjaro kernel: ACPI: button: Power Button [PWRF]
+[   23.948922] manjaro kernel: thermal LNXTHERM:00: registered as thermal_zone0
+[   23.948949] manjaro kernel: ACPI: thermal: Thermal Zone [TZ00] (28 C)
+[   23.949170] manjaro kernel: thermal LNXTHERM:01: registered as thermal_zone1
+[   23.949201] manjaro kernel: ACPI: thermal: Thermal Zone [TZ01] (30 C)
+[   23.949221] manjaro kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[   23.949242] manjaro kernel: 00:01: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[   23.949260] manjaro kernel: Non-volatile memory driver v1.3
+[   23.949287] manjaro kernel: Linux agpgart interface v0.103
+[   23.949306] manjaro kernel: ACPI: bus type drm_connector registered
+[   23.949525] manjaro kernel: ahci 0000:00:17.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[   23.949763] manjaro kernel: ahci 0000:00:17.0: 6/6 ports implemented (port mask 0x3f)
+[   23.949996] manjaro kernel: ahci 0000:00:17.0: flags: 64bit ncq sntf pm led clo only pio slum part ems deso sadm sds apst 
+[   23.950219] manjaro kernel: scsi host0: ahci
+[   23.950361] manjaro kernel: scsi host1: ahci
+[   23.950500] manjaro kernel: scsi host2: ahci
+[   23.950635] manjaro kernel: scsi host3: ahci
+[   23.950770] manjaro kernel: scsi host4: ahci
+[   23.950907] manjaro kernel: scsi host5: ahci
+[   23.950921] manjaro kernel: ata1: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b100 irq 127 lpm-pol 1 ext
+[   23.950932] manjaro kernel: ata2: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b180 irq 127 lpm-pol 1 ext
+[   23.950942] manjaro kernel: ata3: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b200 irq 127 lpm-pol 1 ext
+[   23.950952] manjaro kernel: ata4: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b280 irq 127 lpm-pol 1 ext
+[   23.950962] manjaro kernel: ata5: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b300 irq 127 lpm-pol 1 ext
+[   23.950969] manjaro kernel: ata6: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b380 irq 127 lpm-pol 1 ext
+[   23.951100] manjaro kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+[   23.951228] manjaro kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 1
+[   23.951356] manjaro kernel: xhci_hcd 0000:00:14.0: hcc params 0x200077c1 hci version 0x100 quirks 0x0000000000009810
+[   23.951490] manjaro kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+[   23.951616] manjaro kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 2
+[   23.951746] manjaro kernel: xhci_hcd 0000:00:14.0: Host supports USB 3.0 SuperSpeed
+[   23.951870] manjaro kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 6.18
+[   23.951988] manjaro kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   23.952120] manjaro kernel: usb usb1: Product: xHCI Host Controller
+[   23.952279] manjaro kernel: usb usb1: Manufacturer: Linux 6.18.68-1-MANJARO xhci-hcd
+[   23.952446] manjaro kernel: usb usb1: SerialNumber: 0000:00:14.0
+[   23.952651] manjaro kernel: hub 1-0:1.0: USB hub found
+[   23.952839] manjaro kernel: hub 1-0:1.0: 12 ports detected
+[   23.952990] manjaro kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.18
+[   23.953138] manjaro kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   23.953284] manjaro kernel: usb usb2: Product: xHCI Host Controller
+[   23.953424] manjaro kernel: usb usb2: Manufacturer: Linux 6.18.68-1-MANJARO xhci-hcd
+[   23.953538] manjaro kernel: usb usb2: SerialNumber: 0000:00:14.0
+[   23.953686] manjaro kernel: hub 2-0:1.0: USB hub found
+[   23.953831] manjaro kernel: hub 2-0:1.0: 6 ports detected
+[   23.953843] manjaro kernel: usbcore: registered new interface driver usbserial_generic
+[   23.953854] manjaro kernel: usbserial: USB Serial support registered for generic
+[   23.953863] manjaro kernel: i8042: PNP: No PS/2 controller found.
+[   23.954000] manjaro kernel: rtc_cmos PNP0B00:00: RTC can wake from S4
+[   23.954132] manjaro kernel: rtc_cmos PNP0B00:00: registered as rtc0
+[   23.954258] manjaro kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-22T14:22:13 UTC (1797949333)
+[   23.954388] manjaro kernel: rtc_cmos PNP0B00:00: alarms up to one month, y3k, 242 bytes nvram
+[   23.954399] manjaro kernel: intel_pstate: Intel P-state driver initializing
+[   23.954407] manjaro kernel: intel_pstate: Disabling energy efficiency optimization
+[   23.954417] manjaro kernel: intel_pstate: HWP enabled
+[   23.954425] manjaro kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+[   23.954561] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+[   23.954576] manjaro kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+[   23.954586] manjaro kernel: fbcon: Deferring console take-over
+[   23.954721] manjaro kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+[   23.954732] manjaro kernel: hid: raw HID events driver (C) Jiri Kosina
+[   23.954740] manjaro kernel: usbcore: registered new interface driver usbhid
+[   23.954747] manjaro kernel: usbhid: USB HID core driver
+[   23.954759] manjaro kernel: rust_binder: Loaded Rust Binder.
+[   23.954767] manjaro kernel: drop_monitor: Initializing network drop monitor service
+[   23.954775] manjaro kernel: NET: Registered PF_INET6 protocol family
+[   23.954782] manjaro kernel: Segment Routing with IPv6
+[   23.954791] manjaro kernel: RPL Segment Routing with IPv6
+[   23.954802] manjaro kernel: In-situ OAM (IOAM) with IPv6
+[   23.954809] manjaro kernel: NET: Registered PF_PACKET protocol family
+[   23.954817] manjaro kernel: microcode: Current revision: 0x00000084
+[   23.954824] manjaro kernel: IPI shorthand broadcast: enabled
+[   23.954833] manjaro kernel: sched_clock: Marking stable (473336369, 454540)->(477143047, -3352138)
+[   23.954840] manjaro kernel: registered taskstats version 1
+[   23.954850] manjaro kernel: Loading compiled-in X.509 certificates
+[   23.954857] manjaro kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 6e8b1f5f0fa94bc1846881eefb3ef31724391474'
+[   23.954867] manjaro kernel: zswap: loaded using pool zstd
+[   23.954876] manjaro kernel: Demotion targets for Node 0: null
+[   23.954885] manjaro kernel: Key type .fscrypt registered
+[   23.954892] manjaro kernel: Key type fscrypt-provisioning registered
+[   23.954899] manjaro kernel: Btrfs loaded, zoned=yes, fsverity=yes
+[   23.954907] manjaro kernel: Key type big_key registered
+[   23.954914] manjaro kernel: AppArmor: AppArmor sha256 policy hashing enabled
+[   23.954923] manjaro kernel: PM:   Magic number: 6:0:385
+[   23.955048] manjaro kernel: thermal cooling_device0: hash matches
+[   23.955065] manjaro kernel: RAS: Correctable Errors collector initialized.
+[   23.955075] manjaro kernel: clk: Disabling unused clocks
+[   23.955086] manjaro kernel: PM: genpd: Disabling unused power domains
+[   23.955233] manjaro kernel: usb 1-3: new high-speed USB device number 2 using xhci_hcd
+[   23.955249] manjaro kernel: ata5: SATA link down (SStatus 0 SControl 300)
+[   23.955256] manjaro kernel: ata3: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[   23.955264] manjaro kernel: ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[   23.955271] manjaro kernel: ata4: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[   23.955285] manjaro kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[   23.955293] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT0._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955301] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT0._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955308] manjaro kernel: ata1.00: ATA-9: SPCC Solid State Disk, H220115, max UDMA/133
+[   23.955318] manjaro kernel: ata2.00: Model 'SAMSUNG SSD PM830 2.5" 7mm 128GB', rev 'CXM03D1Q', applying quirks: zeroaftertrim
+[   23.955326] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT1._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955333] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT1._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955341] manjaro kernel: ata1.00: 500118192 sectors, multi 1: LBA48 NCQ (depth 32), AA
+[   23.955351] manjaro kernel: ata2.00: ATA-8: SAMSUNG SSD PM830 2.5" 7mm 128GB, CXM03D1Q, max UDMA/133
+[   23.955359] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT0._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955368] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT0._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955375] manjaro kernel: ata2.00: 250069680 sectors, multi 16: LBA48 NCQ (depth 32), AA
+[   23.955384] manjaro kernel: ata2.00: Features: HIPM DIPM
+[   23.955394] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT2._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955401] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT2._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955408] manjaro kernel: ata1.00: configured for UDMA/133
+[   23.955416] manjaro kernel: ata3.00: ATA-8: WDC WD5000AAKX-22ERMA0, 17.01H17, max UDMA/133
+[   23.955427] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT1._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955434] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT1._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955441] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT3._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955449] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT3._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955460] manjaro kernel: ata2.00: configured for UDMA/133
+[   23.955470] manjaro kernel: ata3.00: 976773168 sectors, multi 16: LBA48 NCQ (depth 32), AA
+[   23.955477] manjaro kernel: ata3.00: Features: HIPM
+[   23.955484] manjaro kernel: ata4.00: ATA-8: WDC WD1002FAEX-00Z3A0, 05.01D05, max UDMA/133
+[   23.955492] manjaro kernel: ata6: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[   23.955501] manjaro kernel: ata4.00: 1953525168 sectors, multi 16: LBA48 NCQ (depth 32), AA
+[   23.955508] manjaro kernel: ata4.00: Features: HIPM
+[   23.955516] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT5._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955525] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT5._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955533] manjaro kernel: ata6.00: ATA-10: KINGSTON SA400S37480G, SBFKB1H5, max UDMA/133
+[   23.955540] manjaro kernel: ata6.00: 937703088 sectors, multi 1: LBA48 NCQ (depth 32), AA
+[   23.955547] manjaro kernel: ata6.00: Features: DIPM
+[   23.955555] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT5._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955565] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT5._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955572] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT2._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955580] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT2._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955587] manjaro kernel: ata6.00: configured for UDMA/133
+[   23.955594] manjaro kernel: ata3.00: configured for UDMA/133
+[   23.955602] manjaro kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT3._GTF.DSSP], AE_NOT_FOUND (20250807/psargs-365)
+[   23.955609] manjaro kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT3._GTF due to previous error (AE_NOT_FOUND) (20250807/psparse-543)
+[   23.955618] manjaro kernel: ata4.00: configured for UDMA/133
+[   23.955772] manjaro kernel: scsi 0:0:0:0: Direct-Access     ATA      SPCC Solid State 115  PQ: 0 ANSI: 5
+[   23.955926] manjaro kernel: sd 0:0:0:0: [sda] 500118192 512-byte logical blocks: (256 GB/238 GiB)
+[   23.956074] manjaro kernel: sd 0:0:0:0: [sda] Write Protect is off
+[   23.956222] manjaro kernel: sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+[   23.956374] manjaro kernel: sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.956522] manjaro kernel: scsi 1:0:0:0: Direct-Access     ATA      SAMSUNG SSD PM83 3D1Q PQ: 0 ANSI: 5
+[   23.956813] manjaro kernel: sd 0:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+[   23.957060] manjaro kernel: sd 1:0:0:0: [sdb] 250069680 512-byte logical blocks: (128 GB/119 GiB)
+[   23.957306] manjaro kernel: sd 1:0:0:0: [sdb] Write Protect is off
+[   23.957544] manjaro kernel: sd 1:0:0:0: [sdb] Mode Sense: 00 3a 00 00
+[   23.957779] manjaro kernel: sd 1:0:0:0: [sdb] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.958017] manjaro kernel: sd 1:0:0:0: [sdb] Preferred minimum I/O size 512 bytes
+[   23.958259] manjaro kernel: scsi 2:0:0:0: Direct-Access     ATA      WDC WD5000AAKX-2 1H17 PQ: 0 ANSI: 5
+[   23.958495] manjaro kernel: sd 2:0:0:0: [sdc] 976773168 512-byte logical blocks: (500 GB/466 GiB)
+[   23.958735] manjaro kernel: sd 2:0:0:0: [sdc] Write Protect is off
+[   23.958968] manjaro kernel: sd 2:0:0:0: [sdc] Mode Sense: 00 3a 00 00
+[   23.959207] manjaro kernel: sd 2:0:0:0: [sdc] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.959448] manjaro kernel: sd 2:0:0:0: [sdc] Preferred minimum I/O size 512 bytes
+[   23.959687] manjaro kernel: scsi 3:0:0:0: Direct-Access     ATA      WDC WD1002FAEX-0 1D05 PQ: 0 ANSI: 5
+[   23.959927] manjaro kernel: sd 3:0:0:0: [sdd] 1953525168 512-byte logical blocks: (1.00 TB/932 GiB)
+[   23.960169] manjaro kernel: sd 3:0:0:0: [sdd] Write Protect is off
+[   23.960403] manjaro kernel: sd 3:0:0:0: [sdd] Mode Sense: 00 3a 00 00
+[   23.960636] manjaro kernel: sd 3:0:0:0: [sdd] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.960868] manjaro kernel: sd 3:0:0:0: [sdd] Preferred minimum I/O size 512 bytes
+[   23.961115] manjaro kernel: scsi 5:0:0:0: Direct-Access     ATA      KINGSTON SA400S3 B1H5 PQ: 0 ANSI: 5
+[   23.961359] manjaro kernel: sd 5:0:0:0: [sde] 937703088 512-byte logical blocks: (480 GB/447 GiB)
+[   23.961640] manjaro kernel: sd 5:0:0:0: [sde] Write Protect is off
+[   23.961901] manjaro kernel: sd 5:0:0:0: [sde] Mode Sense: 00 3a 00 00
+[   23.962151] manjaro kernel: sd 5:0:0:0: [sde] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.962367] manjaro kernel: sd 5:0:0:0: [sde] Preferred minimum I/O size 512 bytes
+[   23.962381] manjaro kernel:  sda: sda1 sda2 sda3 sda4
+[   23.962392] manjaro kernel:  sdb: sdb1 sdb2
+[   23.962546] manjaro kernel: sd 1:0:0:0: [sdb] Attached SCSI disk
+[   23.962718] manjaro kernel: sd 0:0:0:0: [sda] Attached SCSI disk
+[   23.962734] manjaro kernel:  sde: sde1 sde2
+[   23.962883] manjaro kernel: sd 5:0:0:0: [sde] Attached SCSI disk
+[   23.962895] manjaro kernel:  sdd: sdd1
+[   23.963079] manjaro kernel: sd 3:0:0:0: [sdd] Attached SCSI disk
+[   23.963249] manjaro kernel: usb 1-3: New USB device found, idVendor=174c, idProduct=55aa, bcdDevice= 1.00
+[   23.963419] manjaro kernel: usb 1-3: New USB device strings: Mfr=2, Product=3, SerialNumber=1
+[   23.963540] manjaro kernel: usb 1-3: Product: ASMT105x
+[   23.963657] manjaro kernel: usb 1-3: Manufacturer: ASMT
+[   23.963773] manjaro kernel: usb 1-3: SerialNumber: 234567890126
+[   23.963788] manjaro kernel:  sdc: sdc1
+[   23.963970] manjaro kernel: sd 2:0:0:0: [sdc] Attached SCSI disk
+[   23.963997] manjaro kernel: Freeing unused decrypted memory: 2028K
+[   23.964017] manjaro kernel: Freeing unused kernel image (initmem) memory: 4780K
+[   23.964043] manjaro kernel: Write protecting the kernel read-only data: 40960k
+[   23.964064] manjaro kernel: Freeing unused kernel image (text/rodata gap) memory: 932K
+[   23.964084] manjaro kernel: Freeing unused kernel image (rodata/data gap) memory: 1988K
+[   23.964107] manjaro kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[   23.964126] manjaro kernel: rodata_test: all tests were successful
+[   23.964141] manjaro kernel: x86/mm: Checking user space page tables
+[   23.964431] manjaro kernel: usb 1-7: new full-speed USB device number 3 using xhci_hcd
+[   23.964462] manjaro kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[   23.964482] manjaro kernel: Run /init as init process
+[   23.964497] manjaro kernel:   with arguments:
+[   23.964516] manjaro kernel:     /init
+[   23.964534] manjaro kernel:     splash
+[   23.964547] manjaro kernel:   with environment:
+[   23.964560] manjaro kernel:     HOME=/
+[   23.964576] manjaro kernel:     TERM=linux
+[   23.964592] manjaro kernel:     lang=en_US
+[   23.964610] manjaro kernel:     keytable=hu
+[   23.964626] manjaro kernel:     tz=UTC
+[   23.964642] manjaro kernel:     misobasedir=manjaro
+[   23.964660] manjaro kernel:     misolabel=MANJARO_XFCE_RESPIN
+[   23.964677] manjaro kernel:     driver=nonfree
+[   23.964925] manjaro kernel: usb 1-7: New USB device found, idVendor=0a05, idProduct=7211, bcdDevice= 1.00
+[   23.965137] manjaro kernel: usb 1-7: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+[   23.965336] manjaro kernel: usb 1-7: Product: USB2.0 HUB
+[   23.965586] manjaro kernel: hub 1-7:1.0: USB hub found
+[   23.965841] manjaro kernel: hub 1-7:1.0: 4 ports detected
+[   23.966096] manjaro kernel: usb 1-9: new high-speed USB device number 4 using xhci_hcd
+[   23.966116] manjaro kernel: tsc: Refined TSC clocksource calibration: 3911.999 MHz
+[   23.966129] manjaro kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x70c7414a6ec, max_idle_ns: 881590470838 ns
+[   23.966144] manjaro kernel: clocksource: Switched to clocksource tsc
+[   23.966157] manjaro kernel: loop: module loaded
+[   23.966169] manjaro kernel: device-mapper: uevent: version 1.0.3
+[   23.966181] manjaro kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[   23.966372] manjaro kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+[   23.966574] manjaro kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 133
+[   23.966843] manjaro kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+[   23.967083] manjaro kernel: usb 1-9: unable to read config index 0 descriptor/all
+[   23.967365] manjaro kernel: usb 1-9: can't read configurations, error -110
+[   23.967581] manjaro kernel: usb 1-9: new high-speed USB device number 5 using xhci_hcd
+[   23.967757] manjaro kernel: usb 1-9: New USB device found, idVendor=152d, idProduct=0576, bcdDevice=12.01
+[   23.967931] manjaro kernel: usb 1-9: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[   23.968122] manjaro kernel: usb 1-9: Product: External Disk 3.0
+[   23.968324] manjaro kernel: usb 1-9: Manufacturer: JMicron
+[   23.968502] manjaro kernel: usb 1-9: SerialNumber: 000000778899
+[   23.968735] manjaro kernel: usb-storage 1-3:1.0: USB Mass Storage device detected
+[   23.968948] manjaro kernel: usb-storage 1-3:1.0: Quirks match for vid 174c pid 55aa: 400000
+[   23.969107] manjaro kernel: scsi host6: usb-storage 1-3:1.0
+[   23.969120] manjaro kernel: usbcore: registered new interface driver usb-storage
+[   23.969274] manjaro kernel: scsi host7: uas
+[   23.969288] manjaro kernel: usbcore: registered new interface driver uas
+[   23.969457] manjaro kernel: scsi 7:0:0:0: Direct-Access     JMicron  Tech             1201 PQ: 0 ANSI: 6
+[   23.969617] manjaro kernel: usb 1-7.1: new full-speed USB device number 6 using xhci_hcd
+[   23.969746] manjaro kernel: usb 1-7.1: New USB device found, idVendor=1395, idProduct=005d, bcdDevice= 0.10
+[   23.969871] manjaro kernel: usb 1-7.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[   23.969994] manjaro kernel: usb 1-7.1: Product: Sennheiser Main Audio
+[   23.970141] manjaro kernel: usb 1-7.1: Manufacturer: Conexant
+[   23.970269] manjaro kernel: usb 1-7.1: SerialNumber: 00000000
+[   23.970281] manjaro kernel: input: Conexant Sennheiser Main Audio Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input3
+[   23.970289] manjaro kernel: input: Conexant Sennheiser Main Audio as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4
+[   23.970458] manjaro kernel: hid-generic 0003:1395:005D.0001: input,hiddev96,hidraw0: USB HID v1.11 Device [Conexant Sennheiser Main Audio] on usb-0000:00:14.0-7.1/input5
+[   23.970623] manjaro kernel: sd 7:0:0:0: [sdf] 250069680 512-byte logical blocks: (128 GB/119 GiB)
+[   23.970785] manjaro kernel: sd 7:0:0:0: [sdf] 4096-byte physical blocks
+[   23.970949] manjaro kernel: sd 7:0:0:0: [sdf] Write Protect is off
+[   23.971113] manjaro kernel: sd 7:0:0:0: [sdf] Mode Sense: 5f 00 00 08
+[   23.971273] manjaro kernel: sd 7:0:0:0: [sdf] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.971433] manjaro kernel: sd 7:0:0:0: [sdf] Preferred minimum I/O size 4096 bytes
+[   23.971595] manjaro kernel: sd 7:0:0:0: [sdf] Optimal transfer size 33553920 bytes not a multiple of preferred minimum block size (4096 bytes)
+[   23.971766] manjaro kernel: usb 1-7.3: new full-speed USB device number 7 using xhci_hcd
+[   23.971798] manjaro kernel:  sdf: sdf1 sdf2
+[   23.972061] manjaro kernel: sd 7:0:0:0: [sdf] Attached SCSI disk
+[   23.972275] manjaro kernel: usb 1-7.3: New USB device found, idVendor=09da, idProduct=385b, bcdDevice= 0.25
+[   23.972485] manjaro kernel: usb 1-7.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[   23.972700] manjaro kernel: usb 1-7.3: Product: USB DEVICE  
+[   23.972918] manjaro kernel: usb 1-7.3: Manufacturer: COMPANY 
+[   23.972942] manjaro kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input6
+[   23.973213] manjaro kernel: hid-generic 0003:09DA:385B.0002: input,hidraw1: USB HID v1.11 Keyboard [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input0
+[   23.973242] manjaro kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input7
+[   23.973588] manjaro kernel: hid-generic 0003:09DA:385B.0003: input,hidraw2: USB HID v1.11 Mouse [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input1
+[   23.973614] manjaro kernel: input: COMPANY  USB DEVICE   Keyboard as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input8
+[   23.973630] manjaro kernel: input: COMPANY  USB DEVICE   Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9
+[   23.973647] manjaro kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input10
+[   23.973897] manjaro kernel: hid-generic 0003:09DA:385B.0004: input,hiddev97,hidraw3: USB HID v1.11 Keyboard [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input2
+[   23.974206] manjaro kernel: scsi 6:0:0:0: Direct-Access     ST925032 0AS              0    PQ: 0 ANSI: 6
+[   23.974445] manjaro kernel: usb 1-7.4: new low-speed USB device number 8 using xhci_hcd
+[   23.974644] manjaro kernel: usb 1-7.4: New USB device found, idVendor=13ba, idProduct=0018, bcdDevice= 0.01
+[   23.974853] manjaro kernel: usb 1-7.4: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+[   23.975048] manjaro kernel: usb 1-7.4: Product: Barcode Reader 
+[   23.975062] manjaro kernel: input: Barcode Reader  as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input11
+[   23.975230] manjaro kernel: hid-generic 0003:13BA:0018.0005: input,hidraw4: USB HID v1.10 Keyboard [Barcode Reader ] on usb-0000:00:14.0-7.4/input0
+[   23.975245] manjaro kernel: input: Barcode Reader  Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input12
+[   23.975256] manjaro kernel: input: Barcode Reader  System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13
+[   23.975264] manjaro kernel: input: Barcode Reader  Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14
+[   23.975430] manjaro kernel: hid-generic 0003:13BA:0018.0006: input,hidraw5: USB HID v1.10 Mouse [Barcode Reader ] on usb-0000:00:14.0-7.4/input1
+[   23.975442] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.975451] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.975458] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.975621] manjaro kernel: sd 6:0:0:0: [sdg] 488397168 512-byte logical blocks: (250 GB/233 GiB)
+[   23.975786] manjaro kernel: sd 6:0:0:0: [sdg] Write Protect is off
+[   23.975949] manjaro kernel: sd 6:0:0:0: [sdg] Mode Sense: 43 00 00 00
+[   23.976110] manjaro kernel: sd 6:0:0:0: [sdg] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   23.976121] manjaro kernel:  sdg: sdg1 sdg2
+[   23.976280] manjaro kernel: sd 6:0:0:0: [sdg] Attached SCSI disk
+[   23.976294] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976303] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976310] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976317] manjaro kernel: FAT-fs (sda2): bogus number of reserved sectors
+[   23.976326] manjaro kernel: FAT-fs (sda2): Can't find a valid FAT filesystem
+[   23.976335] manjaro kernel: ntfs3: Enabled Linux POSIX ACLs support
+[   23.976343] manjaro kernel: ntfs3: Read-only LZX/Xpress compression included
+[   23.976350] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976357] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976364] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976371] manjaro kernel: FAT-fs (sdb): bogus number of reserved sectors
+[   23.976378] manjaro kernel: FAT-fs (sdb): Can't find a valid FAT filesystem
+[   23.976386] manjaro kernel: BTRFS: device fsid 7e982611-2891-4294-8db2-f01177083d55 devid 1 transid 86850 /dev/sdb2 (8:18) scanned by mount (454)
+[   23.976396] manjaro kernel: BTRFS info (device sdb2): first mount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.976404] manjaro kernel: BTRFS info (device sdb2): using crc32c (crc32c-lib) checksum algorithm
+[   23.976411] manjaro kernel: BTRFS info (device sdb2): enabling ssd optimizations
+[   23.976419] manjaro kernel: BTRFS info (device sdb2): turning on async discard
+[   23.976426] manjaro kernel: BTRFS info (device sdb2): enabling free space tree
+[   23.976434] manjaro kernel: BTRFS info (device sdb2): last unmount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.976441] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976448] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976455] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976464] manjaro kernel: FAT-fs (sdc): bogus number of reserved sectors
+[   23.976471] manjaro kernel: FAT-fs (sdc): Can't find a valid FAT filesystem
+[   23.976478] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976485] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976492] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976500] manjaro kernel: FAT-fs (sdd): invalid media value (0xf3)
+[   23.976507] manjaro kernel: FAT-fs (sdd): Can't find a valid FAT filesystem
+[   23.976514] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976522] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976530] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976537] manjaro kernel: FAT-fs (sde): bogus number of reserved sectors
+[   23.976545] manjaro kernel: FAT-fs (sde): Can't find a valid FAT filesystem
+[   23.976552] manjaro kernel: BTRFS: device fsid bac421cf-b36b-45fa-859e-d902b67846db devid 1 transid 180105 /dev/sde2 (8:66) scanned by mount (491)
+[   23.976560] manjaro kernel: BTRFS info (device sde2): first mount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.976567] manjaro kernel: BTRFS info (device sde2): using crc32c (crc32c-lib) checksum algorithm
+[   23.976574] manjaro kernel: BTRFS info (device sde2): enabling ssd optimizations
+[   23.976584] manjaro kernel: BTRFS info (device sde2): turning on async discard
+[   23.976591] manjaro kernel: BTRFS info (device sde2): enabling free space tree
+[   23.976600] manjaro kernel: BTRFS info (device sde2): last unmount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.976607] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.976614] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.976621] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.976628] manjaro kernel: FAT-fs (sdf): bogus number of reserved sectors
+[   23.976635] manjaro kernel: FAT-fs (sdf): Can't find a valid FAT filesystem
+[   23.976642] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.976649] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.976656] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.976664] manjaro kernel: FAT-fs (sda): invalid media value (0xf3)
+[   23.976723] manjaro kernel: FAT-fs (sda): Can't find a valid FAT filesystem
+[   23.976730] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976737] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976744] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.976751] manjaro kernel: FAT-fs (sda2): bogus number of reserved sectors
+[   23.976758] manjaro kernel: FAT-fs (sda2): Can't find a valid FAT filesystem
+[   23.976766] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976773] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976779] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.976786] manjaro kernel: FAT-fs (sdb): bogus number of reserved sectors
+[   23.976795] manjaro kernel: FAT-fs (sdb): Can't find a valid FAT filesystem
+[   23.976802] manjaro kernel: BTRFS: device fsid 7e982611-2891-4294-8db2-f01177083d55 devid 1 transid 86850 /dev/sdb2 (8:18) scanned by mount (545)
+[   23.976810] manjaro kernel: BTRFS info (device sdb2): first mount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.976817] manjaro kernel: BTRFS info (device sdb2): using crc32c (crc32c-lib) checksum algorithm
+[   23.976824] manjaro kernel: BTRFS info (device sdb2): enabling ssd optimizations
+[   23.976831] manjaro kernel: BTRFS info (device sdb2): turning on async discard
+[   23.976838] manjaro kernel: BTRFS info (device sdb2): enabling free space tree
+[   23.976845] manjaro kernel: BTRFS info (device sdb2): last unmount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.976854] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976863] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976870] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.976879] manjaro kernel: FAT-fs (sdc): bogus number of reserved sectors
+[   23.976886] manjaro kernel: FAT-fs (sdc): Can't find a valid FAT filesystem
+[   23.976893] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976900] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976907] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.976916] manjaro kernel: FAT-fs (sdd): invalid media value (0xf3)
+[   23.976923] manjaro kernel: FAT-fs (sdd): Can't find a valid FAT filesystem
+[   23.976932] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976939] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976946] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.976953] manjaro kernel: FAT-fs (sde): bogus number of reserved sectors
+[   23.976962] manjaro kernel: FAT-fs (sde): Can't find a valid FAT filesystem
+[   23.976969] manjaro kernel: BTRFS: device fsid bac421cf-b36b-45fa-859e-d902b67846db devid 1 transid 180105 /dev/sde2 (8:66) scanned by mount (581)
+[   23.976977] manjaro kernel: BTRFS info (device sde2): first mount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.976984] manjaro kernel: BTRFS info (device sde2): using crc32c (crc32c-lib) checksum algorithm
+[   23.976991] manjaro kernel: BTRFS info (device sde2): enabling ssd optimizations
+[   23.976998] manjaro kernel: BTRFS info (device sde2): turning on async discard
+[   23.977005] manjaro kernel: BTRFS info (device sde2): enabling free space tree
+[   23.977012] manjaro kernel: BTRFS info (device sde2): last unmount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.977022] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977029] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977036] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977044] manjaro kernel: FAT-fs (sdf): bogus number of reserved sectors
+[   23.977052] manjaro kernel: FAT-fs (sdf): Can't find a valid FAT filesystem
+[   23.977059] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977066] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977073] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977080] manjaro kernel: FAT-fs (sdg): bogus number of reserved sectors
+[   23.977089] manjaro kernel: FAT-fs (sdg): Can't find a valid FAT filesystem
+[   23.977096] manjaro kernel: BTRFS: device fsid e5649d1d-1f22-414f-8a8b-f3062538f501 devid 1 transid 1977 /dev/sdg2 (8:98) scanned by mount (614)
+[   23.977104] manjaro kernel: BTRFS info (device sdg2): first mount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+[   23.977113] manjaro kernel: BTRFS info (device sdg2): using crc32c (crc32c-lib) checksum algorithm
+[   23.977125] manjaro kernel: BTRFS info (device sdg2): enabling free space tree
+[   23.977147] manjaro kernel: BTRFS info (device sdg2): last unmount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+[   23.977169] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.977187] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.977196] manjaro kernel: EXT4-fs (sda): VFS: Can't find ext4 filesystem
+[   23.977203] manjaro kernel: FAT-fs (sda): invalid media value (0xf3)
+[   23.977216] manjaro kernel: FAT-fs (sda): Can't find a valid FAT filesystem
+[   23.977226] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.977236] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.977243] manjaro kernel: EXT4-fs (sda2): VFS: Can't find ext4 filesystem
+[   23.977252] manjaro kernel: FAT-fs (sda2): bogus number of reserved sectors
+[   23.977259] manjaro kernel: FAT-fs (sda2): Can't find a valid FAT filesystem
+[   23.977266] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.977273] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.977280] manjaro kernel: EXT4-fs (sdb): VFS: Can't find ext4 filesystem
+[   23.977287] manjaro kernel: FAT-fs (sdb): bogus number of reserved sectors
+[   23.977294] manjaro kernel: FAT-fs (sdb): Can't find a valid FAT filesystem
+[   23.977302] manjaro kernel: BTRFS: device fsid 7e982611-2891-4294-8db2-f01177083d55 devid 1 transid 86850 /dev/sdb2 (8:18) scanned by mount (658)
+[   23.977310] manjaro kernel: BTRFS info (device sdb2): first mount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.977317] manjaro kernel: BTRFS info (device sdb2): using crc32c (crc32c-lib) checksum algorithm
+[   23.977324] manjaro kernel: BTRFS info (device sdb2): enabling ssd optimizations
+[   23.977331] manjaro kernel: BTRFS info (device sdb2): turning on async discard
+[   23.977341] manjaro kernel: BTRFS info (device sdb2): enabling free space tree
+[   23.977350] manjaro kernel: BTRFS info (device sdb2): last unmount of filesystem 7e982611-2891-4294-8db2-f01177083d55
+[   23.977357] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.977364] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.977371] manjaro kernel: EXT4-fs (sdc): VFS: Can't find ext4 filesystem
+[   23.977378] manjaro kernel: FAT-fs (sdc): bogus number of reserved sectors
+[   23.977385] manjaro kernel: FAT-fs (sdc): Can't find a valid FAT filesystem
+[   23.977392] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.977399] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.977406] manjaro kernel: EXT4-fs (sdd): VFS: Can't find ext4 filesystem
+[   23.977413] manjaro kernel: FAT-fs (sdd): invalid media value (0xf3)
+[   23.977420] manjaro kernel: FAT-fs (sdd): Can't find a valid FAT filesystem
+[   23.977429] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.977436] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.977444] manjaro kernel: EXT4-fs (sde): VFS: Can't find ext4 filesystem
+[   23.977453] manjaro kernel: FAT-fs (sde): bogus number of reserved sectors
+[   23.977460] manjaro kernel: FAT-fs (sde): Can't find a valid FAT filesystem
+[   23.977467] manjaro kernel: BTRFS: device fsid bac421cf-b36b-45fa-859e-d902b67846db devid 1 transid 180105 /dev/sde2 (8:66) scanned by mount (694)
+[   23.977475] manjaro kernel: BTRFS info (device sde2): first mount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.977482] manjaro kernel: BTRFS info (device sde2): using crc32c (crc32c-lib) checksum algorithm
+[   23.977489] manjaro kernel: BTRFS info (device sde2): enabling ssd optimizations
+[   23.977496] manjaro kernel: BTRFS info (device sde2): turning on async discard
+[   23.977503] manjaro kernel: BTRFS info (device sde2): enabling free space tree
+[   23.977514] manjaro kernel: BTRFS info (device sde2): last unmount of filesystem bac421cf-b36b-45fa-859e-d902b67846db
+[   23.977522] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977529] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977541] manjaro kernel: EXT4-fs (sdf): VFS: Can't find ext4 filesystem
+[   23.977562] manjaro kernel: FAT-fs (sdf): bogus number of reserved sectors
+[   23.977582] manjaro kernel: FAT-fs (sdf): Can't find a valid FAT filesystem
+[   23.977601] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977618] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977638] manjaro kernel: EXT4-fs (sdg): VFS: Can't find ext4 filesystem
+[   23.977657] manjaro kernel: FAT-fs (sdg): bogus number of reserved sectors
+[   23.977673] manjaro kernel: FAT-fs (sdg): Can't find a valid FAT filesystem
+[   23.977688] manjaro kernel: BTRFS: device fsid e5649d1d-1f22-414f-8a8b-f3062538f501 devid 1 transid 1977 /dev/sdg2 (8:98) scanned by mount (727)
+[   23.977705] manjaro kernel: BTRFS info (device sdg2): first mount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+[   23.977721] manjaro kernel: BTRFS info (device sdg2): using crc32c (crc32c-lib) checksum algorithm
+[   23.977737] manjaro kernel: BTRFS info (device sdg2): enabling free space tree
+[   23.977752] manjaro kernel: BTRFS info (device sdg2): last unmount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+[   23.977767] manjaro kernel: ISO 9660 Extensions: Microsoft Joliet Level 3
+[   23.977783] manjaro kernel: ISO 9660 Extensions: RRIP_1991A
+[   23.977799] manjaro kernel: loop0: detected capacity change from 0 to 164696
+[   23.977814] manjaro kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[   23.977830] manjaro kernel: loop1: detected capacity change from 0 to 1789848
+[   23.977849] manjaro kernel: loop2: detected capacity change from 0 to 4172432
+[   23.977865] manjaro kernel: loop3: detected capacity change from 0 to 2186144
+[   23.977880] manjaro kernel: overlayfs: null uuid detected in lower fs '/', falling back to xino=off,index=off,nfs_export=off.
+[   23.977899] manjaro systemd[1]: systemd 262.2-1-manjaro running in system mode (+PAM +AUDIT -SELINUX +APPARMOR -IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+[   23.977924] manjaro systemd[1]: Detected architecture x86-64.
+[   23.977946] manjaro systemd[1]: Detected first boot.
+[   23.977962] manjaro kernel: fbcon: Taking over console
+[   23.977981] manjaro kernel: Console: switching to colour frame buffer device 128x48
+[   23.978001] manjaro systemd[1]: Initializing machine ID from random generator.
+[   23.978022] manjaro systemd[1]: bpf-restrict-fs: LSM BPF program attached
+[   23.978041] manjaro kernel: zram: Added device: zram0
+[   23.978058] manjaro systemd[1]: Applying preset policy.
+[   23.978078] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/machines.target' → '/usr/lib/systemd/system/machines.target'.
+[   23.978095] manjaro systemd[1]: Created symlink '/etc/systemd/system/ctrl-alt-del.target' → '/usr/lib/systemd/system/reboot.target'.
+[   23.978114] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/remote-cryptsetup.target' → '/usr/lib/systemd/system/remote-cryptsetup.target'.
+[   23.978145] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/remote-integritysetup.target' → '/usr/lib/systemd/system/remote-integritysetup.target'.
+[   23.978164] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/remote-veritysetup.target' → '/usr/lib/systemd/system/remote-veritysetup.target'.
+[   23.978182] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-boot-clear-sysfail.service' → '/usr/lib/systemd/system/systemd-boot-clear-sysfail.service'.
+[   23.978199] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-boot-update.service' → '/usr/lib/systemd/system/systemd-boot-update.service'.
+[   23.978217] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-confext.service' → '/usr/lib/systemd/system/systemd-confext.service'.
+[   23.978237] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-coredumpd.service' → '/usr/lib/systemd/system/systemd-coredumpd.service'.
+[   23.978257] manjaro systemd[1]: Created symlink '/etc/systemd/system/systemd-homed.service.wants/systemd-homed-activate.service' → '/usr/lib/systemd/system/systemd-homed-activate.service'.
+[   23.978275] manjaro systemd[1]: Created symlink '/etc/systemd/system/dbus-org.freedesktop.home1.service' → '/usr/lib/systemd/system/systemd-homed.service'.
+[   23.978292] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-homed.service' → '/usr/lib/systemd/system/systemd-homed.service'.
+[   23.978310] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-journalctl-metrics.socket' → '/usr/lib/systemd/system/systemd-journalctl-metrics.socket'.
+[   23.978328] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-journald-audit.socket' → '/usr/lib/systemd/system/systemd-journald-audit.socket'.
+[   23.978348] manjaro systemd[1]: Created symlink '/etc/systemd/system/systemd-journald.service.wants/systemd-journald-audit.socket' → '/usr/lib/systemd/system/systemd-journald-audit.socket'.
+[   23.978366] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-mountfsd.socket' → '/usr/lib/systemd/system/systemd-mountfsd.socket'.
+[   23.978383] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-network-generator.service' → '/usr/lib/systemd/system/systemd-network-generator.service'.
+[   23.978401] manjaro systemd[1]: Created symlink '/etc/systemd/system/network-online.target.wants/systemd-networkd-wait-online.service' → '/usr/lib/systemd/system/systemd-networkd-wait-online.service'.
+[   23.978418] manjaro systemd[1]: Created symlink '/etc/systemd/system/dbus-org.freedesktop.network1.service' → '/usr/lib/systemd/system/systemd-networkd.service'.
+[   23.978436] manjaro systemd[1]: Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-networkd.service' → '/usr/lib/systemd/system/systemd-networkd.service'.
+[   23.978453] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd.socket' → '/usr/lib/systemd/system/systemd-networkd.socket'.
+[   23.978473] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd-varlink.socket' → '/usr/lib/systemd/system/systemd-networkd-varlink.socket'.
+[   23.978490] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd-varlink-metrics.socket' → '/usr/lib/systemd/system/systemd-networkd-varlink-metrics.socket'.
+[   23.978507] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd-resolve-hook.socket' → '/usr/lib/systemd/system/systemd-networkd-resolve-hook.socket'.
+[   23.978525] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-nsresourced.socket' → '/usr/lib/systemd/system/systemd-nsresourced.socket'.
+[   23.978542] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-pstore.service' → '/usr/lib/systemd/system/systemd-pstore.service'.
+[   23.978560] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-basic.socket' → '/usr/lib/systemd/system/systemd-report-basic.socket'.
+[   23.978578] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-cgroup.socket' → '/usr/lib/systemd/system/systemd-report-cgroup.socket'.
+[   23.978595] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-files.socket' → '/usr/lib/systemd/system/systemd-report-files.socket'.
+[   23.978618] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-sign-plain.socket' → '/usr/lib/systemd/system/systemd-report-sign-plain.socket'.
+[   23.978637] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-sign-tpm2.socket' → '/usr/lib/systemd/system/systemd-report-sign-tpm2.socket'.
+[   23.978654] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report-sign-tsm.socket' → '/usr/lib/systemd/system/systemd-report-sign-tsm.socket'.
+[   23.978677] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-report.socket' → '/usr/lib/systemd/system/systemd-report.socket'.
+[   23.978702] manjaro systemd[1]: Created symlink '/etc/systemd/system/dbus-org.freedesktop.resolve1.service' → '/usr/lib/systemd/system/systemd-resolved.service'.
+[   23.978726] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-resolved.service' → '/usr/lib/systemd/system/systemd-resolved.service'.
+[   23.978749] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-resolved-varlink.socket' → '/usr/lib/systemd/system/systemd-resolved-varlink.socket'.
+[   23.978769] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-resolved-monitor.socket' → '/usr/lib/systemd/system/systemd-resolved-monitor.socket'.
+[   23.978788] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-sysext.service' → '/usr/lib/systemd/system/systemd-sysext.service'.
+[   23.978811] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-sysupdate-notify-bootctl.socket' → '/usr/lib/systemd/system/systemd-sysupdate-notify-bootctl.socket'.
+[   23.978833] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-sysupdate-notify-pcrlock.socket' → '/usr/lib/systemd/system/systemd-sysupdate-notify-pcrlock.socket'.
+[   23.978860] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-sysupdate-notify-sysext.socket' → '/usr/lib/systemd/system/systemd-sysupdate-notify-sysext.socket'.
+[   23.978886] manjaro systemd[1]: Created symlink '/etc/systemd/system/factory-reset.target.wants/systemd-tpm2-clear.service' → '/usr/lib/systemd/system/systemd-tpm2-clear.service'.
+[   23.978906] manjaro systemd[1]: Populated /etc with preset unit settings.
+[   23.978926] manjaro systemd[1]: Queued start job for default target Graphical Interface.
+[   23.978947] manjaro systemd[1]: Created slice CUPS Slice.
+[   23.978967] manjaro systemd[1]: Created slice Slice /system/dirmngr.
+[   23.978991] manjaro systemd[1]: Created slice Slice /system/getty.
+[   23.979011] manjaro systemd[1]: Created slice Slice /system/gpg-agent.
+[   23.979031] manjaro systemd[1]: Created slice Slice /system/gpg-agent-browser.
+[   23.979052] manjaro systemd[1]: Created slice Slice /system/gpg-agent-extra.
+[   23.979073] manjaro systemd[1]: Created slice Slice /system/gpg-agent-ssh.
+[   23.979094] manjaro systemd[1]: Created slice Slice /system/keyboxd.
+[   23.979114] manjaro systemd[1]: Created slice Slice /system/modprobe.
+[   23.979134] manjaro systemd[1]: Created slice Slice /system/systemd-zram-setup.
+[   23.979154] manjaro systemd[1]: Created slice User and Session Slice.
+[   23.979175] manjaro systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[   23.979196] manjaro systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[   23.979217] manjaro systemd[1]: Expecting device /dev/zram0...
+[   23.979239] manjaro systemd[1]: Reached target Local dm-clone Devices.
+[   23.979262] manjaro systemd[1]: Reached target Login Prompts.
+[   23.979283] manjaro systemd[1]: Reached target Image Downloads.
+[   23.979306] manjaro systemd[1]: Reached target Local Integrity Protected Volumes.
+[   23.979327] manjaro systemd[1]: Reached target Remote Encrypted Volumes.
+[   23.979347] manjaro systemd[1]: Reached target Remote File Systems.
+[   23.979371] manjaro systemd[1]: Reached target Remote Integrity Protected Volumes.
+[   23.979393] manjaro systemd[1]: Reached target Remote Verity Protected Volumes.
+[   23.979416] manjaro systemd[1]: Reached target Slice Units.
+[   23.979432] manjaro systemd[1]: Reached target Mounting snaps.
+[   23.979445] manjaro systemd[1]: Reached target Mounted snaps.
+[   23.979457] manjaro systemd[1]: Reached target Local Verity Protected Volumes.
+[   23.979470] manjaro systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[   23.979482] manjaro systemd[1]: Listening on LVM2 poll daemon socket.
+[   23.979499] manjaro systemd[1]: Listening on Query the User Interactively for a Password.
+[   23.979511] manjaro systemd[1]: Listening on Process Core Dump Socket.
+[   23.979527] manjaro systemd[1]: Listening on Credential Encryption/Decryption.
+[   23.979539] manjaro systemd[1]: Listening on Disk Encryption Enrollment Service Socket.
+[   23.979555] manjaro systemd[1]: Listening on Factory Reset Management.
+[   23.979569] manjaro systemd[1]: Listening on Hostname Service Socket.
+[   23.979585] manjaro systemd[1]: Listening on Journal Audit Socket.
+[   23.979601] manjaro systemd[1]: Listening on Journal Socket (/dev/log).
+[   23.979615] manjaro systemd[1]: Listening on Journal Sockets.
+[   23.979631] manjaro systemd[1]: Listening on DDI File System Mounter Socket.
+[   23.979647] manjaro systemd[1]: Listening on Console Output Muting Service Socket.
+[   23.979666] manjaro systemd[1]: Listening on Network Management Metrics Varlink Socket.
+[   23.979687] manjaro systemd[1]: Listening on Network Management Varlink Socket.
+[   23.979710] manjaro systemd[1]: Listening on Network Management Netlink Socket.
+[   23.979731] manjaro systemd[1]: Listening on Namespace Resource Manager Socket.
+[   23.979748] manjaro systemd[1]: TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-os
+[   23.979764] manjaro systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[   23.979779] manjaro systemd[1]: Listening on Disk Repartitioning Service Socket.
+[   23.979794] manjaro systemd[1]: Listening on Report System Basic Metrics Socket.
+[   23.979808] manjaro systemd[1]: Listening on CGroup Report Varlink Socket.
+[   23.979823] manjaro systemd[1]: Listening on Report Files Metrics Socket.
+[   23.979837] manjaro systemd[1]: Listening on Report Signing Socket (Local Software Key).
+[   23.979852] manjaro systemd[1]: Report Signing Socket (TPM2) skipped, unmet condition check ConditionSecurity=measured-uki
+[   23.979866] manjaro systemd[1]: Report Signing Socket (configfs-tsm) skipped, unmet condition check ConditionSecurity=cvm
+[   23.979879] manjaro systemd[1]: Listening on System Report Socket.
+[   23.979895] manjaro systemd[1]: Listening on Resolve Monitor Varlink Socket.
+[   23.979909] manjaro systemd[1]: Listening on Resolve Service Varlink Socket.
+[   23.979929] manjaro systemd[1]: Listening on Simple Block Device Backed Storage Provider.
+[   23.979951] manjaro systemd[1]: Listening on Simple File System Backed Storage Provider.
+[   23.979967] manjaro systemd[1]: Listening on System Install Tool.
+[   23.979984] manjaro systemd[1]: Recompute TPM PCR Policy on Completed System Update skipped, unmet condition check ConditionSecurity=measured-uki
+[   23.980029] manjaro systemd[1]: Listening on System Updates.
+[   23.980049] manjaro systemd[1]: Listening on udev Kernel Socket.
+[   23.980070] manjaro systemd[1]: Listening on udev Varlink Socket.
+[   23.980091] manjaro systemd[1]: Listening on User Database Manager Socket.
+[   23.980111] manjaro systemd[1]: Mounting Huge Pages File System...
+[   23.980127] manjaro systemd[1]: Mounting POSIX Message Queue File System...
+[   23.980144] manjaro systemd[1]: Mounting Kernel Debug File System...
+[   23.980160] manjaro systemd[1]: Mounting Kernel Trace File System...
+[   23.980178] manjaro systemd[1]: Starting Create List of Static Device Nodes...
+[   23.980197] manjaro systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[   23.980214] manjaro systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[   23.980229] manjaro systemd[1]: Mounting Kernel Configuration File System...
+[   23.980243] manjaro systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[   23.980258] manjaro systemd[1]: Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+[   23.980273] manjaro systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+[   23.980289] manjaro systemd[1]: Mounting FUSE Control File System...
+[   23.980305] manjaro systemd[1]: Clear SysFail Entry If The Boot Is Successful skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/LoaderEntrySysFail-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f
+[   23.980322] manjaro systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   23.980338] manjaro systemd[1]: Starting Journal Service...
+[   23.980358] manjaro systemd[1]: Starting Load Kernel Modules...
+[   23.980374] manjaro systemd[1]: Starting Generate Network Units from Kernel Command Line...
+[   23.980390] manjaro systemd[1]: TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+[   23.980407] manjaro systemd[1]: TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+[   23.980422] manjaro systemd[1]: Starting Remount Root and Kernel File Systems...
+[   23.980439] manjaro systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+[   23.980455] manjaro systemd[1]: TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+[   23.980471] manjaro systemd[1]: TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+[   23.980489] manjaro systemd[1]: Starting Load udev Rules from Credentials...
+[   23.980505] manjaro systemd[1]: Starting Coldplug All udev Devices...
+[   23.980522] manjaro systemd[1]: Starting Virtual Console Setup...
+[   23.980538] manjaro systemd[1]: Finished Create List of Static Device Nodes.
+[   23.980555] manjaro systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+[   23.980571] manjaro systemd[1]: Finished Generate Network Units from Kernel Command Line.
+[   23.980591] manjaro systemd[1]: Reached target Preparation for Network.
+[   23.980607] manjaro systemd[1]: Listening on Network Management Resolve Hook Socket.
+[   23.980626] manjaro systemd[1]: Finished Remount Root and Kernel File Systems.
+[   23.980676] manjaro systemd-journald[997]: Collecting audit messages is enabled.
+[   23.980709] manjaro systemd[1]: Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+[   23.980724] manjaro systemd[1]: Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[   23.980739] manjaro systemd[1]: Starting Load/Save OS Random Seed...
+[   23.980759] manjaro systemd[1]: TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+[   23.980776] manjaro systemd[1]: Mounted Huge Pages File System.
+[   23.980792] manjaro systemd[1]: Mounted POSIX Message Queue File System.
+[   23.980809] manjaro systemd[1]: Mounted Kernel Debug File System.
+[   23.980827] manjaro systemd[1]: Mounted Kernel Trace File System.
+[   23.980844] manjaro systemd[1]: Mounted Kernel Configuration File System.
+[   23.980857] manjaro systemd[1]: Mounted FUSE Control File System.
+[   23.980871] manjaro systemd[1]: Finished Load udev Rules from Credentials.
+[   23.980889] manjaro kernel: audit: error in audit_log_subj_ctx
+[   23.980907] manjaro kernel: audit: type=1130 audit(1797949356.966:2): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-udev-load-credentials comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   23.980922] manjaro systemd[1]: Finished Load Kernel Modules.
+[   23.980937] manjaro kernel: audit: error in audit_log_subj_ctx
+[   23.980952] manjaro kernel: audit: type=1130 audit(1797949356.986:3): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-modules-load comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   23.980967] manjaro systemd[1]: Starting Apply Kernel Variables...
+[   23.984374] manjaro systemd[1]: Started Journal Service.
+[   23.986848] manjaro kernel: audit: error in audit_log_subj_ctx
+[   23.987039] manjaro kernel: audit: type=1130 audit(1797949357.006:4): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   23.994238] manjaro kernel: audit: error in audit_log_subj_ctx
+[   23.994256] manjaro kernel: audit: type=1130 audit(1797949357.016:5): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-random-seed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   24.018422] manjaro systemd-journald[997]: Received client request to flush runtime journal.
+[   24.018481] manjaro kernel: audit: type=1334 audit(1797949357.026:6): prog-id=25 op=LOAD
+[   24.018587] manjaro kernel: audit: type=1334 audit(1797949357.026:7): prog-id=26 op=LOAD
+[   24.050017] manjaro kernel: tun: Universal TUN/TAP device driver, 1.6
+[   26.696754] manjaro kernel: zram0: detected capacity change from 0 to 131268608
+[   26.733362] manjaro kernel: r8169 0000:03:00.0 enp3s0: renamed from eth0
+[   26.963366] manjaro kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   26.976682] manjaro kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   26.976731] manjaro kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   27.126682] manjaro kernel: mousedev: PS/2 mouse device common for all mice
+[   27.220031] manjaro kernel: EDAC ie31200: No ECC support
+[   27.220074] manjaro kernel: EDAC ie31200: No ECC support
+[   27.260015] manjaro kernel: mc: Linux media interface: v0.10
+[   27.313399] manjaro kernel: Adding 65634300k swap on /dev/zram0.  Priority:300 extents:1 across:65634300k SSDsc
+[   27.350152] manjaro kernel: resource: resource sanity check: requesting [mem 0x00000000fdffe800-0x00000000fe0007ff], which spans more than pnp 00:05 [mem 0xfdb00000-0xfdffffff]
+[   27.350195] manjaro kernel: caller get_primary_reg_base+0x4c/0xa0 [intel_pmc_core] mapping multiple BARs
+[   27.350217] manjaro kernel: intel_pmc_core INT33A1:00:  initialized
+[   27.506695] manjaro kernel: snd_hda_intel 0000:00:1f.3: enabling device (0000 -> 0002)
+[   27.512724] manjaro kernel: snd_hda_intel 0000:01:00.1: Disabling MSI
+[   27.513191] manjaro kernel: snd_hda_intel 0000:01:00.1: Handle vga_switcheroo audio client
+[   27.546714] manjaro kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+[   27.580019] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input15
+[   27.580083] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input16
+[   27.583346] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input17
+[   27.583391] manjaro kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card2/input18
+[   27.626690] manjaro kernel: usb 1-7.1: Warning! Unlikely big volume range (=32767), cval->res is probably wrong.
+[   27.628211] manjaro kernel: usb 1-7.1: [11] FU [Sidetone Playback Volume] ch = 1, val = 0/32767/1
+[   27.636690] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0: autoconfig for ALC887-VD: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+[   27.636991] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[   27.637244] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+[   27.637468] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:    mono: mono_out=0x0
+[   27.637711] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:    dig-out=0x11/0x0
+[   27.637946] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:    inputs:
+[   27.640212] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:      Rear Mic=0x18
+[   27.640459] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:      Front Mic=0x19
+[   27.640659] manjaro kernel: snd_hda_codec_alc882 hdaudioC0D0:      Line=0x1a
+[   27.653355] manjaro kernel: input: PC Speaker as /devices/platform/pcspkr/input/input19
+[   27.653487] manjaro kernel: input: HDA Intel PCH Rear Mic as /devices/pci0000:00/0000:00:1f.3/sound/card0/input20
+[   27.653524] manjaro kernel: input: HDA Intel PCH Front Mic as /devices/pci0000:00/0000:00:1f.3/sound/card0/input21
+[   27.653555] manjaro kernel: input: HDA Intel PCH Line as /devices/pci0000:00/0000:00:1f.3/sound/card0/input22
+[   27.653579] manjaro kernel: input: HDA Intel PCH Line Out as /devices/pci0000:00/0000:00:1f.3/sound/card0/input23
+[   27.653594] manjaro kernel: input: HDA Intel PCH Front Headphone as /devices/pci0000:00/0000:00:1f.3/sound/card0/input24
+[   27.666735] manjaro kernel: usbcore: registered new interface driver snd-usb-audio
+[   27.717165] manjaro kernel: i801_smbus 0000:00:1f.4: enabling device (0001 -> 0003)
+[   27.758981] manjaro kernel: i801_smbus 0000:00:1f.4: SPD Write Disable is set
+[   27.764688] manjaro kernel: i801_smbus 0000:00:1f.4: SMBus using PCI interrupt
+[   27.765013] manjaro kernel: i2c i2c-0: Successfully instantiated SPD at 0x50
+[   27.765241] manjaro kernel: i2c i2c-0: Successfully instantiated SPD at 0x52
+[   27.937701] manjaro kernel: RAPL PMU: API unit is 2^-32 Joules, 3 fixed counters, 655360 ms ovfl timer
+[   27.939442] manjaro kernel: RAPL PMU: hw unit of domain pp0-core 2^-14 Joules
+[   27.939548] manjaro kernel: RAPL PMU: hw unit of domain package 2^-14 Joules
+[   27.939653] manjaro kernel: RAPL PMU: hw unit of domain dram 2^-14 Joules
+[   28.150571] manjaro kernel: iTCO_vendor_support: vendor-support=0
+[   28.340021] manjaro kernel: iTCO_wdt iTCO_wdt: Found a Intel PCH TCO device (Version=4, TCOBASE=0x0400)
+[   28.343348] manjaro kernel: iTCO_wdt iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+[   28.343638] manjaro kernel: ee1004 0-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+[   28.346678] manjaro kernel: ee1004 0-0052: 512 byte EE1004-compliant SPD EEPROM, read-only
+[   28.426725] manjaro kernel: intel_tcc_cooling: Programmable TCC Offset detected
+[   28.526691] manjaro kernel: intel_rapl_common: Found RAPL domain package
+[   28.526741] manjaro kernel: intel_rapl_common: Found RAPL domain core
+[   28.526772] manjaro kernel: intel_rapl_common: Found RAPL domain dram
+[   28.970028] manjaro kernel: kauditd_printk_skb: 889 callbacks suppressed
+[   28.970075] manjaro kernel: audit: type=1400 audit(1797949361.990:262): apparmor="STATUS" operation="profile_load" profile="unconfined" name="dovecot-deliver" pid=1400 comm="apparmor_parser"
+[   28.970092] manjaro kernel: audit: error in audit_log_subj_ctx
+[   28.970107] manjaro kernel: audit: type=1300 audit(1797949361.990:262): arch=c000003e syscall=1 success=yes exit=47889 a0=5 a1=55c246977c20 a2=bb11 a3=0 items=0 ppid=1187 pid=1400 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="apparmor_parser" exe="/usr/bin/apparmor_parser" key=(null)
+[   28.970122] manjaro kernel: audit: type=1327 audit(1797949361.990:262): proctitle=2F7362696E2F61707061726D6F725F706172736572002D2D7265706C616365002D2D002F6574632F61707061726D6F722E64
+[   28.983347] manjaro kernel: audit: type=1400 audit(1797949362.006:263): apparmor="STATUS" operation="profile_load" profile="unconfined" name="dovecot-dict" pid=1401 comm="apparmor_parser"
+[   28.983389] manjaro kernel: audit: error in audit_log_subj_ctx
+[   28.983402] manjaro kernel: audit: type=1300 audit(1797949362.006:263): arch=c000003e syscall=1 success=yes exit=48001 a0=5 a1=55c2466ea0a0 a2=bb81 a3=0 items=0 ppid=1187 pid=1401 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="apparmor_parser" exe="/usr/bin/apparmor_parser" key=(null)
+[   28.983412] manjaro kernel: audit: type=1327 audit(1797949362.006:263): proctitle=2F7362696E2F61707061726D6F725F706172736572002D2D7265706C616365002D2D002F6574632F61707061726D6F722E64
+[   29.006688] manjaro kernel: audit: type=1400 audit(1797949362.030:264): apparmor="STATUS" operation="profile_load" profile="unconfined" name="dovecot-doveadm-server" pid=1403 comm="apparmor_parser"
+[   29.006736] manjaro kernel: audit: error in audit_log_subj_ctx
+[   30.410016] manjaro kernel: loop4: detected capacity change from 0 to 8
+[   31.053355] manjaro kernel: NET: Registered PF_QIPCRTR protocol family
+[   31.290022] manjaro kernel: st: Version 20160209, fixed bufsize 32768, s/g segs 256
+[   31.337005] manjaro kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+[   31.510040] manjaro kernel: r8169 0000:03:00.0 enp3s0: Link is Down
+[   31.603386] manjaro kernel: sd 0:0:0:0: Attached scsi generic sg0 type 0
+[   31.603670] manjaro kernel: sd 1:0:0:0: Attached scsi generic sg1 type 0
+[   31.606681] manjaro kernel: sd 2:0:0:0: Attached scsi generic sg2 type 0
+[   31.606934] manjaro kernel: sd 3:0:0:0: Attached scsi generic sg3 type 0
+[   31.607138] manjaro kernel: sd 5:0:0:0: Attached scsi generic sg4 type 0
+[   31.607340] manjaro kernel: sd 7:0:0:0: Attached scsi generic sg5 type 0
+[   31.607559] manjaro kernel: sd 6:0:0:0: Attached scsi generic sg6 type 0
+[   34.120130] manjaro kernel: r8169 0000:03:00.0 enp3s0: Link is Up - 1Gbps/Full - flow control rx/tx
+[   34.126675] manjaro kernel: kauditd_printk_skb: 342 callbacks suppressed
+[   34.126703] manjaro kernel: audit: error in audit_log_subj_ctx
+[   34.126716] manjaro kernel: audit: type=1334 audit(1797949367.146:375): prog-id=83 op=LOAD
+[   34.126725] manjaro kernel: audit: type=1300 audit(1797949367.146:375): arch=c000003e syscall=321 success=yes exit=26 a0=5 a1=7ffed1874670 a2=a8 a3=5e items=0 ppid=1 pid=1462 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[   34.126735] manjaro kernel: audit: type=1327 audit(1797949367.146:375): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[   34.260353] manjaro kernel: audit: error in audit_log_subj_ctx
+[   34.260435] manjaro kernel: audit: type=1334 audit(1797949367.283:376): prog-id=84 op=LOAD
+[   34.260455] manjaro kernel: audit: type=1300 audit(1797949367.283:376): arch=c000003e syscall=321 success=yes exit=26 a0=5 a1=7ffed1874670 a2=a8 a3=5e items=0 ppid=1 pid=1462 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[   34.260481] manjaro kernel: audit: type=1327 audit(1797949367.283:376): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[   34.266685] manjaro kernel: audit: error in audit_log_subj_ctx
+[   34.266714] manjaro kernel: audit: type=1130 audit(1797949367.290:377): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=NetworkManager-wait-online comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   43.090020] manjaro kernel: audit_panic: 63 callbacks suppressed
+[   43.090041] manjaro kernel: audit: error in audit_log_subj_ctx
+[   43.090050] manjaro kernel: audit: type=1130 audit(1797949376.522:440): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=pacman-init comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   44.290009] manjaro kernel: audit: error in audit_log_subj_ctx
+[   44.290040] manjaro kernel: audit: type=1131 audit(1797949377.722:441): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   48.910046] manjaro kernel: audit: error in audit_log_subj_ctx
+[   48.910182] manjaro kernel: audit: type=1121 audit(1797949382.342:442): pid=1471 uid=0 auid=4294967295 ses=4294967295 msg='{"datetime":"2026-12-22T14:23:02.345473746Z","level":"CRITICAL","description":"Security logging disabled","app_id":"canonical.snapd.snapd","type":"security","category":"SYS","event":"sys_logging_disabled"}'
+[   48.916714] manjaro kernel: audit: error in audit_log_subj_ctx
+[   48.916865] manjaro kernel: audit: type=1131 audit(1797949382.349:443): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=snapd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   51.843381] manjaro kernel: audit: error in audit_log_subj_ctx
+[   51.843504] manjaro kernel: audit: type=1116 audit(1797949385.275:444): pid=2408 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-group acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+[   51.843584] manjaro kernel: audit: error in audit_log_subj_ctx
+[   51.843649] manjaro kernel: audit: type=1114 audit(1797949385.275:445): pid=2408 uid=0 auid=4294967295 ses=4294967295 msg='op=adding-user acct="nvidia-persistenced" exe="systemd-sysusers" hostname=? addr=? terminal=? res=success'
+[   52.436705] manjaro kernel: audit: type=1334 audit(1797949385.869:446): prog-id=115 op=LOAD
+[   52.436746] manjaro kernel: audit: type=1334 audit(1797949385.869:447): prog-id=107 op=UNLOAD
+[   54.150039] manjaro kernel: audit_panic: 58 callbacks suppressed
+[   54.150112] manjaro kernel: audit: error in audit_log_subj_ctx
+[   54.150156] manjaro kernel: audit: type=1131 audit(1797949387.582:506): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-modules-load comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   54.183351] manjaro kernel: audit: error in audit_log_subj_ctx
+[   54.183403] manjaro kernel: audit: type=1130 audit(1797949387.615:507): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-modules-load comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   60.953351] manjaro kernel: audit: error in audit_log_subj_ctx
+[   60.953398] manjaro kernel: audit: type=1131 audit(1797949394.385:508): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-hostnamed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   61.000045] manjaro kernel: audit: type=1334 audit(1797949394.432:509): prog-id=132 op=UNLOAD
+[   61.003365] manjaro kernel: audit: error in audit_log_subj_ctx
+[   61.003417] manjaro kernel: audit: type=1131 audit(1797949394.435:510): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   61.056689] manjaro kernel: audit: type=1334 audit(1797949394.489:511): prog-id=118 op=UNLOAD
+[   61.056734] manjaro kernel: audit: type=1334 audit(1797949394.489:512): prog-id=117 op=UNLOAD
+[   61.056746] manjaro kernel: audit: type=1334 audit(1797949394.489:513): prog-id=116 op=UNLOAD
+[   61.106691] manjaro kernel: audit: error in audit_log_subj_ctx
+[   61.106739] manjaro kernel: audit: type=1131 audit(1797949394.539:514): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   72.526675] manjaro kernel: IPMI message handler: version 39.2
+[   72.530010] manjaro kernel: ipmi device interface
+[   72.530060] manjaro kernel: nvidia_wq: loading out-of-tree module taints kernel.
+[   72.530089] manjaro kernel: nvidia_wq: module verification failed: signature and/or required key missing - tainting kernel
+[   72.576684] manjaro kernel: nvidia: module license 'NVIDIA' taints kernel.
+[   72.576734] manjaro kernel: Disabling lock debugging due to kernel taint
+[   72.576753] manjaro kernel: nvidia: module license taints kernel.
+[   72.810036] manjaro kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 236
+[   72.810082] manjaro kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+[   72.810328] manjaro kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  390.157  Wed Oct 12 09:19:07 UTC 2022 (using threaded interrupts)
+[   72.830022] manjaro kernel: nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  390.157  Wed Oct 12 09:15:25 UTC 2022
+[   72.834412] manjaro kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+[   73.451356] manjaro kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+[   73.503341] manjaro kernel: nvidia-uvm: Loaded the UVM driver in 8 mode, major device number 235
+[   73.516676] manjaro kernel: audit_panic: 3 callbacks suppressed
+[   73.516699] manjaro kernel: audit: error in audit_log_subj_ctx
+[   73.516709] manjaro kernel: audit: type=1130 audit(1797949406.949:518): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mhwd-live comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   73.516724] manjaro kernel: audit: error in audit_log_subj_ctx
+[   73.516732] manjaro kernel: audit: type=1131 audit(1797949406.949:519): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mhwd-live comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   73.540006] manjaro kernel: audit: error in audit_log_subj_ctx
+[   73.540040] manjaro kernel: audit: type=1130 audit(1797949406.972:520): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-user-sessions comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   73.543348] manjaro kernel: audit: error in audit_log_subj_ctx
+[   73.543395] manjaro kernel: audit: type=1130 audit(1797949406.975:521): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=cronie comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   73.883535] manjaro kernel: audit: error in audit_log_subj_ctx
+[   73.883713] manjaro kernel: audit: type=1130 audit(1797949407.315:522): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=plymouth-quit-wait comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   77.320019] manjaro kernel: usb 1-7.1: 1:1: cannot get freq at ep 0x81
+[   77.330010] manjaro kernel: usb 1-7.1: 1:1: cannot get freq at ep 0x81
+[   77.330426] manjaro kernel: usb 1-7.1: 2:1: cannot get freq at ep 0x1
+[   78.563351] manjaro kernel: audit_panic: 45 callbacks suppressed
+[   78.563404] manjaro kernel: audit: error in audit_log_subj_ctx
+[   78.563423] manjaro kernel: audit: type=1101 audit(1797949411.995:541): pid=10084 uid=1000 auid=1000 ses=1 msg='op=PAM:accounting grantors=pam_unix,pam_permit,pam_time acct="manjaro" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   78.566672] manjaro kernel: audit: error in audit_log_subj_ctx
+[   78.566707] manjaro kernel: audit: type=1110 audit(1797949411.999:542): pid=10084 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   78.573346] manjaro kernel: audit: error in audit_log_subj_ctx
+[   78.573400] manjaro kernel: audit: type=1105 audit(1797949412.005:543): pid=10084 uid=1000 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_systemd acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   78.583343] manjaro kernel: audit: error in audit_log_subj_ctx
+[   78.583399] manjaro kernel: audit: type=1106 audit(1797949412.012:544): pid=10084 uid=1000 auid=1000 ses=1 msg='op=PAM:session_close grantors=pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_systemd acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   78.583431] manjaro kernel: audit: error in audit_log_subj_ctx
+[   78.583449] manjaro kernel: audit: type=1104 audit(1797949412.012:545): pid=10084 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[  109.780009] manjaro kernel: audit_panic: 26 callbacks suppressed
+[  109.780062] manjaro kernel: audit: error in audit_log_subj_ctx
+[  109.780083] manjaro kernel: audit: type=1130 audit(1797949443.212:558): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=pamac-daemon comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  147.263370] manjaro kernel: audit: error in audit_log_subj_ctx
+[  147.263453] manjaro kernel: audit: type=1130 audit(1797949480.695:559): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-networkd-wait-online comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=failed'
+[  147.726693] manjaro kernel: audit: type=1334 audit(1797949481.159:560): prog-id=148 op=LOAD
+[  147.726732] manjaro kernel: audit: type=1334 audit(1797949481.159:561): prog-id=115 op=UNLOAD
+[  147.730024] manjaro kernel: audit: type=1334 audit(1797949481.162:562): prog-id=149 op=LOAD
+[  147.730066] manjaro kernel: audit: type=1334 audit(1797949481.162:563): prog-id=150 op=LOAD
+[  147.730090] manjaro kernel: audit: type=1334 audit(1797949481.162:564): prog-id=146 op=UNLOAD
+[  147.730112] manjaro kernel: audit: type=1334 audit(1797949481.162:565): prog-id=147 op=UNLOAD
+[  147.730132] manjaro kernel: audit: type=1334 audit(1797949481.162:566): prog-id=151 op=LOAD
+[  147.730153] manjaro kernel: audit: type=1334 audit(1797949481.162:567): prog-id=119 op=UNLOAD
+[  163.763369] manjaro kernel: kauditd_printk_skb: 232 callbacks suppressed
+[  163.763472] manjaro kernel: audit: type=1334 audit(1797949497.195:800): prog-id=268 op=LOAD
+[  163.763543] manjaro kernel: audit: type=1334 audit(1797949497.195:801): prog-id=244 op=UNLOAD
+[  163.773464] manjaro kernel: audit: type=1334 audit(1797949497.205:802): prog-id=269 op=LOAD
+[  163.773530] manjaro kernel: audit: type=1334 audit(1797949497.205:803): prog-id=270 op=LOAD
+[  163.773575] manjaro kernel: audit: type=1334 audit(1797949497.205:804): prog-id=245 op=UNLOAD
+[  163.773619] manjaro kernel: audit: type=1334 audit(1797949497.205:805): prog-id=246 op=UNLOAD
+[  163.773662] manjaro kernel: audit: type=1334 audit(1797949497.205:806): prog-id=271 op=LOAD
+[  163.773704] manjaro kernel: audit: type=1334 audit(1797949497.205:807): prog-id=247 op=UNLOAD
+[  163.776730] manjaro kernel: audit: type=1334 audit(1797949497.209:808): prog-id=272 op=LOAD
+[  163.776812] manjaro kernel: audit: type=1334 audit(1797949497.209:809): prog-id=248 op=UNLOAD
+[  277.110005] manjaro kernel: kauditd_printk_skb: 40 callbacks suppressed
+[  277.110045] manjaro kernel: audit: type=1334 audit(1797949610.542:849): prog-id=134 op=UNLOAD
+[  277.110067] manjaro kernel: audit: type=1334 audit(1797949610.542:850): prog-id=133 op=UNLOAD
+[  277.110082] manjaro kernel: audit: type=1334 audit(1797949610.542:851): prog-id=292 op=LOAD
+[  277.110097] manjaro kernel: audit: type=1334 audit(1797949610.542:852): prog-id=293 op=LOAD
+[  277.110111] manjaro kernel: audit: type=1334 audit(1797949610.542:853): prog-id=294 op=LOAD
+[  277.196804] manjaro kernel: audit: error in audit_log_subj_ctx
+[  277.196833] manjaro kernel: audit: type=1130 audit(1797949610.629:854): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-hostnamed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  296.720172] manjaro kernel: audit: error in audit_log_subj_ctx
+[  296.720224] manjaro kernel: audit: type=1101 audit(1797949630.152:855): pid=17792 uid=1000 auid=1000 ses=1 msg='op=PAM:accounting grantors=pam_unix,pam_permit,pam_time acct="manjaro" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  296.723320] manjaro kernel: audit: error in audit_log_subj_ctx
+[  296.723368] manjaro kernel: audit: type=1110 audit(1797949630.155:856): pid=17792 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  296.723395] manjaro kernel: audit: error in audit_log_subj_ctx
+[  296.723421] manjaro kernel: audit: type=1105 audit(1797949630.155:857): pid=17792 uid=1000 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_systemd acct="root" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  296.986855] manjaro kernel: audit: error in audit_log_subj_ctx
+[  296.986878] manjaro kernel: audit: type=1400 audit(1797949630.419:858): apparmor="DENIED" operation="connect" class="file" profile="curl" name="/run/systemd/resolve/io.systemd.Resolve" pid=17911 comm="curl" requested_mask="wr" denied_mask="wr" fsuid=0 ouid=974
+[  296.986899] manjaro kernel: audit: error in audit_log_subj_ctx
+[  296.986920] manjaro kernel: audit: type=1400 audit(1797949630.419:859): apparmor="DENIED" operation="connect" class="file" profile="curl" name="/run/systemd/resolve/io.systemd.Resolve" pid=17911 comm="curl" requested_mask="wr" denied_mask="wr" fsuid=0 ouid=974
+[  326.800087] manjaro kernel: audit_panic: 8 callbacks suppressed
+[  326.800236] manjaro kernel: audit: error in audit_log_subj_ctx
+[  326.800877] manjaro kernel: audit: type=1131 audit(1797949660.232:862): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-hostnamed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  326.883513] manjaro kernel: audit: type=1334 audit(1797949660.315:863): prog-id=292 op=UNLOAD
+[  352.680023] manjaro kernel: audit: error in audit_log_subj_ctx
+[  352.680078] manjaro kernel: audit: type=1101 audit(1797949686.112:864): pid=19022 uid=1000 auid=1000 ses=1 msg='op=PAM:accounting grantors=pam_unix,pam_permit,pam_time acct="manjaro" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  352.683315] manjaro kernel: audit: error in audit_log_subj_ctx
+[  352.683352] manjaro kernel: audit: type=1110 audit(1797949686.115:865): pid=19022 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  352.686655] manjaro kernel: audit: error in audit_log_subj_ctx
+[  352.686707] manjaro kernel: audit: type=1105 audit(1797949686.119:866): pid=19022 uid=1000 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_systemd acct="root" exe="/usr/bin/sudo" hostname=manjaro addr=? terminal=/dev/pts/1 res=success'
+[  352.700001] manjaro kernel: audit: type=1334 audit(1797949686.132:867): prog-id=294 op=UNLOAD
+[  352.700072] manjaro kernel: audit: type=1334 audit(1797949686.132:868): prog-id=293 op=UNLOAD
+[  352.700098] manjaro kernel: audit: type=1334 audit(1797949686.132:869): prog-id=295 op=LOAD
+[  352.700127] manjaro kernel: audit: type=1334 audit(1797949686.132:870): prog-id=296 op=LOAD

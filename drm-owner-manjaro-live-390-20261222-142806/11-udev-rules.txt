@@ -1,0 +1,17 @@
+========== UDEV RULES RELATED TO GRAPHICS ==========
+/usr/lib/udev/rules.d/50-udev-default.rules:24:# 60-drm.rules also sets ID_PATH for all pci, usb, and platform devices:
+/usr/lib/udev/rules.d/50-udev-default.rules:26:# ACTION!="remove", SUBSYSTEM=="drm", SUBSYSTEMS=="pci|usb|platform", IMPORT{builtin}="path_id"
+/usr/lib/udev/rules.d/50-udev-default.rules:56:SUBSYSTEM=="drm", KERNEL!="renderD*", GROUP="video"
+/usr/lib/udev/rules.d/50-udev-default.rules:61:SUBSYSTEM=="drm", KERNEL=="renderD*", GROUP="render", MODE="0666"
+/usr/lib/udev/rules.d/60-drm.rules:3:ACTION!="remove", SUBSYSTEM=="drm", SUBSYSTEMS=="pci|usb|platform", IMPORT{builtin}="path_id"
+/usr/lib/udev/rules.d/70-uaccess.rules:46:SUBSYSTEM=="drm", KERNEL=="card*", TAG+="uaccess"
+/usr/lib/udev/rules.d/71-seat.rules:30:# Synthesize a seat for graphic devices without DRM and that fall back to fb
+/usr/lib/udev/rules.d/71-seat.rules:35:SUBSYSTEM=="drm", KERNEL=="card[0-9]*", TAG+="seat", TAG+="master-of-seat"
+/usr/lib/udev/rules.d/60-nvidia-390xx.rules:1:# Device nodes are created by nvidia-modprobe, which is called by the nvidia DDX.
+/usr/lib/udev/rules.d/60-nvidia-390xx.rules:3:# nvidia-modprobe in the udev rules to cover the Wayland/EGLStream and compute
+/usr/lib/udev/rules.d/60-nvidia-390xx.rules:5:# nvidia-modprobe should not be invoked.
+/usr/lib/udev/rules.d/60-nvidia-390xx.rules:6:ACTION=="add", SUBSYSTEM=="module", KERNEL=="nvidia_drm", TEST!="/dev/nvidia-uvm", \
+/usr/lib/udev/rules.d/60-nvidia-390xx.rules:7:    RUN+="/usr/bin/nvidia-modprobe -c0 -u"
+/usr/lib/udev/rules.d/51-android.rules:625:# Nvidia
+/usr/lib/udev/rules.d/51-android.rules:626:ATTR{idVendor}!="0955", GOTO="not_Nvidia"
+/usr/lib/udev/rules.d/51-android.rules:638:LABEL="not_Nvidia"
