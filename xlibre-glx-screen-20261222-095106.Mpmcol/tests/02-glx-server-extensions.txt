@@ -1,0 +1,15 @@
+glx: failed to create drisw screen
+Display: :0
+Screen count: 2
+
+========== SCREEN 0 ==========
+GLX server version: <NULL>
+GLX server vendor: NVIDIA Corporation
+GLX_EXT_libglvnd: YES
+GLX extension count: 27
+GLX_VENDOR_NAMES_EXT: <NULL>
+
+========== SCREEN 1 ==========
+GLX server version: <NULL>
+GLX server vendor: <NULL>
+GLX extensions: <NULL>

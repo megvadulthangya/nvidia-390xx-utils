@@ -1,0 +1,9 @@
+XLibre per-screen GLX audit
+2026-12-22T09:51:06+01:00
+Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64 GNU/Linux
+xlibre-xserver 25.1.12-1
+mesa 1:26.3.2-2
+libglvnd 1.7.1-1
+nvidia-390xx-utils-debian-based 390.157-10
+nvidia-390xx-dkms-debian-based 390.157-10
+Detected X screens: 2

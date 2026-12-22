@@ -1,0 +1,91 @@
+** Message: 09:10:24.940: Starting lightdm-gtk-greeter 2.0.9 (Apr  9 2026, 12:33:41)
+** Message: 09:10:24.949: [Configuration] Reading file: /etc/lightdm/lightdm-gtk-greeter.conf
+glx: failed to create drisw screen
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:10:27.467: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:11:00.432: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:11:15.164: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:11:15.416: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:12:00.499: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:13:00.574: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:14:00.649: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:15:00.724: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:16:00.801: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:17:00.877: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:18:00.951: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:19:00.027: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:20:00.103: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:21:00.176: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:22:00.249: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:23:00.324: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:24:00.398: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:25:00.473: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:26:00.545: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:27:00.619: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:28:00.695: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:29:00.771: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:30:00.848: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:31:00.922: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:32:00.997: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:33:00.072: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:34:00.147: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:35:00.221: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:36:00.296: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:37:00.370: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:38:00.444: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:39:00.518: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:40:00.592: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:41:00.668: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:42:00.743: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:43:00.817: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:44:00.893: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:45:00.968: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:46:00.042: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:47:00.119: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:48:00.192: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:49:00.266: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:50:00.341: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:673): Gtk-WARNING **: 09:51:00.416: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
