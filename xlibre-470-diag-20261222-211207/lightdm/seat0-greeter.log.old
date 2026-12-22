@@ -1,0 +1,8 @@
+** Message: 20:47:07.394: Starting lightdm-gtk-greeter 2.0.9 (Apr  9 2026, 12:33:41)
+** Message: 20:47:07.396: [Configuration] Reading file: /etc/lightdm/lightdm-gtk-greeter.conf
+
+(lightdm-gtk-greeter:686): Gtk-WARNING **: 20:47:08.933: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:686): Gtk-WARNING **: 20:47:10.966: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)
+
+(lightdm-gtk-greeter:686): Gtk-WARNING **: 20:47:10.979: Drawing a gadget with negative dimensions. Did you forget to allocate a size? (node menubar owner GreeterMenuBar)

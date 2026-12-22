@@ -1,0 +1,40 @@
+
+DEVICE: /sys/class/drm/card0
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+DRIVER: /sys/bus/platform/drivers/simple-framebuffer
+
+DEVICE: /sys/class/drm/card0-Unknown-1
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+DRIVER: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/driver
+
+DEVICE: /sys/class/drm/card1
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+DRIVER: /sys/bus/pci/drivers/nvidia
+
+DEVICE: /sys/class/drm/card1-DVI-D-1
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+DRIVER: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/driver
+
+DEVICE: /sys/class/drm/card1-DVI-I-1
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+DRIVER: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/driver
+
+DEVICE: /sys/class/drm/card1-HDMI-A-1
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+DRIVER: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/driver
+
+DEVICE: /sys/class/drm/card1-HDMI-A-2
+SYSFS: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+DRIVER: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/driver
+
+=== /dev/dri ===
+összesen 0
+drwxr-xr-x   3 root root        120 dec   22 20.55 .
+drwxr-xr-x  21 root root       4460 dec   22 21.01 ..
+drwxr-xr-x   2 root root        100 dec   22 20.55 by-path
+crw-rw----+  1 root video  226,   0 dec   22 20.56 card0
+crw-rw----+  1 root video  226,   1 dec   22 20.56 card1
+crw-rw-rw-   1 root render 226, 128 dec   22 20.55 renderD128
+
+=== /proc/fb ===
+0 simpledrmdrmfb

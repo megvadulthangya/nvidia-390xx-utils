@@ -1,0 +1,71 @@
+[+0.00s] DEBUG: Logging to /var/log/lightdm/lightdm.log
+[+0.00s] DEBUG: Starting Light Display Manager 1.33.1, UID=0 PID=633
+[+0.00s] DEBUG: Loading configuration dirs from /usr/share/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration dirs from /usr/local/share/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration dirs from /etc/xdg/lightdm/lightdm.conf.d
+[+0.00s] DEBUG: Loading configuration from /etc/lightdm/lightdm.conf
+[+0.00s] DEBUG: Registered seat module local
+[+0.00s] DEBUG: Registered seat module xremote
+[+0.00s] DEBUG: Using D-Bus name org.freedesktop.DisplayManager
+[+0.00s] DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+[+0.00s] DEBUG: Monitoring logind for seats
+[+0.00s] DEBUG: New seat added from logind: seat0
+[+0.00s] DEBUG: Seat seat0: Loading properties from config section Seat:*
+[+0.00s] DEBUG: Seat seat0: Starting
+[+0.00s] DEBUG: Seat seat0: Creating greeter session
+[+0.02s] DEBUG: Seat seat0: Creating display server of type x
+[+0.02s] DEBUG: Using VT 7
+[+0.02s] DEBUG: Seat seat0: Starting local X display on VT 7
+[+0.02s] DEBUG: XServer 0: Logging to /var/log/lightdm/x-0.log
+[+0.04s] DEBUG: XServer 0: Writing X server authority to /run/lightdm/root/:0
+[+0.04s] DEBUG: XServer 0: Launching X Server
+[+0.04s] DEBUG: Launching process 645: /usr/bin/X :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+[+0.04s] DEBUG: XServer 0: Waiting for ready signal from X server :0
+[+0.04s] DEBUG: Acquired bus name org.freedesktop.DisplayManager
+[+0.05s] DEBUG: Registering seat with bus path /org/freedesktop/DisplayManager/Seat0
+[+0.94s] DEBUG: Loading users from org.freedesktop.Accounts
+[+0.94s] DEBUG: User /org/freedesktop/Accounts/User1000 added
+[+13.64s] DEBUG: Got signal 10 from process 645
+[+13.64s] DEBUG: XServer 0: Got signal from X server :0
+[+13.64s] DEBUG: XServer 0: Connecting to XServer :0
+[+13.64s] DEBUG: Seat seat0: Display server ready, starting session authentication
+[+13.64s] DEBUG: Session pid=682: Started with service 'lightdm-greeter', username 'lightdm'
+[+13.75s] DEBUG: Session pid=682: Authentication complete with return value 0: Success
+[+13.75s] DEBUG: Seat seat0: Session authenticated, running command
+[+13.75s] DEBUG: Session pid=682: Running command /usr/bin/lightdm-gtk-greeter
+[+13.75s] DEBUG: Creating shared data directory /var/lib/lightdm-data/lightdm
+[+13.75s] DEBUG: Session pid=682: Logging to /var/log/lightdm/seat0-greeter.log
+[+14.60s] DEBUG: Activating VT 7
+[+14.60s] DEBUG: Activating login1 session c1
+[+14.60s] DEBUG: Seat seat0 changes active session to c1
+[+14.60s] DEBUG: Session c1 is already active
+[+14.60s] DEBUG: Seat seat0 changes active session to c1
+[+14.60s] DEBUG: Session c1 is already active
+[+15.10s] DEBUG: Greeter connected version=1.33.1 api=1 resettable=false
+[+16.01s] DEBUG: Greeter start authentication for testelek
+[+16.01s] DEBUG: Session pid=807: Started with service 'lightdm', username 'testelek'
+[+16.14s] DEBUG: Session pid=807: Got 1 message(s) from PAM
+[+16.14s] DEBUG: Prompt greeter with 1 message(s)
+[+25.22s] DEBUG: Continue authentication
+[+25.25s] DEBUG: Session pid=807: Authentication complete with return value 0: Success
+[+25.25s] DEBUG: Authenticate result for user testelek: Success
+[+25.25s] DEBUG: User testelek authorized
+[+25.63s] DEBUG: Greeter requests session xfce
+[+25.63s] DEBUG: Seat seat0: Stopping greeter; display server will be re-used for user session
+[+25.63s] DEBUG: Terminating login1 session c1
+[+25.64s] DEBUG: Session pid=682: Sending SIGTERM
+[+25.91s] DEBUG: Greeter closed communication channel
+[+25.91s] DEBUG: Session pid=682: Exited with return value 0
+[+25.91s] DEBUG: Seat seat0: Session stopped
+[+25.91s] DEBUG: Seat seat0: Greeter stopped, running session
+[+25.91s] DEBUG: Registering session with bus path /org/freedesktop/DisplayManager/Session0
+[+25.91s] DEBUG: Session pid=807: Running command /etc/lightdm/Xsession startxfce4
+[+25.91s] DEBUG: Creating shared data directory /var/lib/lightdm-data/testelek
+[+25.92s] DEBUG: Session pid=807: Logging to .xsession-errors
+[+26.46s] DEBUG: Activating VT 7
+[+26.46s] DEBUG: Activating login1 session 2
+[+26.46s] DEBUG: Seat seat0 changes active session to 
+[+26.46s] DEBUG: Seat seat0 changes active session to 2
+[+26.46s] DEBUG: Session 2 is already active
+[+26.46s] DEBUG: Seat seat0 changes active session to 2
+[+26.46s] DEBUG: Session 2 is already active

@@ -1,0 +1,11 @@
+COMMAND: bash -c 
+if command -v mhwd >/dev/null 2>&1; then
+    mhwd -li -d
+    echo
+    mhwd -l -d
+else
+    echo "mhwd command not found"
+fi
+
+=========================================
+mhwd command not found

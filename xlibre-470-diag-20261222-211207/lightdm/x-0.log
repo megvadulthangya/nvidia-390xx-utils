@@ -1,0 +1,36 @@
+
+XLibre X Server 1.25.2.3
+X Protocol Version 11, Revision 0
+Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+Kernel command line: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+Current version of pixman: 0.46.4
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.0.log", Time: Tue Dec 22 20:55:41 2026
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+(WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+(WW) [DRIVER BUG] calling internal function: xf86Msg()
+(WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+(WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+(WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+(WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+(WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+(WW) [DRIVER BUG] calling internal function: xf86Msg()
+(WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+(WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+(WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+(WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+(WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+(WW) [DRIVER BUG] calling internal function: xf86MsgVerb()
+(WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+(WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+(WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+(WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+(WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+pci id for fd 23: 10de:1380, driver (null)
+pci id for fd 24: 10de:1380, driver (null)
+pci id for fd 25: 10de:1380, driver (null)
+pci id for fd 24: 10de:1380, driver (null)
+pci id for fd 25: 10de:1380, driver (null)
