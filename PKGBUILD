@@ -11,7 +11,7 @@
 pkgbase=nvidia-390xx-utils-debian-based
 pkgname=('nvidia-390xx-utils-debian-based' 'opencl-nvidia-390xx-debian-based' 'nvidia-390xx-dkms-debian-based')
 pkgver=390.157
-pkgrel=10
+pkgrel=11
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
@@ -542,9 +542,10 @@ package_nvidia-390xx-utils-debian-based() {
     install -Dm644 "${srcdir}/nvidia-drm-outputclass.conf" \
         "${pkgdir}/usr/share/X11/xorg.conf.d/10-nvidia-drm-outputclass.conf"
 
-    # Explicit NVIDIA primary-screen layout (tested with XLibre and NVIDIA 390).
-    install -Dm644 "${srcdir}/90-nvidia-390xx.conf" \
-        "${pkgdir}/usr/share/X11/xorg.conf.d/90-nvidia-390xx.conf"
+    # Temporarily disabled: test dynamic nvidia-xconfig generation before
+    # deciding whether this static primary-screen layout should be installed.
+    # install -Dm644 "${srcdir}/90-nvidia-390xx.conf" \
+    #     "${pkgdir}/usr/share/X11/xorg.conf.d/90-nvidia-390xx.conf"
 
     # udev rules
     install -Dm644 "${srcdir}/nvidia-390xx.rules" \
