@@ -128,7 +128,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
 
 # SHA-256 checksums cover all source entries (11 fixed inputs and 90 patch files).
 sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
-            'aaf9a99c1e5a1d78d6cc2d0b4f5ced001972d77af723963330eac3b2b5c9514a'
+            '3aa010b52f91fab9815d79d57bcaac8c83160a62cd488fcfa3e7bde776dd1c3f'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
             'e30714f9b473d810c28763d067e0b85c75f86f23618d968b49b9d1fced9a1dd6'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
