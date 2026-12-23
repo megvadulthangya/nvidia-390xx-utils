@@ -1,0 +1,30 @@
+NVIDIA Xorg / hybrid-GPU diagnostic report
+Script version: 1.0
+Collected: 2026-12-23T18:40:04+01:00
+Test label: 340xx-hybrid-xfce-glx-missing
+Kernel: 7.3.9-arch1-1
+Hostname: archlinux
+User: uid=1000(testelek) gid=1000(testelek) csoportok=1000(testelek),998(wheel)
+
+=== OS ===
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archlinux.org/"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://gitlab.archlinux.org/groups/archlinux/-/issues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
+
+=== Boot ===
+ 18:40:04 up 10 min,  1 user,  load average: 0,95, 1,17, 0,71
+Boot ID: 7610777b-b37f-492a-bc93-e03afd0ffa5a
+
+=== Session ===
+XDG_SESSION_TYPE=x11
+DISPLAY=:0.0
+WAYLAND_DISPLAY=unset
+XDG_CURRENT_DESKTOP=XFCE

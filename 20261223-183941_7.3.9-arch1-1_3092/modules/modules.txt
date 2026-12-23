@@ -1,0 +1,144 @@
+=== NVIDIA and Intel-related loaded modules ===
+nvidia_uvm             57344  0
+nvidia              10596352  1 nvidia_uvm
+nvidia_340xx_wq        12288  1 nvidia
+i915                 5144576  3
+drm_buddy              12288  1 i915
+video                  81920  1 i915
+drm_display_helper    307200  1 i915
+
+=== NVIDIA module metadata ===
+--- modinfo nvidia ---
+filename:       /lib/modules/7.3.9-arch1-1/updates/dkms/nvidia.ko.zst
+alias:          char-major-195-*
+version:        340.108
+supported:      external
+license:        NVIDIA
+srcversion:     BA4C1DA5DCB77E69522E06D
+alias:          pci:v000010DEd00000E00sv*sd*bc04sc80i00*
+alias:          pci:v000010DEd00000AA3sv*sd*bc0Bsc40i00*
+alias:          pci:v000010DEd*sv*sd*bc03sc02i00*
+alias:          pci:v000010DEd*sv*sd*bc03sc00i00*
+depends:        nvidia-340xx-wq
+name:           nvidia
+retpoline:      Y
+vermagic:       7.3.9-arch1-1 SMP preempt mod_unload 
+sig_id:         PKCS#7
+signer:         DKMS module signing key
+sig_key:        5F:A2:F0:FB:B6:0F:17:F7:C9:FF:7D:65:36:48:F3:AF:1D:03:02:FC
+sig_hashalgo:   sha512
+signature:      45:4B:99:43:2D:7A:E7:6A:C6:D0:1B:77:10:A5:7F:6F:4E:F1:96:F1:
+		A4:4B:9A:B2:62:4F:B7:A3:F7:1B:97:88:1B:29:FD:3E:CD:84:98:AC:
+		E6:D9:5E:03:B8:DD:AB:27:C8:10:8F:BA:B6:1C:3A:00:A4:EC:3F:15:
+		D9:86:B2:7C:9C:D7:45:0D:7A:07:65:95:1A:E2:81:38:FB:92:59:85:
+		4B:BF:1D:56:BF:9B:55:EC:9C:72:8B:91:0B:2E:AA:EE:98:1D:9C:59:
+		C1:71:77:7A:A6:00:CB:B5:EB:55:49:89:34:B5:F1:B6:75:6C:FD:9E:
+		3E:A8:F1:5A:56:F3:2E:45:BC:DA:DC:99:67:CC:DF:FD:EB:6E:A3:DB:
+		D0:0D:A0:84:DF:5E:07:14:EC:BE:72:FF:3A:F1:05:3C:92:B3:6B:30:
+		B9:1E:E3:CC:BA:A6:2A:2D:25:F2:69:C3:00:96:FA:99:42:83:56:BC:
+		95:BB:5D:30:10:1F:73:EC:4F:15:F0:9D:CD:34:D7:C9:91:C4:57:0F:
+		D9:2E:79:30:1C:0D:7D:87:FC:43:23:F3:94:DD:0A:D6:21:83:4B:02:
+		E0:8A:A3:1F:18:35:58:6D:FE:5A:27:BD:E3:83:FE:15:2C:E6:2F:27:
+		B2:49:67:E8:DF:C9:56:D2:D2:98:00:B4:CC:DA:5D:0C
+parm:           NVreg_Mobile:int
+parm:           NVreg_ResmanDebugLevel:int
+parm:           NVreg_RmLogonRC:int
+parm:           NVreg_ModifyDeviceFiles:int
+parm:           NVreg_DeviceFileUID:int
+parm:           NVreg_DeviceFileGID:int
+parm:           NVreg_DeviceFileMode:int
+parm:           NVreg_RemapLimit:int
+parm:           NVreg_UpdateMemoryTypes:int
+parm:           NVreg_InitializeSystemMemoryAllocations:int
+parm:           NVreg_UsePageAttributeTable:int
+parm:           NVreg_MapRegistersEarly:int
+parm:           NVreg_RegisterForACPIEvents:int
+parm:           NVreg_CheckPCIConfigSpace:int
+parm:           NVreg_EnablePCIeGen3:int
+parm:           NVreg_EnableMSI:int
+parm:           NVreg_MemoryPoolSize:int
+parm:           NVreg_RegistryDwords:charp
+parm:           NVreg_RmMsg:charp
+parm:           NVreg_AssignGpus:charp
+--- modinfo nvidia_uvm ---
+filename:       /lib/modules/7.3.9-arch1-1/updates/dkms/nvidia-uvm.ko.zst
+supported:      external
+license:        MIT
+srcversion:     43198F8F5355561BEC035B4
+depends:        nvidia
+name:           nvidia_uvm
+retpoline:      Y
+vermagic:       7.3.9-arch1-1 SMP preempt mod_unload 
+sig_id:         PKCS#7
+signer:         DKMS module signing key
+sig_key:        5F:A2:F0:FB:B6:0F:17:F7:C9:FF:7D:65:36:48:F3:AF:1D:03:02:FC
+sig_hashalgo:   sha512
+signature:      38:6C:F9:A3:55:0A:01:44:13:48:B8:28:F5:86:1C:4A:F8:18:47:C6:
+		C2:40:DE:CA:BF:D9:C0:C3:DF:94:C0:EE:D7:74:32:9C:69:BE:81:AA:
+		20:BC:BB:83:A6:79:31:1D:E0:CB:98:A5:44:57:20:F9:33:93:1F:99:
+		10:A4:6D:33:CA:80:C0:15:04:35:C6:38:26:74:DB:0D:8B:7D:77:7F:
+		92:D9:2D:60:BB:40:58:F8:B2:BE:DA:DC:38:FC:3C:EC:D9:DF:07:A9:
+		4E:14:93:57:A4:BD:20:9D:05:3C:10:EC:A2:DE:44:86:13:1A:49:BF:
+		0A:1A:02:D0:20:2C:EE:28:27:EC:6F:F7:2A:6F:04:28:94:D6:B9:E6:
+		3D:9E:74:DA:98:F5:16:C1:25:05:6A:7B:7A:8F:E4:BF:B8:BE:DF:08:
+		36:F3:F0:92:B6:47:B6:07:3A:34:C9:89:8D:BD:F2:BE:A2:F6:24:A7:
+		48:D8:B0:B0:30:68:26:F2:38:D6:63:F0:70:76:69:0A:A3:CA:50:3B:
+		9C:B8:64:15:7F:08:56:5D:42:34:3B:A7:5A:45:0D:8B:7B:51:BA:E4:
+		A7:A8:5C:6E:BC:4C:3C:27:59:13:3F:E8:C5:60:A5:49:08:68:79:D5:
+		CE:FF:2E:76:CC:10:4E:B6:5A:4C:14:40:F5:65:2A:BF
+--- modinfo nvidia_drm ---
+modinfo: ERROR: Module alias nvidia_drm: No such file or directory.
+--- modinfo nvidia_modeset ---
+modinfo: ERROR: Module alias nvidia_modeset: No such file or directory.
+
+=== Module files ===
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/acpi/apei/ghes-nvidia.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/block/xen-blkback/xen-blkback.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/block/xen-blkfront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/char/tpm/xen-tpmfront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/gpu/drm/drm_exec.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/gpu/drm/i915/i915.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/gpu/drm/xe/xe.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/gpu/drm/xen/drm_xen_front.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/hid/hid-nvidia-shield.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/hwmon/pmbus/pxe1610.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/i2c/busses/i2c-nvidia-gpu.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/infiniband/sw/rxe/rdma_rxe.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/input/misc/xen-kbdfront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/i2c/lt6911uxe.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/rc/keymaps/rc-pixelview-002t.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/rc/keymaps/rc-pixelview-mk12.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/rc/keymaps/rc-pixelview-new.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/rc/keymaps/rc-pixelview.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/media/rc/keymaps/rc-winfast-usbii-deluxe.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/misc/mei/mei-txe.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/mmc/host/sdhci-xenon-driver.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/net/ethernet/qlogic/netxen/netxen_nic.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/net/phy/fixed_phy.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/net/xen-netback/xen-netback.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/net/xen-netfront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/pci/xen-pcifront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/platform/x86/nvidia-wmi-ec-backlight.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/platform/x86/tuxedo/nb04/tuxedo_nb04_wmi_ab.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/regulator/fixed.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/scsi/xen-scsifront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/usb/host/xen-hcd.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/usb/typec/altmodes/typec_nvidia.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/vfio/pci/xe/xe-vfio-pci.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/video/fbdev/xen-fbfront.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/watchdog/xen_wdt.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-acpi-processor.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-evtchn.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-front-pgdir-shbuf.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-gntalloc.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-gntdev.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-pciback/xen-pciback.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-privcmd.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xen-scsiback.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/drivers/xen/xenfs/xenfs.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/net/9p/9pnet_xen.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/sound/core/oss/snd-mixer-oss.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/kernel/sound/xen/snd_xen_front.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/updates/dkms/nvidia.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/updates/dkms/nvidia-uvm.ko.zst
+/usr/lib/modules/7.3.9-arch1-1/updates/dkms/nvidia-340xx-wq.ko.zst

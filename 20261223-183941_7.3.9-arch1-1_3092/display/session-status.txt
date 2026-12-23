@@ -1,0 +1,47 @@
+=== Connector to GPU mapping ===
+card0-Unknown-1:
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/driver
+connected
+card1-DP-1:
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+disconnected
+card1-HDMI-A-1:
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+disconnected
+card1-HDMI-A-2:
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+disconnected
+
+=== Display-manager status ===
+● lightdm.service - Light Display Manager
+     Loaded: loaded (/usr/lib/systemd/system/lightdm.service; enabled; preset: disabled)
+     Active: active (running) since Wed 2026-12-23 18:30:13 CET; 9min ago
+ Invocation: 8f83ce792e1e4587a34a48fa08a3348a
+       Docs: man:lightdm(1)
+   Main PID: 632 (lightdm)
+      Tasks: 19 (limit: 38205)
+     Memory: 304.2M (peak: 305M)
+        CPU: 11.731s
+     CGroup: /system.slice/lightdm.service
+             ├─632 /usr/bin/lightdm
+             └─645 /usr/lib/Xorg :0 -seat seat0 -auth /run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+
+dec 23 18:30:17 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 18:30:17 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 18:30:25 archlinux Xorg[645]: Xorg :0[645]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 18:30:27 archlinux lightdm[677]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)
+dec 23 18:30:31 archlinux lightdm[805]: pam_unix(lightdm:session): session opened for user testelek(uid=1000) by testelek(uid=0)
+
+=== Failed units ===
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
