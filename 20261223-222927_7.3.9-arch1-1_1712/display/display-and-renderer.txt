@@ -1,0 +1,71 @@
+=== DRM cards ===
+--- card0 ---
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+/sys/bus/platform/drivers/simple-framebuffer
+--- card0-Unknown-1 ---
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/driver
+--- card1 ---
+/sys/devices/pci0000:00/0000:00:02.0
+/sys/bus/pci/drivers/i915
+--- card1-DP-1 ---
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+--- card1-HDMI-A-1 ---
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+--- card1-HDMI-A-2 ---
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1
+/sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+--- card2 ---
+/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+/sys/bus/pci/drivers/nvidia
+
+=== DRM connectors and link status ===
+--- card0-Unknown-1 ---
+status: connected
+enabled: enabled
+dpms: On
+modes:
+1024x768
+--- card1-DP-1 ---
+status: disconnected
+enabled: disabled
+dpms: Off
+modes:
+--- card1-HDMI-A-1 ---
+status: disconnected
+enabled: disabled
+dpms: Off
+modes:
+--- card1-HDMI-A-2 ---
+status: disconnected
+enabled: disabled
+dpms: Off
+modes:
+
+=== XRandR ===
+Screen 0: minimum 320 x 200, current 1024 x 768, maximum 4096 x 4096
+None-1 connected 1024x768+0+0 (normal left inverted right x axis y axis) 0mm x 0mm
+   1024x768      60.00*+
+
+Providers: number : 2
+Provider 0: id: 0x40 cap: 0x2, Sink Output crtcs: 1 outputs: 1 associated providers: 0 name:modesetting
+Provider 1: id: 0x66 cap: 0x2, Sink Output crtcs: 3 outputs: 3 associated providers: 0 name:modesetting
+
+=== GLX renderer ===
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Error: couldn't find RGB GLX visual or fbconfig
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+Xlib:  extension "GLX" missing on display ":0.0".
+name of display: :0.0
+
+
+=== OpenGL vendor / renderer / version via glxinfo ===

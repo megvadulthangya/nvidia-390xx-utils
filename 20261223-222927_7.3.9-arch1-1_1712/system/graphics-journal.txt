@@ -1,0 +1,182 @@
+=== Current boot kernel journal: graphics-related ===
+dec 23 22:23:39 archlinux kernel: ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+dec 23 22:23:39 archlinux kernel: ACPI: bus type drm_connector registered
+dec 23 22:23:39 archlinux kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+dec 23 22:23:39 archlinux kernel: fbcon: Deferring console take-over
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: enabling device (0000 -> 0003)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Found kabylake (device ID 5912) integrated display version 9.00 stepping C0
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/kbl_dmc_ver1_04.bin (v1.4)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] [ENCODER:113:DDI A/PHY A] failed to retrieve link info, disabling eDP
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Registered 3 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+dec 23 22:23:39 archlinux systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: loading out-of-tree module taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+dec 23 22:23:39 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia: module license taints kernel.
+dec 23 22:23:39 archlinux kernel: Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+dec 23 22:23:39 archlinux kernel:  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:43 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:43 archlinux kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+
+=== Current boot system journal: display-manager / Xorg / graphics ===
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: platform willing to grant [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: enabling device (0000 -> 0003)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Found kabylake (device ID 5912) integrated display version 9.00 stepping C0
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/kbl_dmc_ver1_04.bin (v1.4)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] [ENCODER:113:DDI A/PHY A] failed to retrieve link info, disabling eDP
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Registered 3 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: loading out-of-tree module taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+dec 23 22:23:39 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia: module license taints kernel.
+dec 23 22:23:39 archlinux kernel: Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+dec 23 22:23:39 archlinux kernel:  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux systemd-modules-load[317]: Inserted module 'nvidia_uvm'
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:41 archlinux (udev-worker)[385]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:43 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:44 archlinux (udev-worker)[408]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: 
+                                     XLibre X Server 1.25.2
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: .3
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: 
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Kernel command line:
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=sub
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: vol=@ rw rootfstype=btrfs quiet splash
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Current version of pixman: 0.46.4
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Markers:
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (--) probed,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (**) from config file,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) default setting,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (++) from command line,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (!!) notice,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (II) informational,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (WW) warning,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (EE) error,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (NI) not implemented,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (??) unknown.
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Log file: "/var/log/Xorg.0.log", Time: Wed Dec 23 22:24:17 2026
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: ================ WARNING WARNING WARNING WARNING ================
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: This server has a video driver ABI version of 25.2 that this
+                                     http://www.nvidia.com/ for driver updates or downgrade to an X
+                                     server with a supported driver ABI.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: =================================================================
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: The driver will continue to load, but may behave strangely.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: This driver was compiled against the X.Org server SDK from commit e6ef2b12404dfec7f23592a3524d2a63d9d25802 and may not be compatible with the final version of this SDK.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86MsgVerb()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:32 archlinux lightdm[680]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)
+dec 23 22:24:32 archlinux systemd-logind[573]: New session 'c1' of user 'lightdm' with class 'greeter' and type 'x11'.
+dec 23 22:24:32 archlinux (systemd)[711]: pam_unix(systemd-user:session): session opened for user lightdm(uid=967) by lightdm(uid=0)
+dec 23 22:24:32 archlinux systemd-logind[573]: New session '1' of user 'lightdm' with class 'manager-early' and type 'unspecified'.
+dec 23 22:24:33 archlinux systemd[1]: Started Session c1 of User lightdm.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 680 (lightdm) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 720 (lightdm-gtk-gre) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: Stopping Session c1 of User lightdm...
+dec 23 22:24:36 archlinux lightdm[680]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+dec 23 22:24:36 archlinux systemd[1]: Stopped Session c1 of User lightdm.
+dec 23 22:24:36 archlinux lightdm[818]: pam_unix(lightdm:session): session opened for user testelek(uid=1000) by testelek(uid=0)
+dec 23 22:24:42 archlinux xfce4-notifyd[1019]: Xlib:  extension "GLX" missing on display ":0".
+dec 23 22:24:46 archlinux (sd-pam)[713]: pam_unix(systemd-user:session): session closed for user lightdm
+
+=== dmesg graphics-related ===
+[    0.242938] [      T1] ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+[    0.384633] [      T1] ACPI: bus type drm_connector registered
+[    0.414999] [      T1] Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+[    0.415147] [      T1] simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+[    0.415159] [      T1] [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+[    0.416031] [      T1] simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+[    1.944155] [    T162] i915 0000:00:02.0: enabling device (0000 -> 0003)
+[    1.944277] [    T162] i915 0000:00:02.0: [drm] Found kabylake (device ID 5912) integrated display version 9.00 stepping C0
+[    1.948651] [     T11] i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/kbl_dmc_ver1_04.bin (v1.4)
+[    3.572419] [    T162] i915 0000:00:02.0: [drm] [ENCODER:113:DDI A/PHY A] failed to retrieve link info, disabling eDP
+[    3.574238] [    T162] i915 0000:00:02.0: [drm] Registered 3 planes with drm panic
+[    3.574242] [    T162] [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+[    3.585615] [    T162] i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+[    9.758272] [      T1] systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[    9.759200] [      T1] systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   10.216593] [    T317] nvidia_340xx_wq: loading out-of-tree module taints kernel.
+[   10.216599] [    T317] nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+[   10.778823] [    T317] nvidia: module license 'NVIDIA' taints kernel.
+[   10.778828] [    T317] nvidia: module license taints kernel.
+[   10.803975] [    T317] Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+[   10.804019] [    T317]  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+[   10.804136] [    T317]  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+[   10.804232] [    T317]  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+[   10.804801] [    T317] nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+[   10.804964] [    T317] [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+[   10.804971] [    T317] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+[   10.849116] [    T317] nvidia_uvm: Loaded the UVM driver, major device number 239
+[   13.943985] [    T343] i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+[   14.906827] [     T67] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[   15.104590] [    T413] RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+[   15.371571] [    T404] r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+[   15.422631] [    T384] snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+[   15.884024] [    T343] input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+[   15.884086] [    T343] input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+[   15.884144] [    T343] input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+[   15.884200] [    T343] input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20

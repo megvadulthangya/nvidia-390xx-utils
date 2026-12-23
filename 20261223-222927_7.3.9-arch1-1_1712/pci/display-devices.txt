@@ -1,0 +1,69 @@
+=== PCI display controllers ===
+00:02.0 Display controller [0380]: Intel Corporation Kaby Lake-S GT2 [HD Graphics 630] [8086:5912] (rev 04)
+	DeviceName:  Onboard IGD
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:d000]
+	Kernel driver in use: i915
+	Kernel modules: i915
+--
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] [10de:1380] (rev a2)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia
+01:00.1 Audio device [0403]: NVIDIA Corporation GM107 High Definition Audio Controller [GeForce 940MX] [10de:0fbc] (rev a1)
+
+=== Full VGA/3D PCI detail ===
+00:02.0 Display controller [0380]: Intel Corporation Kaby Lake-S GT2 [HD Graphics 630] [8086:5912] (rev 04)
+	DeviceName:  Onboard IGD
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:d000]
+	Kernel driver in use: i915
+	Kernel modules: i915
+00:02.0 Display controller: Intel Corporation Kaby Lake-S GT2 [HD Graphics 630] (rev 04)
+	DeviceName:  Onboard IGD
+	Subsystem: Gigabyte Technology Co., Ltd Device d000
+	Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx+
+	Status: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-
+	Latency: 0, Cache Line Size: 64 bytes
+	Interrupts: pin B disabled, MSI(X) routed to IRQ 133
+	Region 0: Memory at f5000000 (64-bit, non-prefetchable) [size=16M]
+	Region 2: Memory at d0000000 (64-bit, prefetchable) [size=256M]
+	Region 4: I/O ports at f000 [size=64]
+	Capabilities: <access denied>
+	Kernel driver in use: i915
+	Kernel modules: i915
+
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] [10de:1380] (rev a2)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:36ca]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia
+01:00.0 VGA compatible controller: NVIDIA Corporation GM107 [GeForce GTX 750 Ti] (rev a2) (prog-if 00 [VGA controller])
+	Subsystem: Gigabyte Technology Co., Ltd Device 36ca
+	Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx-
+	Status: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-
+	Latency: 0, Cache Line Size: 64 bytes
+	Interrupts: pin B routed to IRQ 16
+	Region 0: Memory at f6000000 (32-bit, non-prefetchable) [size=16M]
+	Region 1: Memory at e0000000 (64-bit, prefetchable) [size=256M]
+	Region 3: Memory at f0000000 (64-bit, prefetchable) [size=32M]
+	Region 5: I/O ports at e000 [size=128]
+	Expansion ROM at 000c0000 [disabled] [size=128K]
+	Capabilities: <access denied>
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia
+
+
+=== PCI sysfs display controllers ===
+--- 0000:00:02.0 ---
+class: 0x038000
+vendor: 0x8086
+device: 0x5912
+subsystem_vendor: 0x1458
+subsystem_device: 0xd000
+driver: /sys/bus/pci/drivers/i915
+--- 0000:01:00.0 ---
+class: 0x030000
+vendor: 0x10de
+device: 0x1380
+subsystem_vendor: 0x1458
+subsystem_device: 0x36ca
+boot_vga: 1
+driver: /sys/bus/pci/drivers/nvidia

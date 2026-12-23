@@ -1,0 +1,254 @@
+=== Xorg logs ===
+
+--- /var/log/Xorg.0.log ---
+grep: /var/log/Xorg.0.log: Engedély megtagadva
+
+--- /var/log/Xorg.1.log ---
+12:	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+16:[2026-12-19 20:48:06] (==) No Layout section.  Using the first Screen section.
+17:[2026-12-19 20:48:06] (==) No screen section available. Using defaults.
+18:[2026-12-19 20:48:06] (**) |-->Screen "Default Screen Section" (0)
+20:[2026-12-19 20:48:06] (==) No monitor specified for screen "Default Screen Section".
+24:[2026-12-19 20:48:06] (==) Automatically adding GPU devices
+25:[2026-12-19 20:48:06] (==) Automatically binding GPU devices
+27:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/misc" does not exist.
+29:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/TTF" does not exist.
+31:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/OTF" does not exist.
+33:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/Type1" does not exist.
+35:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/100dpi" does not exist.
+37:[2026-12-19 20:48:06] (WW) The directory "/usr/share/fonts/75dpi" does not exist.
+44:[2026-12-19 20:48:06] (II) Module ABI versions:
+55:[2026-12-19 20:48:06] (II) LoadModule: "glx"
+56:[2026-12-19 20:48:06] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+57:[2026-12-19 20:48:06] (II) Module glx: vendor="X.Org Foundation"
+59:[2026-12-19 20:48:06] 	ABI class: X.Org Server Extension, version 11.0
+60:[2026-12-19 20:48:06] (==) Matched modesetting as autoconfigured driver 0
+64:[2026-12-19 20:48:06] (II) LoadModule: "modesetting"
+65:[2026-12-19 20:48:06] (II) Loading /usr/lib/xorg/modules/drivers/modesetting_drv.so
+66:[2026-12-19 20:48:06] (II) Module modesetting: vendor="X.Org Foundation"
+69:[2026-12-19 20:48:06] 	ABI class: X.Org Video Driver, version 28.0
+70:[2026-12-19 20:48:06] (II) LoadModule: "fbdev"
+71:[2026-12-19 20:48:06] (WW) Warning, couldn't open module fbdev
+72:[2026-12-19 20:48:06] (EE) Failed to load module "fbdev" (module does not exist, 0)
+73:[2026-12-19 20:48:06] (II) LoadModule: "vesa"
+74:[2026-12-19 20:48:06] (WW) Warning, couldn't open module vesa
+75:[2026-12-19 20:48:06] (EE) Failed to load module "vesa" (module does not exist, 0)
+76:[2026-12-19 20:48:06] (II) modesetting: Driver for Modesetting Kernel Drivers: kms
+77:[2026-12-19 20:48:06] (II) modeset(0): using drv /dev/dri/card0
+78:[2026-12-19 20:48:06] (II) modeset(0): Creating default Display subsection in Screen section
+79:	"Default Screen Section" for depth/fbbpp 24/32
+80:[2026-12-19 20:48:06] (==) modeset(0): Depth 24, (==) framebuffer bpp 32
+81:[2026-12-19 20:48:06] (==) modeset(0): RGB weight 888
+82:[2026-12-19 20:48:06] (==) modeset(0): Default visual is TrueColor
+83:[2026-12-19 20:48:06] (==) modeset(0): Cursor size optimization: disabled
+84:[2026-12-19 20:48:06] (II) Loading sub module "glamoregl"
+85:[2026-12-19 20:48:06] (II) LoadModule: "glamoregl"
+86:[2026-12-19 20:48:06] (II) Loading /usr/lib/xorg/modules/libglamoregl.so
+89:[2026-12-19 20:48:06] 	ABI class: X.Org ANSI C Emulation, version 0.4
+90:[2026-12-19 20:48:06] (II) modeset(0): glamor: Using OpenGL 4.3 context.
+91:[2026-12-19 20:48:06] (II) modeset(0): glamor X acceleration enabled on NV117
+92:[2026-12-19 20:48:06] (II) modeset(0): glamor initialized
+93:[2026-12-19 20:48:06] (==) modeset(0): VariableRefresh: disabled
+94:[2026-12-19 20:48:06] (==) modeset(0): AsyncFlipSecondaries: disabled
+95:[2026-12-19 20:48:06] (II) modeset(0): Atomic modesetting disabled
+96:[2026-12-19 20:48:06] (II) modeset(0): TearFree: enabled
+97:[2026-12-19 20:48:06] (II) modeset(0): Output DVI-I-1 has no monitor section
+98:[2026-12-19 20:48:06] (II) modeset(0): Output DVI-D-1 has no monitor section
+99:[2026-12-19 20:48:06] (II) modeset(0): Output HDMI-1 has no monitor section
+100:[2026-12-19 20:48:06] (II) modeset(0): Output HDMI-2 has no monitor section
+101:[2026-12-19 20:48:06] (II) modeset(0): EDID for output DVI-I-1
+102:[2026-12-19 20:48:06] (II) modeset(0): EDID for output DVI-D-1
+103:[2026-12-19 20:48:06] (II) modeset(0): Manufacturer: ACI  Model: 26a3  Serial#: 1402
+104:[2026-12-19 20:48:06] (II) modeset(0): Year: 2009  Week: 7
+105:[2026-12-19 20:48:06] (II) modeset(0): EDID Version: 1.3
+106:[2026-12-19 20:48:06] (II) modeset(0): Digital Display Input
+107:[2026-12-19 20:48:06] (II) modeset(0): Max Image Size [cm]: horiz.: 55  vert.: 34
+108:[2026-12-19 20:48:06] (II) modeset(0): Gamma: 2.20
+109:[2026-12-19 20:48:06] (II) modeset(0): DPMS capabilities: Off
+110:[2026-12-19 20:48:06] (II) modeset(0): Supported color encodings: RGB 4:4:4 YCrCb 4:4:4 
+111:[2026-12-19 20:48:06] (II) modeset(0): First detailed timing is preferred mode
+112:[2026-12-19 20:48:06] (II) modeset(0): redX: 0.640 redY: 0.352   greenX: 0.287 greenY: 0.628
+113:[2026-12-19 20:48:06] (II) modeset(0): blueX: 0.144 blueY: 0.075   whiteX: 0.312 whiteY: 0.328
+114:[2026-12-19 20:48:06] (II) modeset(0): Supported established timings:
+115:[2026-12-19 20:48:06] (II) modeset(0): 720x400@70Hz
+116:[2026-12-19 20:48:06] (II) modeset(0): 640x480@60Hz
+117:[2026-12-19 20:48:06] (II) modeset(0): 640x480@67Hz
+118:[2026-12-19 20:48:06] (II) modeset(0): 640x480@72Hz
+119:[2026-12-19 20:48:06] (II) modeset(0): 640x480@75Hz
+120:[2026-12-19 20:48:06] (II) modeset(0): 800x600@56Hz
+121:[2026-12-19 20:48:06] (II) modeset(0): 800x600@60Hz
+122:[2026-12-19 20:48:06] (II) modeset(0): 800x600@72Hz
+123:[2026-12-19 20:48:06] (II) modeset(0): 800x600@75Hz
+124:[2026-12-19 20:48:06] (II) modeset(0): 832x624@75Hz
+125:[2026-12-19 20:48:06] (II) modeset(0): 1024x768@60Hz
+126:[2026-12-19 20:48:06] (II) modeset(0): 1024x768@70Hz
+127:[2026-12-19 20:48:06] (II) modeset(0): 1024x768@75Hz
+128:[2026-12-19 20:48:06] (II) modeset(0): 1280x1024@75Hz
+129:[2026-12-19 20:48:06] (II) modeset(0): Manufacturer's mask: 0
+130:[2026-12-19 20:48:06] (II) modeset(0): Supported standard timings:
+131:[2026-12-19 20:48:06] (II) modeset(0): #0: hsize: 1152  vsize 864  refresh: 75  vid: 20337
+132:[2026-12-19 20:48:06] (II) modeset(0): #2: hsize: 1280  vsize 960  refresh: 60  vid: 16513
+133:[2026-12-19 20:48:06] (II) modeset(0): #3: hsize: 1280  vsize 1024  refresh: 60  vid: 32897
+134:[2026-12-19 20:48:06] (II) modeset(0): #4: hsize: 1440  vsize 900  refresh: 60  vid: 149
+135:[2026-12-19 20:48:06] (II) modeset(0): #5: hsize: 1680  vsize 1050  refresh: 60  vid: 179
+136:[2026-12-19 20:48:06] (II) modeset(0): Supported detailed timing:
+137:[2026-12-19 20:48:06] (II) modeset(0): clock: 154.0 MHz   Image Size:  550 x 340 mm
+138:[2026-12-19 20:48:06] (II) modeset(0): h_active: 1920  h_sync: 1968  h_sync_end 2000 h_blank_end 2080 h_border: 0
+139:[2026-12-19 20:48:06] (II) modeset(0): v_active: 1200  v_sync: 1203  v_sync_end 1209 v_blanking: 1235 v_border: 0
+140:[2026-12-19 20:48:06] (II) modeset(0): Serial No: 92LMTC001402
+141:[2026-12-19 20:48:06] (II) modeset(0): Ranges: V min: 50 V max: 75 Hz, H min: 30 H max: 85 kHz, PixClock max 175 MHz
+142:[2026-12-19 20:48:06] (II) modeset(0): Monitor name: ASUS VK266H
+143:[2026-12-19 20:48:06] (II) modeset(0): EDID (in hex):
+144:[2026-12-19 20:48:06] (II) modeset(0): 	00ffffffffffff000469a3267a050000
+145:[2026-12-19 20:48:06] (II) modeset(0): 	07130103803722782acbd0a35a49a024
+146:[2026-12-19 20:48:06] (II) modeset(0): 	135054bfef00714f0101814081809500
+147:[2026-12-19 20:48:06] (II) modeset(0): 	b30001010101283c80a070b023403020
+148:[2026-12-19 20:48:06] (II) modeset(0): 	360026542100001a000000ff0039324c
+149:[2026-12-19 20:48:06] (II) modeset(0): 	4d54433030313430320a000000fd0032
+150:[2026-12-19 20:48:06] (II) modeset(0): 	4b1e5511000a202020202020000000fc
+151:[2026-12-19 20:48:06] (II) modeset(0): 	004153555320564b323636480a200000
+152:[2026-12-19 20:48:06] (II) modeset(0): Printing probed modes for output DVI-D-1
+153:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1920x1200"x60.0  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.0 kHz eP)
+154:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1920x1080"x60.0  138.54  1920 1968 2000 2080  1080 1083 1088 1111 +hsync -vsync (66.6 kHz d)
+155:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1600x1200"x60.0  161.87  1600 1664 1856 2160  1200 1201 1204 1250 +hsync +vsync (74.9 kHz d)
+156:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1680x1050"x60.0  119.13  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz d)
+157:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1680x1050"x59.9  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz e)
+158:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1400x1050"x60.0  121.95  1400 1488 1640 1880  1050 1052 1064 1082 +hsync +vsync (64.9 kHz d)
+159:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1600x900"x60.0   97.70  1600 1648 1680 1760  900 903 908 926 +hsync -vsync (55.5 kHz d)
+160:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x1024"x75.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+161:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x1024"x60.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+162:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x1024"x60.0  107.87  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.9 kHz d)
+163:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1440x900"x59.9   88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.5 kHz e)
+164:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1400x900"x60.0   86.60  1400 1448 1480 1560  900 903 913 926 +hsync -vsync (55.5 kHz d)
+165:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x960"x60.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+166:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x960"x60.0  107.91  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz d)
+167:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1440x810"x60.0  151.81  1440 1464 1480 1520  810 811 814 833 doublescan +hsync -vsync (99.9 kHz d)
+168:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1368x768"x60.0   72.37  1368 1416 1448 1528  768 771 781 790 +hsync -vsync (47.4 kHz d)
+169:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x800"x60.0   71.05  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz d)
+170:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1152x864"x75.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+171:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1152x864"x60.0   86.33  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (54.0 kHz d)
+172:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1280x720"x60.0   63.97  1280 1328 1360 1440  720 723 728 741 +hsync -vsync (44.4 kHz d)
+173:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1024x768"x75.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+174:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1024x768"x70.1   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+175:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1024x768"x60.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+176:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1024x768"x60.0   64.94  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.3 kHz d)
+177:[2026-12-19 20:48:06] (II) modeset(0): Modeline "960x720"x60.0  116.90  960 1024 1128 1300  720 720 722 750 doublescan -hsync +vsync (89.9 kHz d)
+178:[2026-12-19 20:48:06] (II) modeset(0): Modeline "928x696"x60.0  108.97  928 976 1088 1264  696 696 698 719 doublescan -hsync +vsync (86.2 kHz d)
+179:[2026-12-19 20:48:06] (II) modeset(0): Modeline "896x672"x60.0  102.29  896 960 1060 1224  672 672 674 697 doublescan -hsync +vsync (83.6 kHz d)
+180:[2026-12-19 20:48:06] (II) modeset(0): Modeline "1024x576"x60.0   42.09  1024 1072 1104 1184  576 579 584 593 +hsync -vsync (35.5 kHz d)
+181:[2026-12-19 20:48:06] (II) modeset(0): Modeline "960x600"x60.0   76.94  960 984 1000 1040  600 601 604 617 doublescan +hsync -vsync (74.0 kHz d)
+182:[2026-12-19 20:48:06] (II) modeset(0): Modeline "832x624"x74.6   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+183:[2026-12-19 20:48:06] (II) modeset(0): Modeline "832x624"x60.0   46.06  832 864 928 1152  624 625 628 667 -hsync -vsync (40.0 kHz d)
+184:[2026-12-19 20:48:06] (II) modeset(0): Modeline "960x540"x60.0   37.33  960 1008 1040 1120  540 543 548 556 +hsync -vsync (33.3 kHz d)
+185:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x600"x72.2   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+186:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x600"x75.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+187:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x600"x60.3   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+188:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x600"x60.0   38.37  800 824 896 1024  600 601 603 625 +hsync +vsync (37.5 kHz d)
+189:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x600"x56.2   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+190:[2026-12-19 20:48:06] (II) modeset(0): Modeline "840x525"x60.0   59.57  840 864 880 920  525 526 529 540 doublescan +hsync -vsync (64.7 kHz d)
+191:[2026-12-19 20:48:06] (II) modeset(0): Modeline "864x486"x60.0   30.69  864 912 944 1024  486 489 494 500 +hsync -vsync (30.0 kHz d)
+192:[2026-12-19 20:48:06] (II) modeset(0): Modeline "700x525"x60.0   60.97  700 744 820 940  525 526 532 541 doublescan +hsync +vsync (64.9 kHz d)
+193:[2026-12-19 20:48:06] (II) modeset(0): Modeline "800x450"x60.0   48.85  800 824 840 880  450 451 454 463 doublescan +hsync -vsync (55.5 kHz d)
+194:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x512"x60.0   53.94  640 664 720 844  512 512 514 533 doublescan +hsync +vsync (63.9 kHz d)
+195:[2026-12-19 20:48:06] (II) modeset(0): Modeline "700x450"x60.0   43.30  700 724 740 780  450 451 456 463 doublescan +hsync -vsync (55.5 kHz d)
+196:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x480"x75.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+197:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x480"x72.8   31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.9 kHz e)
+198:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x480"x66.7   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+199:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x480"x60.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz d)
+200:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x480"x59.9   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+201:[2026-12-19 20:48:06] (II) modeset(0): Modeline "720x405"x60.0   22.10  720 768 800 880  405 408 413 419 +hsync -vsync (25.1 kHz d)
+202:[2026-12-19 20:48:06] (II) modeset(0): Modeline "720x400"x70.1   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+203:[2026-12-19 20:48:06] (II) modeset(0): Modeline "684x384"x60.0   36.18  684 708 724 764  384 385 390 395 doublescan +hsync -vsync (47.4 kHz d)
+204:[2026-12-19 20:48:06] (II) modeset(0): Modeline "576x432"x60.0   43.16  576 608 672 800  432 432 434 450 doublescan +hsync +vsync (54.0 kHz d)
+205:[2026-12-19 20:48:06] (II) modeset(0): Modeline "640x360"x60.0   17.94  640 688 720 800  360 363 368 374 +hsync -vsync (22.4 kHz d)
+206:[2026-12-19 20:48:06] (II) modeset(0): Modeline "512x384"x60.0   32.47  512 524 592 672  384 385 388 403 doublescan -hsync -vsync (48.3 kHz d)
+207:[2026-12-19 20:48:06] (II) modeset(0): Modeline "512x288"x60.0   21.01  512 536 552 592  288 289 292 296 doublescan +hsync -vsync (35.5 kHz d)
+208:[2026-12-19 20:48:06] (II) modeset(0): Modeline "416x312"x60.0   23.00  416 432 464 576  312 312 314 333 doublescan -hsync -vsync (39.9 kHz d)
+209:[2026-12-19 20:48:06] (II) modeset(0): Modeline "480x270"x60.0   18.67  480 504 520 560  270 271 274 278 doublescan +hsync -vsync (33.3 kHz d)
+210:[2026-12-19 20:48:06] (II) modeset(0): Modeline "400x300"x60.0   19.15  400 412 448 512  300 300 301 312 doublescan +hsync +vsync (37.4 kHz d)
+211:[2026-12-19 20:48:06] (II) modeset(0): Modeline "432x243"x60.0   15.35  432 456 472 512  243 244 247 250 doublescan +hsync -vsync (30.0 kHz d)
+212:[2026-12-19 20:48:06] (II) modeset(0): Modeline "320x240"x60.0   12.56  320 328 376 400  240 245 246 262 doublescan -hsync -vsync (31.4 kHz d)
+213:[2026-12-19 20:48:06] (II) modeset(0): Modeline "360x202"x60.0   11.03  360 384 400 440  202 204 206 209 doublescan +hsync -vsync (25.1 kHz d)
+214:[2026-12-19 20:48:06] (II) modeset(0): Modeline "320x180"x60.0    8.97  320 344 360 400  180 181 184 187 doublescan +hsync -vsync (22.4 kHz d)
+215:[2026-12-19 20:48:06] (II) modeset(0): EDID for output HDMI-1
+216:[2026-12-19 20:48:06] (II) modeset(0): EDID for output HDMI-2
+217:[2026-12-19 20:48:06] (II) modeset(0): Output DVI-I-1 disconnected
+218:[2026-12-19 20:48:06] (II) modeset(0): Output DVI-D-1 connected
+219:[2026-12-19 20:48:06] (II) modeset(0): Output HDMI-1 disconnected
+220:[2026-12-19 20:48:06] (II) modeset(0): Output HDMI-2 disconnected
+221:[2026-12-19 20:48:06] (II) modeset(0): Using exact sizes for initial modes
+222:[2026-12-19 20:48:06] (II) modeset(0): Output DVI-D-1 using initial mode 1920x1200 +0+0
+223:[2026-12-19 20:48:06] (==) modeset(0): Using gamma correction (1.0, 1.0, 1.0)
+224:[2026-12-19 20:48:06] (==) modeset(0): DPI set to (96, 96)
+225:[2026-12-19 20:48:06] (II) Loading sub module "fb"
+226:[2026-12-19 20:48:06] (II) LoadModule: "fb"
+228:[2026-12-19 20:48:06] (==) modeset(0): Backing store enabled
+229:[2026-12-19 20:48:06] (==) modeset(0): Silken mouse enabled
+230:[2026-12-19 20:48:06] (II) modeset(0): Initializing kms color map for depth 24, 8 bpc.
+231:[2026-12-19 20:48:06] (==) modeset(0): DPMS enabled
+232:[2026-12-19 20:48:06] (II) modeset(0): [DRI2] Setup complete
+233:[2026-12-19 20:48:06] (II) modeset(0): [DRI2]   DRI driver: nouveau
+234:[2026-12-19 20:48:06] (II) modeset(0): [DRI2]   VDPAU driver: nouveau
+250:[2026-12-19 20:48:06] (II) Initializing extension MIT-SCREEN-SAVER
+259:[2026-12-19 20:48:06] (II) Initializing extension GLX
+260:[2026-12-19 20:48:06] (II) AIGLX: Loaded and initialized nouveau
+261:[2026-12-19 20:48:06] (II) GLX: Initialized DRI2 GL provider for screen 0
+266:[2026-12-19 20:48:06] (II) modeset(0): Damage tracking initialized
+267:[2026-12-19 20:48:06] (II) modeset(0): Setting screen physical size to 508 x 317
+268:[2026-12-19 20:48:06] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event15)
+271:[2026-12-19 20:48:06] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event16)
+274:[2026-12-19 20:48:06] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event17)
+277:[2026-12-19 20:48:06] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event18)
+283:[2026-12-19 20:48:06] (II) LoadModule: "libinput"
+284:[2026-12-19 20:48:06] (II) Loading /usr/lib/xorg/modules/input/libinput_drv.so
+288:[2026-12-19 20:48:06] 	ABI class: X.Org XInput driver, version 26.0
+452:[2026-12-19 20:48:07] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event19)
+455:[2026-12-19 20:48:07] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event20)
+458:[2026-12-19 20:48:07] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event21)
+461:[2026-12-19 20:48:07] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event22)
+464:[2026-12-19 20:48:07] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event23)
+540:[2026-12-19 20:48:07] (II) modeset(0): EDID vendor "ACI", prod id 9891
+541:[2026-12-19 20:48:07] (II) modeset(0): Using EDID range info for horizontal sync
+542:[2026-12-19 20:48:07] (II) modeset(0): Using EDID range info for vertical refresh
+543:[2026-12-19 20:48:07] (II) modeset(0): Printing DDC gathered Modelines:
+544:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1920x1200"x0.0  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.0 kHz eP)
+545:[2026-12-19 20:48:07] (II) modeset(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+546:[2026-12-19 20:48:07] (II) modeset(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+547:[2026-12-19 20:48:07] (II) modeset(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+548:[2026-12-19 20:48:07] (II) modeset(0): Modeline "640x480"x0.0   31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.9 kHz e)
+549:[2026-12-19 20:48:07] (II) modeset(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+550:[2026-12-19 20:48:07] (II) modeset(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+551:[2026-12-19 20:48:07] (II) modeset(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+552:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+553:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+554:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+555:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+556:[2026-12-19 20:48:07] (II) modeset(0): Modeline "832x624"x0.0   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+557:[2026-12-19 20:48:07] (II) modeset(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+558:[2026-12-19 20:48:07] (II) modeset(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+559:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+560:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+561:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+562:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1440x900"x0.0   88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.5 kHz e)
+563:[2026-12-19 20:48:07] (II) modeset(0): Modeline "1680x1050"x0.0  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz e)
+576:[2026-12-19 20:48:09] (II) AIGLX: Suspending AIGLX clients for VT switch
+577:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+578:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+579:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+580:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+581:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+582:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+583:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+584:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+585:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+586:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+587:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+588:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+589:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+590:[2026-12-19 20:48:09] (II) UnloadModule: "libinput"
+591:[2026-12-19 20:48:09] (II) Server terminated successfully (0). Closing log file.
+
+=== Xorg log files present ===
+/var/log/Xorg.1.log
+/var/log/Xorg.0.log.old
+/var/log/Xorg.0.log
