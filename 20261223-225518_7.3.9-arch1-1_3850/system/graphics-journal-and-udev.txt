@@ -1,0 +1,567 @@
+=== Current boot kernel journal: graphics / NVIDIA / DRM / thunk ===
+dec 23 22:23:39 archlinux kernel: raid6: using avx2x2 recovery algorithm
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Module Device)
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Processor Device)
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Processor Aggregator Device)
+dec 23 22:23:39 archlinux kernel: ACPI: 9 ACPI AML tables successfully acquired and loaded
+dec 23 22:23:39 archlinux kernel: ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e7eff]
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_: platform _OSC: OS control mask [0000003b]
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0xFFFF88E9C0288800 0003FF (v02 PmRef  Cpu0Cst  00003001 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+--
+dec 23 22:23:39 archlinux kernel: acpi LNXTHERM:01: registered as thermal_zone1
+dec 23 22:23:39 archlinux kernel: ACPI: thermal: Thermal Zone [TZ01] (30 C)
+dec 23 22:23:39 archlinux kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+dec 23 22:23:39 archlinux kernel: 00:00: ttyS0 I/O:0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+dec 23 22:23:39 archlinux kernel: Non-volatile memory driver v1.3
+dec 23 22:23:39 archlinux kernel: ACPI: bus type drm_connector registered
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: 6/6 ports implemented (port mask 0x3f)
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: flags: 64bit ncq sntf pm led clo only pio slum part ems deso sadm sds apst 
+dec 23 22:23:39 archlinux kernel: scsi host0: ahci
+dec 23 22:23:39 archlinux kernel: scsi host1: ahci
+--
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-23T21:23:29 UTC (1798061009)
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: alarms up to one month, y3k, 242 bytes nvram
+dec 23 22:23:39 archlinux kernel: intel_pstate: Intel P-state driver initializing
+dec 23 22:23:39 archlinux kernel: intel_pstate: Disabling energy efficiency optimization
+dec 23 22:23:39 archlinux kernel: intel_pstate: HWP enabled
+dec 23 22:23:39 archlinux kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+dec 23 22:23:39 archlinux kernel: fbcon: Deferring console take-over
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+dec 23 22:23:39 archlinux kernel: hid: raw HID events driver (C) Jiri Kosina
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver usbhid
+dec 23 22:23:39 archlinux kernel: usbhid: USB HID core driver
+dec 23 22:23:39 archlinux kernel: drop_monitor: Initializing network drop monitor service
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_INET6 protocol family
+--
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: Product: Sennheiser Main Audio
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: Manufacturer: Conexant
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: SerialNumber: 00000000
+dec 23 22:23:39 archlinux kernel: input: Conexant Sennheiser Main Audio Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: enabling device (0000 -> 0003)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Found kabylake (device ID 5912) integrated display version 9.00 stepping C0
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/kbl_dmc_ver1_04.bin (v1.4)
+dec 23 22:23:39 archlinux kernel: input: Conexant Sennheiser Main Audio as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input5
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:1395:005D.0001: input,hiddev96,hidraw0: USB HID v1.11 Device [Conexant Sennheiser Main Audio] on usb-0000:00:14.0-7.1/input5
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: new full-speed USB device number 5 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: New USB device found, idVendor=09da, idProduct=385b, bcdDevice= 0.25
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+--
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:13BA:0018.0006: input,hidraw5: USB HID v1.10 Mouse [Barcode Reader ] on usb-0000:00:14.0-7.4/input1
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] 488397168 512-byte logical blocks: (250 GB/233 GiB)
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Mode Sense: 43 00 00 00
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] [ENCODER:113:DDI A/PHY A] failed to retrieve link info, disabling eDP
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Registered 3 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:39 archlinux kernel:  sdf: sdf1 sdf2
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel: BTRFS: device fsid e5649d1d-1f22-414f-8a8b-f3062538f501 devid 1 transid 3575 /dev/sdf2 (8:82) scanned by mount (253)
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2): first mount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2): using crc32c checksum algorithm
+--
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Debug File System...
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Trace File System...
+dec 23 22:23:39 archlinux systemd[1]: Starting Create List of Static Device Nodes...
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Configuration File System...
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+dec 23 22:23:39 archlinux systemd[1]: Mounting FUSE Control File System...
+dec 23 22:23:39 archlinux systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+dec 23 22:23:39 archlinux systemd[1]: Starting Journal Service...
+dec 23 22:23:39 archlinux systemd[1]: Starting Load Kernel Modules...
+dec 23 22:23:39 archlinux systemd[1]: Starting Generate Network Units from Kernel Command Line...
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+--
+dec 23 22:23:39 archlinux systemd[1]: Starting Load udev Rules from Credentials...
+dec 23 22:23:39 archlinux systemd[1]: Starting Coldplug All udev Devices...
+dec 23 22:23:39 archlinux systemd[1]: Starting Virtual Console Setup...
+dec 23 22:23:39 archlinux systemd[1]: Finished Create List of Static Device Nodes.
+dec 23 22:23:39 archlinux systemd-journald[315]: Collecting audit messages is disabled.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: loading out-of-tree module taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+dec 23 22:23:39 archlinux systemd[1]: Started Journal Service.
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2 state M): use zstd compression, level 3
+dec 23 22:23:39 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+dec 23 22:23:39 archlinux kernel: Disabling lock debugging due to kernel taint
+dec 23 22:23:39 archlinux kernel: nvidia: module license taints kernel.
+dec 23 22:23:39 archlinux kernel: ------------[ cut here ]------------
+dec 23 22:23:39 archlinux kernel: Unpatched return thunk in use. This should not happen!
+dec 23 22:23:39 archlinux kernel: WARNING: arch/x86/kernel/cpu/bugs.c:3788 at __warn_thunk+0x10/0x20, CPU#0: systemd-modules/317
+dec 23 22:23:39 archlinux kernel: Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+dec 23 22:23:39 archlinux kernel: CPU: 0 UID: 0 PID: 317 Comm: systemd-modules Tainted: P           OE       7.3.9-arch1-1 #1 PREEMPT(full)  0b499f24bb5a9a1d17e164c47f9f5b5621139fa1
+dec 23 22:23:39 archlinux kernel: Tainted: [P]=PROPRIETARY_MODULE, [O]=OOT_MODULE, [E]=UNSIGNED_MODULE
+dec 23 22:23:39 archlinux kernel: Hardware name: Gigabyte Technology Co., Ltd. B250M-D2V/B250M-D2V-CF, BIOS F8 04/10/2018
+dec 23 22:23:39 archlinux kernel: RIP: 0010:__warn_thunk+0x10/0x20
+dec 23 22:23:39 archlinux kernel: Code: c3 cc cc cc cc 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 40 d6 0f 1f 44 00 00 48 8d 3d 50 aa 9f 02 <67> 48 0f b9 3a c3 cc cc cc cc 66 0f 1f 44 00 00 90 90 90 90 90 90
+--
+dec 23 22:23:39 archlinux kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+dec 23 22:23:39 archlinux kernel: CR2: 00007f5f3d77f2e8 CR3: 0000000100f60004 CR4: 00000000003706f0
+dec 23 22:23:39 archlinux kernel: Call Trace:
+dec 23 22:23:39 archlinux kernel:  <TASK>
+dec 23 22:23:39 archlinux kernel:  warn_thunk_thunk+0x16/0x40
+dec 23 22:23:39 archlinux kernel:  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? do_one_initcall+0x89/0x3d0
+dec 23 22:23:39 archlinux kernel:  ? do_init_module+0x6a/0x280
+dec 23 22:23:39 archlinux kernel:  ? init_module_from_file+0xc8/0x180
+dec 23 22:23:39 archlinux kernel:  ? idempotent_init_module+0x23e/0x360
+dec 23 22:23:39 archlinux kernel:  ? __x64_sys_finit_module+0x7f/0x110
+--
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0xce/0x580
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0x35/0x580
+dec 23 22:23:39 archlinux kernel:  ? entry_SYSCALL_64_after_hwframe+0x76/0x7e
+dec 23 22:23:39 archlinux kernel:  </TASK>
+dec 23 22:23:39 archlinux kernel: ---[ end trace 0000000000000000 ]---
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:41 archlinux kernel: zram0: detected capacity change from 0 to 8388608
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+dec 23 22:23:42 archlinux kernel: Adding 4194300k swap on /dev/zram0.  Priority:100 extents:1 across:4194300k SSDsc
+dec 23 22:23:42 archlinux kernel: mousedev: PS/2 mouse device common for all mice
+dec 23 22:23:42 archlinux kernel: caller get_primary_reg_base+0x4c/0xa0 [intel_pmc_core] mapping multiple BARs
+dec 23 22:23:42 archlinux kernel: intel_pmc_core INT33A1:00:  initialized
+dec 23 22:23:42 archlinux kernel: mc: Linux media interface: v0.10
+dec 23 22:23:43 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: enabling device (0001 -> 0003)
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: SPD Write Disable is set
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: SMBus using PCI interrupt
+dec 23 22:23:43 archlinux kernel: i2c i2c-4: Successfully instantiated SPD at 0x50
+dec 23 22:23:43 archlinux kernel: i2c i2c-4: Successfully instantiated SPD at 0x52
+dec 23 22:23:43 archlinux kernel: input: PC Speaker as /devices/platform/pcspkr/input/input16
+dec 23 22:23:43 archlinux kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+dec 23 22:23:43 archlinux kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+dec 23 22:23:43 archlinux kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+dec 23 22:23:43 archlinux kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+dec 23 22:23:43 archlinux kernel: cfg80211: failed to load regulatory.db
+dec 23 22:23:44 archlinux kernel: RAPL PMU: API unit is 2^-32 Joules, 4 fixed counters, 655360 ms ovfl timer
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp0-core 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain package 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain dram 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: enabling device (0000 -> 0002)
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Disabling MSI
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Handle vga_switcheroo audio client
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 enp3s0: renamed from eth0
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: 1:1: cannot get freq at ep 0x81
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: 2:1: cannot get freq at ep 0x1
+--
+dec 23 22:23:44 archlinux kernel: ee1004 4-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: ee1004 4-0052: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: Found a Intel PCH TCO device (Version=4, TCOBASE=0x0400)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0: autoconfig for ALC887-VD: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    mono: mono_out=0x0
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    dig-out=0x11/0x0
+
+=== Current boot NVIDIA module / udev / Xorg journal lines ===
+dec 23 22:23:39 archlinux systemd-journald[315]: Collecting audit messages is disabled.
+dec 23 22:23:39 archlinux systemd-journald[315]: Journal started
+dec 23 22:23:39 archlinux systemd-journald[315]: Runtime Journal (/run/log/journal/db78f6edea2842b684153442ca2566d4) is 8M, max 1.5G, 1.5G free.
+dec 23 22:23:39 archlinux systemd-vconsole-setup[322]: All allocated virtual consoles are busy, will not configure key mapping and font.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: loading out-of-tree module taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+dec 23 22:23:39 archlinux systemd[1]: Mounted Huge Pages File System.
+dec 23 22:23:39 archlinux systemd[1]: Mounted POSIX Message Queue File System.
+dec 23 22:23:39 archlinux systemd[1]: Mounted Kernel Debug File System.
+dec 23 22:23:39 archlinux systemd[1]: Started Journal Service.
+--
+dec 23 22:23:39 archlinux systemd[1]: Finished Coldplug All udev Devices.
+dec 23 22:23:39 archlinux systemd[1]: Starting User Database Manager...
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2 state M): use zstd compression, level 3
+dec 23 22:23:39 archlinux systemd[1]: Finished Remount Root and Kernel File Systems.
+dec 23 22:23:39 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+dec 23 22:23:39 archlinux kernel: Disabling lock debugging due to kernel taint
+dec 23 22:23:39 archlinux kernel: nvidia: module license taints kernel.
+dec 23 22:23:39 archlinux systemd[1]: Rebuild Hardware Database skipped, no trigger condition checks were met.
+dec 23 22:23:39 archlinux systemd[1]: Starting Load/Save OS Random Seed...
+dec 23 22:23:39 archlinux systemd[1]: TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux kernel: ------------[ cut here ]------------
+dec 23 22:23:39 archlinux kernel: Unpatched return thunk in use. This should not happen!
+dec 23 22:23:39 archlinux kernel: WARNING: arch/x86/kernel/cpu/bugs.c:3788 at __warn_thunk+0x10/0x20, CPU#0: systemd-modules/317
+dec 23 22:23:39 archlinux kernel: Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+dec 23 22:23:39 archlinux kernel: CPU: 0 UID: 0 PID: 317 Comm: systemd-modules Tainted: P           OE       7.3.9-arch1-1 #1 PREEMPT(full)  0b499f24bb5a9a1d17e164c47f9f5b5621139fa1
+dec 23 22:23:39 archlinux kernel: Tainted: [P]=PROPRIETARY_MODULE, [O]=OOT_MODULE, [E]=UNSIGNED_MODULE
+dec 23 22:23:39 archlinux kernel: Hardware name: Gigabyte Technology Co., Ltd. B250M-D2V/B250M-D2V-CF, BIOS F8 04/10/2018
+dec 23 22:23:39 archlinux kernel: RIP: 0010:__warn_thunk+0x10/0x20
+--
+dec 23 22:23:39 archlinux kernel: CR2: 00007f5f3d77f2e8 CR3: 0000000100f60004 CR4: 00000000003706f0
+dec 23 22:23:39 archlinux kernel: Call Trace:
+dec 23 22:23:39 archlinux kernel:  <TASK>
+dec 23 22:23:39 archlinux kernel:  warn_thunk_thunk+0x16/0x40
+dec 23 22:23:39 archlinux kernel:  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? do_one_initcall+0x89/0x3d0
+dec 23 22:23:39 archlinux kernel:  ? do_init_module+0x6a/0x280
+dec 23 22:23:39 archlinux kernel:  ? init_module_from_file+0xc8/0x180
+dec 23 22:23:39 archlinux kernel:  ? idempotent_init_module+0x23e/0x360
+--
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0x35/0x580
+dec 23 22:23:39 archlinux kernel:  ? entry_SYSCALL_64_after_hwframe+0x76/0x7e
+dec 23 22:23:39 archlinux kernel:  </TASK>
+dec 23 22:23:39 archlinux kernel: ---[ end trace 0000000000000000 ]---
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux systemd[1]: Started User Database Manager.
+dec 23 22:23:39 archlinux systemd-modules-load[317]: Inserted module 'nvidia_uvm'
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:39 archlinux systemd[1]: Finished Load Kernel Modules.
+dec 23 22:23:39 archlinux systemd[1]: Starting Apply Kernel Variables...
+dec 23 22:23:39 archlinux systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+dec 23 22:23:39 archlinux systemd[1]: Starting Create System Users...
+--
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux systemd-makefs[415]: /dev/zram0 successfully formatted as swap (label "zram0", uuid 261ca3c1-a834-4b2d-b72f-9be524e362a7)
+dec 23 22:23:41 archlinux systemd[1]: Finished Create swap on /dev/zram0.
+dec 23 22:23:41 archlinux systemd[1]: Activating swap Compressed Swap on /dev/zram0...
+dec 23 22:23:41 archlinux (udev-worker)[385]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:41 archlinux kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+dec 23 22:23:42 archlinux kernel: Adding 4194300k swap on /dev/zram0.  Priority:100 extents:1 across:4194300k SSDsc
+dec 23 22:23:42 archlinux systemd[1]: Activated swap Compressed Swap on /dev/zram0.
+dec 23 22:23:42 archlinux systemd[1]: Reached target Swaps.
+--
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+dec 23 22:23:44 archlinux (udev-worker)[408]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:44 archlinux systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: enabling device (0000 -> 0002)
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Disabling MSI
+--
+dec 23 22:23:44 archlinux kernel: ee1004 4-0052: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: Found a Intel PCH TCO device (Version=4, TCOBASE=0x0400)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0: autoconfig for ALC887-VD: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    mono: mono_out=0x0
+--
+dec 23 22:24:16 archlinux systemd[1]: Starting Accounts Service...
+dec 23 22:24:17 archlinux accounts-daemon[649]: Unable to open /etc/tcb: Nincs ilyen fájl vagy könyvtár
+dec 23 22:24:17 archlinux dbus-broker-launch[571]: Activation request for 'org.freedesktop.home1' failed: The systemd unit 'dbus-org.freedesktop.home1.service' could not be found.
+dec 23 22:24:17 archlinux accounts-daemon[649]: couldn't list homed users: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not activate remote peer 'org.freedesktop.home1': activation request failed: unknown unit
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: 
+                                     XLibre X Server 1.25.2
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: .3
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: 
+                                     X Protocol Version 11, Revision 0
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Kernel command line:
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=sub
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: vol=@ rw rootfstype=btrfs quiet splash
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Current version of pixman: 0.46.4
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: Markers:
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (--) probed,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (**) from config file,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) default setting,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (++) from command line,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (!!) notice,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (II) informational,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (WW) warning,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (EE) error,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (NI) not implemented,
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (??) unknown.
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Log file: "/var/log/Xorg.0.log", Time: Wed Dec 23 22:24:17 2026
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+dec 23 22:24:17 archlinux Xorg[646]: Xorg :0[646]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+dec 23 22:24:17 archlinux systemd-hostnamed[584]: Hostname set to <archlinux> (static)
+dec 23 22:24:18 archlinux accounts-daemon[649]: started daemon version 26.27.3
+dec 23 22:24:18 archlinux systemd[1]: Started Accounts Service.
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:21 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: ================ WARNING WARNING WARNING WARNING ================
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: This server has a video driver ABI version of 25.2 that this
+                                     driver does not officially support.  Please check
+                                     http://www.nvidia.com/ for driver updates or downgrade to an X
+                                     server with a supported driver ABI.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: =================================================================
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: The driver will continue to load, but may behave strangely.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: This driver was compiled against the X.Org server SDK from commit e6ef2b12404dfec7f23592a3524d2a63d9d25802 and may not be compatible with the final version of this SDK.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) NVIDIA: This server has an unsupported input driver ABI version (have 26.0, need < 25.0).  The driver will continue to load, but may behave strangely.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86MsgVerb()
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:22 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] calling internal function: xf86Msg()
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] this function is not supposed to be by drivers ever
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] file a bug report to driver vendor or use a free Xlibre driver.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] Proprietary drivers are inherently unstable, they just can't be done right.
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] For NVidia report here: https://forums.developer.nvidia.com/c/gpu-graphics/linux/148
+dec 23 22:24:30 archlinux Xorg[646]: Xorg :0[646]: (WW) [DRIVER BUG] And better don't buy NVidia HW until they've fixed their mess.
+dec 23 22:24:32 archlinux lightdm[680]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=967) by (uid=0)
+dec 23 22:24:32 archlinux systemd-logind[573]: New session 'c1' of user 'lightdm' with class 'greeter' and type 'x11'.
+dec 23 22:24:32 archlinux systemd[1]: Created slice User Slice of UID 967.
+dec 23 22:24:32 archlinux systemd[1]: Starting User Runtime Directory /run/user/967...
+dec 23 22:24:32 archlinux systemd[1]: Finished User Runtime Directory /run/user/967.
+dec 23 22:24:32 archlinux systemd[1]: Starting User Manager for UID 967...
+dec 23 22:24:32 archlinux (systemd)[711]: pam_unix(systemd-user:session): session opened for user lightdm(uid=967) by lightdm(uid=0)
+dec 23 22:24:32 archlinux systemd-logind[573]: New session '1' of user 'lightdm' with class 'manager-early' and type 'unspecified'.
+dec 23 22:24:33 archlinux systemd[711]: Queued start job for default target Main User Target.
+dec 23 22:24:33 archlinux systemd[711]: Created slice User Application Slice.
+dec 23 22:24:33 archlinux systemd[711]: Reached target Paths.
+dec 23 22:24:33 archlinux systemd[711]: Reached target Timers.
+--
+dec 23 22:24:33 archlinux systemd[711]: Reached target Basic System.
+dec 23 22:24:33 archlinux systemd[711]: Reached target Main User Target.
+dec 23 22:24:33 archlinux systemd[711]: Startup finished in 493ms.
+dec 23 22:24:33 archlinux systemd[1]: Started User Manager for UID 967.
+dec 23 22:24:33 archlinux systemd[1]: Started Session c1 of User lightdm.
+dec 23 22:24:33 archlinux systemd[711]: Created slice User Core Session Slice.
+dec 23 22:24:33 archlinux systemd[711]: Starting D-Bus User Message Bus...
+dec 23 22:24:33 archlinux dbus-broker-launch[723]: Service file '/usr/share/dbus-1/services/org.xfce.Thunar.FileManager1.service' is not named after the D-Bus name 'org.freedesktop.FileManager1'.
+dec 23 22:24:33 archlinux dbus-broker-launch[723]: Service file '/usr/share/dbus-1/services/org.xfce.Tumbler.Cache1.service' is not named after the D-Bus name 'org.freedesktop.thumbnails.Cache1'.
+--
+dec 23 22:24:34 archlinux systemd[711]: Started Virtual filesystem metadata service.
+dec 23 22:24:34 archlinux systemd[711]: Created slice Slice /app/dbus-:1.5-org.a11y.atspi.Registry.
+dec 23 22:24:34 archlinux systemd[711]: Started dbus-:1.5-org.a11y.atspi.Registry@0.service.
+dec 23 22:24:34 archlinux at-spi2-registryd[819]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 680 (lightdm) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 720 (lightdm-gtk-gre) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 757 (bwrap) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 758 (bwrap) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Killing process 759 (glycin-svg) with signal SIGTERM.
+dec 23 22:24:36 archlinux systemd[1]: Stopping Session c1 of User lightdm...
+dec 23 22:24:36 archlinux lightdm[680]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+dec 23 22:24:36 archlinux systemd[1]: session-c1.scope: Deactivated successfully.
+dec 23 22:24:36 archlinux systemd[1]: Stopped Session c1 of User lightdm.
+dec 23 22:24:36 archlinux systemd-logind[573]: Removed session c1.
+dec 23 22:24:36 archlinux lightdm[818]: pam_unix(lightdm:session): session opened for user testelek(uid=1000) by testelek(uid=0)
+dec 23 22:24:36 archlinux systemd[711]: Reached target Sound Card.
+dec 23 22:24:36 archlinux systemd-logind[573]: New session '2' of user 'testelek' with class 'user' and type 'x11'.
+dec 23 22:24:36 archlinux systemd[1]: Created slice User Slice of UID 1000.
+dec 23 22:24:36 archlinux systemd[1]: Starting User Runtime Directory /run/user/1000...
+--
+dec 23 22:24:41 archlinux systemd[848]: Starting Virtual filesystem metadata service...
+dec 23 22:24:41 archlinux systemd[848]: Started Virtual filesystem metadata service.
+dec 23 22:24:41 archlinux systemd[848]: Starting XFCE notifications service...
+dec 23 22:24:42 archlinux systemd[848]: Starting Thumbnailing service...
+dec 23 22:24:42 archlinux xfce4-notifyd[1019]: Xlib:  extension "GLX" missing on display ":0".
+dec 23 22:24:42 archlinux tumblerd[1048]: Failed to load plugin "tumbler-ffmpeg-thumbnailer.so": libffmpegthumbnailer.so.5: nem nyitható meg a megosztott objektumfájl: Nincs ilyen fájl vagy könyvtár
+dec 23 22:24:42 archlinux tumblerd[1048]: Failed to load plugin "tumbler-gepub-thumbnailer.so": libgepub-0.7.so.0: nem nyitható meg a megosztott objektumfájl: Nincs ilyen fájl vagy könyvtár
+dec 23 22:24:42 archlinux systemd[848]: Started XFCE notifications service.
+dec 23 22:24:42 archlinux systemd[1]: Starting Daemon for power management...
+--
+dec 23 22:24:46 archlinux systemd[711]: Reached target Shutdown.
+dec 23 22:24:46 archlinux systemd[711]: Finished Exit the Session.
+dec 23 22:24:46 archlinux systemd[711]: Reached target Exit the Session.
+dec 23 22:24:46 archlinux systemd-logind[573]: Removed session 1.
+dec 23 22:24:46 archlinux (sd-pam)[713]: pam_unix(systemd-user:session): session closed for user lightdm
+dec 23 22:24:46 archlinux systemd[1]: user@967.service: Deactivated successfully.
+dec 23 22:24:46 archlinux systemd[1]: Stopped User Manager for UID 967.
+dec 23 22:24:46 archlinux systemd[1]: Stopping User Runtime Directory /run/user/967...
+dec 23 22:24:46 archlinux systemd[1]: run-user-967.mount: Deactivated successfully.
+--
+dec 23 22:30:47 archlinux systemd[848]: Started sandboxed app permission store.
+dec 23 22:30:47 archlinux systemd[848]: Starting flatpak document portal service...
+dec 23 22:30:48 archlinux systemd[848]: Started flatpak document portal service.
+dec 23 22:30:48 archlinux systemd[848]: Starting Portal service (GTK/GNOME implementation)...
+dec 23 22:30:48 archlinux xdg-desktop-portal-gtk[2110]: Xlib:  extension "GLX" missing on display ":0".
+dec 23 22:30:48 archlinux systemd[848]: Started Portal service (GTK/GNOME implementation).
+dec 23 22:30:48 archlinux /usr/lib/xdg-desktop-portal[2087]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+dec 23 22:30:48 archlinux /usr/lib/xdg-desktop-portal[2087]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+dec 23 22:30:48 archlinux /usr/lib/xdg-desktop-portal[2087]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+dec 23 22:30:48 archlinux systemd[848]: Started Portal service.
+dec 23 22:31:51 archlinux xdg-desktop-portal-gtk[2110]: Xlib:  extension "GLX" missing on display ":0".
+dec 23 22:31:52 archlinux systemd[1]: Starting Hostname Service...
+dec 23 22:31:52 archlinux systemd[1]: Started Hostname Service.
+dec 23 22:32:22 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+dec 23 22:38:32 archlinux systemd[1]: Starting Cleanup of Temporary Directories...
+--
+dec 23 22:55:47 archlinux sudo[3895]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:47 archlinux sudo[3974]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/python3 - /dev/dri/card0 /dev/dri/card1 /dev/dri/card2 /dev/dri/renderD128
+dec 23 22:55:47 archlinux sudo[3974]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:48 archlinux sudo[3974]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:48 archlinux sudo[3991]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/fuser -v /dev/dri/card0 /dev/dri/card1 /dev/dri/card2 /dev/nvidia*
+dec 23 22:55:48 archlinux sudo[3991]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:48 archlinux sudo[3991]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:48 archlinux sudo[3997]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/dkms status
+dec 23 22:55:48 archlinux sudo[3997]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+--
+dec 23 22:55:49 archlinux sudo[4167]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4172]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/find /var/lib/dkms /usr/src -type f ( -name make.log -o -name conftest.h -o -path */conftest/*.h -o -name conftest.sh -o -name nv-drm.c ) -print0
+dec 23 22:55:49 archlinux sudo[4172]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4172]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4176]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -q -E FOP_UNSIGNED_OFFSET|fop_flags /var/lib/dkms/nvidia/340.108/7.3.9-arch1-1/x86_64/log/make.log
+dec 23 22:55:49 archlinux sudo[4176]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4176]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4180]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -n -B5 -A8 -E FOP_UNSIGNED_OFFSET|fop_flags /var/lib/dkms/nvidia/340.108/7.3.9-arch1-1/x86_64/log/make.log
+dec 23 22:55:49 archlinux sudo[4180]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4180]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4184]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -q -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/conftest.sh
+dec 23 22:55:49 archlinux sudo[4184]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4184]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4188]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -n -B5 -A8 -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/conftest.sh
+dec 23 22:55:49 archlinux sudo[4188]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4188]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4192]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -q -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/nv-drm.c
+dec 23 22:55:49 archlinux sudo[4192]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4192]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4196]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -n -B5 -A8 -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/nv-drm.c
+dec 23 22:55:49 archlinux sudo[4196]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4196]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4200]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -q -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/uvm/conftest.sh
+dec 23 22:55:49 archlinux sudo[4200]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4200]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4204]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/grep -n -B5 -A8 -E FOP_UNSIGNED_OFFSET|fop_flags /usr/src/nvidia-340.108/uvm/conftest.sh
+dec 23 22:55:49 archlinux sudo[4204]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4204]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4229]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/udevadm info --query=all --path=/sys/bus/pci/devices/0000:01:00.0
+dec 23 22:55:49 archlinux sudo[4229]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4229]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:49 archlinux sudo[4233]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/udevadm info --query=all --path=/sys/bus/pci/devices/0000:01:00.1
+dec 23 22:55:49 archlinux sudo[4233]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:49 archlinux sudo[4233]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4317]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /etc/X11/xorg.conf.d/00-keyboard.conf
+dec 23 22:55:50 archlinux sudo[4317]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4317]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4321]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-amdgpu.conf
+dec 23 22:55:50 archlinux sudo[4321]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4321]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4325]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-nvidia.conf
+dec 23 22:55:50 archlinux sudo[4325]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4325]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4329]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-nvidia-drm-outputclass.conf
+dec 23 22:55:50 archlinux sudo[4329]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4329]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4333]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-nvidia-modules.conf
+dec 23 22:55:50 archlinux sudo[4333]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4333]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4337]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-quirks.conf
+dec 23 22:55:50 archlinux sudo[4337]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4337]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4341]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/10-radeon.conf
+dec 23 22:55:50 archlinux sudo[4341]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4341]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4345]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/20-nvidia-340xx.conf
+dec 23 22:55:50 archlinux sudo[4345]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4345]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4349]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/sed -n 1,260p /usr/share/X11/xorg.conf.d/40-libinput.conf
+dec 23 22:55:50 archlinux sudo[4349]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4349]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4353]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/cat -- /var/log/Xorg.0.log
+dec 23 22:55:50 archlinux sudo[4353]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4353]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4360]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/cat -- /var/log/Xorg.0.log.old
+dec 23 22:55:50 archlinux sudo[4360]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4360]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4365]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/find /var/log /home/testelek/.local/share/xorg -maxdepth 1 -type f ( -iname Xorg*.log* -o -iname *xorg*.log* ) -print
+dec 23 22:55:50 archlinux sudo[4365]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+dec 23 22:55:50 archlinux sudo[4365]: pam_unix(sudo:session): session closed for user root
+dec 23 22:55:50 archlinux sudo[4369]: testelek : TTY=pts/0 ; PWD=/home/testelek ; USER=root ; COMMAND=/usr/bin/journalctl -b -k --no-pager
+dec 23 22:55:50 archlinux sudo[4369]: pam_unix(sudo:session): session opened for user root(uid=0) by testelek(uid=1000)
+
+=== Current boot display-manager journal ===
+-- No entries --
+
+=== nvidia-modprobe journal records ===
+dec 23 22:23:39 archlinux kernel: ---[ end trace 0000000000000000 ]---
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux systemd[1]: Started User Database Manager.
+dec 23 22:23:39 archlinux systemd-modules-load[317]: Inserted module 'nvidia_uvm'
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:39 archlinux systemd[1]: Finished Load Kernel Modules.
+dec 23 22:23:39 archlinux systemd[1]: Starting Apply Kernel Variables...
+dec 23 22:23:39 archlinux systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+dec 23 22:23:39 archlinux systemd[1]: Starting Create System Users...
+dec 23 22:23:40 archlinux systemd[1]: Finished Apply Kernel Variables.
+dec 23 22:23:40 archlinux systemd[1]: Starting CLI Netfilter Manager...
+--
+dec 23 22:23:41 archlinux systemd-makefs[415]: Formatting /dev/zram0 as swap
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux systemd-makefs[415]: /dev/zram0 successfully formatted as swap (label "zram0", uuid 261ca3c1-a834-4b2d-b72f-9be524e362a7)
+dec 23 22:23:41 archlinux systemd[1]: Finished Create swap on /dev/zram0.
+dec 23 22:23:41 archlinux systemd[1]: Activating swap Compressed Swap on /dev/zram0...
+dec 23 22:23:41 archlinux (udev-worker)[385]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:41 archlinux kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+dec 23 22:23:42 archlinux kernel: Adding 4194300k swap on /dev/zram0.  Priority:100 extents:1 across:4194300k SSDsc
+dec 23 22:23:42 archlinux systemd[1]: Activated swap Compressed Swap on /dev/zram0.
+dec 23 22:23:42 archlinux systemd[1]: Reached target Swaps.
+dec 23 22:23:42 archlinux systemd[1]: Mounting Temporary Directory /tmp...
+dec 23 22:23:42 archlinux systemd[1]: Mounted Temporary Directory /tmp.
+--
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain package 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain dram 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+dec 23 22:23:44 archlinux (udev-worker)[408]: 0000:01:00.0: Process '/usr/bin/nvidia-modprobe -c0 -u' failed with exit code 1.
+dec 23 22:23:44 archlinux systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: enabling device (0000 -> 0002)
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Disabling MSI
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Handle vga_switcheroo audio client
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 enp3s0: renamed from eth0
+--
+dec 23 22:23:44 archlinux systemd[1]: Finished Virtual Console Setup.
+dec 23 22:23:44 archlinux kernel: ee1004 4-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: ee1004 4-0052: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: Found a Intel PCH TCO device (Version=4, TCOBASE=0x0400)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0: autoconfig for ALC887-VD: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    mono: mono_out=0x0
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    dig-out=0x11/0x0
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    inputs:

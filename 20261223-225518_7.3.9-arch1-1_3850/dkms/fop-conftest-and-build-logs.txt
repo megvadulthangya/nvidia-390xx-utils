@@ -1,0 +1,96 @@
+=== DKMS build paths and logs ===
+/var/lib/dkms/nvidia/340.108/7.3.9-arch1-1/x86_64/log/make.log
+
+=== FOP_UNSIGNED_OFFSET generated macro and build-log references ===
+
+--- /var/lib/dkms/nvidia/340.108/7.3.9-arch1-1/x86_64/log/make.log ---
+139-#undef NV_PROC_DIR_ENTRY_HAS_OWNER
+140-#define NV_SCATTERLIST_HAS_PAGE_LINK
+141-#undef NV_FILE_OPERATIONS_HAS_IOCTL
+142-#define NV_FILE_OPERATIONS_HAS_UNLOCKED_IOCTL
+143-#define NV_FILE_OPERATIONS_HAS_COMPAT_IOCTL
+144:#define NV_FILE_OPERATIONS_FOP_UNSIGNED_OFFSET_PRESENT
+145-#define NV_SG_TABLE_PRESENT
+146-#define NV_FILE_HAS_INODE
+147-#define NV_VM_FAULT_PRESENT
+148-#define NV_VM_FAULT_HAS_ADDRESS
+149-#undef NV_DRM_DRIVER_UNLOAD_HAS_INT_RETURN_TYPE
+150-#define NV_DRM_DRIVER_LEGACY_FEATURE_BIT_PRESENT
+151-#undef NV_DRM_DRIVER_PRIME_FLAG_PRESENT
+152-#undef NV_DRM_DRIVER_HAS_LEGACY_DEV_LIST
+--
+423-#undef NV_OUTER_FLUSH_ALL_PRESENT
+424-#define NV_VM_OPERATIONS_STRUCT_HAS_FAULT
+425-#undef NV_FILE_OPERATIONS_HAS_IOCTL
+426-#define NV_FILE_OPERATIONS_HAS_UNLOCKED_IOCTL
+427-#define NV_FILE_OPERATIONS_HAS_COMPAT_IOCTL
+428:#define NV_FILE_OPERATIONS_FOP_UNSIGNED_OFFSET_PRESENT
+429-#define NV_TASK_STRUCT_HAS_CRED
+430-#undef NV_ADDRESS_SPACE_HAS_RWLOCK_TREE_LOCK
+431-#define NV_KUID_T_PRESENT
+432-#define NV_VM_FAULT_HAS_ADDRESS
+433-#define NV_PROC_OPS_PRESENT
+434-#undef NV_PROC_OPS_NEW_API_PRESENT
+435-#undef NV_TIMEVAL_PRESENT
+436-#define NV_MM_HAS_MMAP_LOCK
+
+--- /usr/src/nvidia-340.108/conftest.sh ---
+1452-            compile_check_conftest "$CODE" "NV_FILE_OPERATIONS_HAS_COMPAT_IOCTL" "" "types"
+1453-            CODE="
+1454-            #include <linux/fs.h>
+1455-            int conftest_file_operations(void) {
+1456-                struct file_operations fops = {
+1457:                    .fop_flags = FOP_UNSIGNED_OFFSET,
+1458-                };
+1459:                return fops.fop_flags;
+1460-            }"
+1461-
+1462:            compile_check_conftest "$CODE" "NV_FILE_OPERATIONS_FOP_UNSIGNED_OFFSET_PRESENT" "" "types"
+1463-        ;;
+1464-
+1465-        sg_init_table)
+1466-            #
+1467-            # Determine if the sg_init_table() function is present.
+1468-            #
+1469-            echo "$CONFTEST_PREAMBLE
+1470-            #include <linux/scatterlist.h>
+
+--- /usr/src/nvidia-340.108/nv-drm.c ---
+503-    .unlocked_ioctl = drm_ioctl,
+504-    .mmap = drm_gem_mmap,
+505-    .poll = drm_poll,
+506-    .read = drm_read,
+507-    .llseek = noop_llseek,
+508:#if defined(NV_FILE_OPERATIONS_FOP_UNSIGNED_OFFSET_PRESENT)
+509:    .fop_flags = FOP_UNSIGNED_OFFSET,
+510-#endif
+511-};
+512-
+513-static struct drm_driver nv_drm_driver = {
+514-
+515-    .driver_features = DRIVER_GEM
+516-#if defined(NV_DRM_DRIVER_LEGACY_FEATURE_BIT_PRESENT)
+517-        | DRIVER_LEGACY
+
+--- /usr/src/nvidia-340.108/uvm/conftest.sh ---
+1452-            compile_check_conftest "$CODE" "NV_FILE_OPERATIONS_HAS_COMPAT_IOCTL" "" "types"
+1453-            CODE="
+1454-            #include <linux/fs.h>
+1455-            int conftest_file_operations(void) {
+1456-                struct file_operations fops = {
+1457:                    .fop_flags = FOP_UNSIGNED_OFFSET,
+1458-                };
+1459:                return fops.fop_flags;
+1460-            }"
+1461-
+1462:            compile_check_conftest "$CODE" "NV_FILE_OPERATIONS_FOP_UNSIGNED_OFFSET_PRESENT" "" "types"
+1463-        ;;
+1464-
+1465-        sg_init_table)
+1466-            #
+1467-            # Determine if the sg_init_table() function is present.
+1468-            #
+1469-            echo "$CONFTEST_PREAMBLE
+1470-            #include <linux/scatterlist.h>
+
+=== Installed 340 DKMS source tree: relevant code ===

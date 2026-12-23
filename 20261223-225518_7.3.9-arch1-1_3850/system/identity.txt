@@ -1,0 +1,30 @@
+NVIDIA 340xx DRM / Xorg diagnostic report
+Script version: 1.1
+Collected: 2026-12-23T22:55:47+01:00
+Test label: 340xx-after-fop-backport
+Kernel: 7.3.9-arch1-1
+Hostname: archlinux
+User: uid=1000(testelek) gid=1000(testelek) csoportok=1000(testelek),998(wheel)
+
+=== OS ===
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archlinux.org/"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://gitlab.archlinux.org/groups/archlinux/-/issues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
+
+=== Boot ===
+ 22:55:47 up 32 min,  1 user,  load average: 1,53, 1,13, 0,86
+Boot ID: 9a6f4216-e768-4a9a-a005-dc1c96e16efe
+
+=== Session ===
+XDG_SESSION_TYPE=x11
+DISPLAY=:0.0
+WAYLAND_DISPLAY=unset
+XDG_CURRENT_DESKTOP=XFCE

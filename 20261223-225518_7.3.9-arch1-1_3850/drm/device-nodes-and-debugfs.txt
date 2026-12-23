@@ -1,0 +1,46 @@
+=== /dev/dri and NVIDIA device nodes ===
+
+--- /dev/dri ---
+drwxr-xr-x 3 root root 140 dec   23 22.23 /dev/dri
+type=könyvtár major:minor=0:0 mode=755 uid=0 gid=0
+
+--- /dev/dri/card0 ---
+crw-rw----+ 1 root video 226, 0 dec   23 22.24 /dev/dri/card0
+type=speciális karakterfájl major:minor=e2:0 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+--- /dev/dri/card1 ---
+crw-rw----+ 1 root video 226, 1 dec   23 22.24 /dev/dri/card1
+type=speciális karakterfájl major:minor=e2:1 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+--- /dev/dri/card2 ---
+crw-rw----+ 1 root video 226, 2 dec   23 22.24 /dev/dri/card2
+type=speciális karakterfájl major:minor=e2:2 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+--- /dev/dri/renderD128 ---
+crw-rw-rw- 1 root render 226, 128 dec   23 22.23 /dev/dri/renderD128
+type=speciális karakterfájl major:minor=e2:80 mode=666 uid=0 gid=987
+user::rw-
+group::rw-
+other::rw-
+
+
+=== DRM debugfs entries (only if already mounted) ===
+debugfs DRM directory unavailable or not mounted

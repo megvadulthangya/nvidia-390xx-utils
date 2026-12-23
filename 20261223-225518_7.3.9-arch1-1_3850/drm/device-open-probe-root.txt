@@ -1,0 +1,5 @@
+Same read-only open/close probe as administrator. No ioctl is issued.
+/dev/dri/card0: OPEN OK fd=3
+/dev/dri/card1: OPEN OK fd=3
+/dev/dri/card2: OPEN OK fd=3
+/dev/dri/renderD128: OPEN OK fd=3

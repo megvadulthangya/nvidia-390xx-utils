@@ -1,0 +1,1072 @@
+=== Current boot kernel journal: full ===
+dec 23 22:23:39 archlinux kernel: Linux version 7.3.9-arch1-1 (linux@archlinux) (gcc (GCC) 16.2.1 20260810, GNU ld (GNU Binutils) 2.47) #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000
+dec 23 22:23:39 archlinux kernel: Command line: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+dec 23 22:23:39 archlinux kernel: BIOS-provided physical RAM map:
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x0000000000000000-0x0000000000057fff]  System RAM
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x0000000000058000-0x0000000000058fff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x0000000000059000-0x000000000009efff]  System RAM
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x000000000009f000-0x00000000000fffff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x0000000000100000-0x00000000b1939fff]  System RAM
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000b193a000-0x00000000b193afff]  ACPI NVS
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000b193b000-0x00000000b193bfff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000b193c000-0x00000000b9f09fff]  System RAM
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000b9f0a000-0x00000000ba23dfff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000ba23e000-0x00000000ba26ffff]  ACPI data
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000ba270000-0x00000000baa58fff]  ACPI NVS
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000baa59000-0x00000000baffefff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000bafff000-0x00000000baffffff]  System RAM
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000bb000000-0x00000000bfffffff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000c0000000-0x00000000f7ffffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000f8000000-0x00000000fbffffff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000fc000000-0x00000000fdffffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000fe000000-0x00000000fe010fff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000fe011000-0x00000000febfffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000fec01000-0x00000000fecfffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000fed00000-0x00000000fed00fff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000fed01000-0x00000000fedfffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [gap 0x00000000fee01000-0x00000000feffffff]
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x00000000ff000000-0x00000000ffffffff]  device reserved
+dec 23 22:23:39 archlinux kernel: BIOS-e820: [mem 0x0000000100000000-0x000000083effffff]  System RAM
+dec 23 22:23:39 archlinux kernel: NX (Execute Disable) protection: active
+dec 23 22:23:39 archlinux kernel: APIC: Static calls initialized
+dec 23 22:23:39 archlinux kernel: efi: EFI v2.5 by American Megatrends
+dec 23 22:23:39 archlinux kernel: efi: ACPI 2.0=0xba6ad000 ACPI=0xba6ad000 SMBIOS=0xbaed2000 SMBIOS 3.0=0xbaed1000 ESRT=0xb8ce0718 RNG=0xba26f018 INITRD=0xb19f5d98 
+dec 23 22:23:39 archlinux kernel: random: crng init done
+dec 23 22:23:39 archlinux kernel: efi: Remove mem40: MMIO range=[0xf8000000-0xfbffffff] (64MB) from e820 map
+dec 23 22:23:39 archlinux kernel: e820: remove [mem 0xf8000000-0xfbffffff] device reserved
+dec 23 22:23:39 archlinux kernel: efi: Not removing mem41: MMIO range=[0xfe000000-0xfe010fff] (68KB) from e820 map
+dec 23 22:23:39 archlinux kernel: efi: Not removing mem42: MMIO range=[0xfec00000-0xfec00fff] (4KB) from e820 map
+dec 23 22:23:39 archlinux kernel: efi: Not removing mem43: MMIO range=[0xfed00000-0xfed00fff] (4KB) from e820 map
+dec 23 22:23:39 archlinux kernel: efi: Not removing mem44: MMIO range=[0xfee00000-0xfee00fff] (4KB) from e820 map
+dec 23 22:23:39 archlinux kernel: efi: Remove mem45: MMIO range=[0xff000000-0xffffffff] (16MB) from e820 map
+dec 23 22:23:39 archlinux kernel: e820: remove [mem 0xff000000-0xffffffff] device reserved
+dec 23 22:23:39 archlinux kernel: DMI: SMBIOS 3.0.0 present.
+dec 23 22:23:39 archlinux kernel: DMI: Gigabyte Technology Co., Ltd. B250M-D2V/B250M-D2V-CF, BIOS F8 04/10/2018
+dec 23 22:23:39 archlinux kernel: DMI: Memory slots populated: 2/4
+dec 23 22:23:39 archlinux kernel: tsc: Detected 3900.000 MHz processor
+dec 23 22:23:39 archlinux kernel: tsc: Detected 3899.938 MHz TSC
+dec 23 22:23:39 archlinux kernel: e820: update [mem 0x00000000-0x00000fff] System RAM ==> device reserved
+dec 23 22:23:39 archlinux kernel: e820: remove [mem 0x000a0000-0x000fffff] System RAM
+dec 23 22:23:39 archlinux kernel: last_pfn = 0x83f000 max_arch_pfn = 0x400000000
+dec 23 22:23:39 archlinux kernel: MTRR map: 4 entries (3 fixed + 1 variable; max 23), built from 10 variable MTRRs
+dec 23 22:23:39 archlinux kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+dec 23 22:23:39 archlinux kernel: last_pfn = 0xbb000 max_arch_pfn = 0x400000000
+dec 23 22:23:39 archlinux kernel: found SMP MP-table at [mem 0x000fcca0-0x000fccaf]
+dec 23 22:23:39 archlinux kernel: esrt: Reserving ESRT space from 0x00000000b8ce0718 to 0x00000000b8ce0750.
+dec 23 22:23:39 archlinux kernel: e820: update [mem 0xb8ce0000-0xb8ce0fff] System RAM ==> device reserved
+dec 23 22:23:39 archlinux kernel: Using GB pages for direct mapping
+dec 23 22:23:39 archlinux kernel: Secure boot disabled
+dec 23 22:23:39 archlinux kernel: RAMDISK: [mem 0x971f1000-0x9f1fcfff]
+dec 23 22:23:39 archlinux kernel: ACPI: Early table checksum verification disabled
+dec 23 22:23:39 archlinux kernel: ACPI: RSDP 0x00000000BA6AD000 000024 (v02 ALASKA)
+dec 23 22:23:39 archlinux kernel: ACPI: XSDT 0x00000000BA6AD0A8 0000CC (v01 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: FACP 0x00000000BA6D3B00 000114 (v06 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: DSDT 0x00000000BA6AD208 0268F6 (v02 ALASKA A M I    01072009 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: FACS 0x00000000BAA58C40 000040
+dec 23 22:23:39 archlinux kernel: ACPI: APIC 0x00000000BA6D3C18 000084 (v03 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: FPDT 0x00000000BA6D3CA0 000044 (v01 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: MCFG 0x00000000BA6D3CE8 00003C (v01 ALASKA A M I    01072009 MSFT 00000097)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6D3D28 0003BC (v01 ALASKA A M I    00001000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: FIDT 0x00000000BA6D40E8 00009C (v01 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6D4188 003159 (v02 ALASKA A M I    00003000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6D72E8 00255F (v02 ALASKA A M I    00001000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: HPET 0x00000000BA6D9848 000038 (v01 ALASKA A M I    00000001 MSFT 0000005F)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6D9880 000DE5 (v02 ALASKA A M I    00001000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6DA668 002AD7 (v02 ALASKA A M I    00000000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: UEFI 0x00000000BA6DD140 000042 (v01 ALASKA A M I    00000002      01000013)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6DD188 000EDE (v02 ALASKA A M I    00003000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: LPIT 0x00000000BA6DE068 000094 (v01 ALASKA A M I    00000000 MSFT 0000005F)
+dec 23 22:23:39 archlinux kernel: ACPI: WSMT 0x00000000BA6DE100 000028 (v01 ALASKA A M I    00000000 MSFT 0000005F)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6DE128 00029F (v02 ALASKA A M I    00000000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0x00000000BA6DE3C8 003002 (v02 ALASKA A M I    00001000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: DBGP 0x00000000BA6E13D0 000034 (v01 ALASKA A M I    00000002 MSFT 0000005F)
+dec 23 22:23:39 archlinux kernel: ACPI: DBG2 0x00000000BA6E1408 000054 (v00 ALASKA A M I    00000002 MSFT 0000005F)
+dec 23 22:23:39 archlinux kernel: ACPI: DMAR 0x00000000BA6E1460 0000A8 (v01 ALASKA A M I    00000001 INTL 00000001)
+dec 23 22:23:39 archlinux kernel: ACPI: BGRT 0x00000000BA6E1508 000038 (v01 ALASKA A M I    01072009 AMI  00010013)
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving FACP table memory at [mem 0xba6d3b00-0xba6d3c13]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving DSDT table memory at [mem 0xba6ad208-0xba6d3afd]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving FACS table memory at [mem 0xbaa58c40-0xbaa58c7f]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving APIC table memory at [mem 0xba6d3c18-0xba6d3c9b]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving FPDT table memory at [mem 0xba6d3ca0-0xba6d3ce3]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving MCFG table memory at [mem 0xba6d3ce8-0xba6d3d23]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6d3d28-0xba6d40e3]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving FIDT table memory at [mem 0xba6d40e8-0xba6d4183]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6d4188-0xba6d72e0]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6d72e8-0xba6d9846]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving HPET table memory at [mem 0xba6d9848-0xba6d987f]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6d9880-0xba6da664]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6da668-0xba6dd13e]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving UEFI table memory at [mem 0xba6dd140-0xba6dd181]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6dd188-0xba6de065]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving LPIT table memory at [mem 0xba6de068-0xba6de0fb]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving WSMT table memory at [mem 0xba6de100-0xba6de127]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6de128-0xba6de3c6]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving SSDT table memory at [mem 0xba6de3c8-0xba6e13c9]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving DBGP table memory at [mem 0xba6e13d0-0xba6e1403]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving DBG2 table memory at [mem 0xba6e1408-0xba6e145b]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving DMAR table memory at [mem 0xba6e1460-0xba6e1507]
+dec 23 22:23:39 archlinux kernel: ACPI: Reserving BGRT table memory at [mem 0xba6e1508-0xba6e153f]
+dec 23 22:23:39 archlinux kernel: No NUMA configuration found
+dec 23 22:23:39 archlinux kernel: Faking a node at [mem 0x0000000000000000-0x000000083effffff]
+dec 23 22:23:39 archlinux kernel: NODE_DATA(0) allocated [mem 0x83efd4f80-0x83effffff]
+dec 23 22:23:39 archlinux kernel: ACPI: PM-Timer IO Port: 0x1808
+dec 23 22:23:39 archlinux kernel: ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+dec 23 22:23:39 archlinux kernel: ACPI: LAPIC_NMI (acpi_id[0x02] high edge lint[0x1])
+dec 23 22:23:39 archlinux kernel: ACPI: LAPIC_NMI (acpi_id[0x03] high edge lint[0x1])
+dec 23 22:23:39 archlinux kernel: ACPI: LAPIC_NMI (acpi_id[0x04] high edge lint[0x1])
+dec 23 22:23:39 archlinux kernel: IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-119
+dec 23 22:23:39 archlinux kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+dec 23 22:23:39 archlinux kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+dec 23 22:23:39 archlinux kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+dec 23 22:23:39 archlinux kernel: ACPI: HPET id: 0x8086a201 base: 0xfed00000
+dec 23 22:23:39 archlinux kernel: e820: update [mem 0xb68d4000-0xb6918fff] System RAM ==> device reserved
+dec 23 22:23:39 archlinux kernel: TSC deadline timer available
+dec 23 22:23:39 archlinux kernel: CPU topo: Max. logical packages:   1
+dec 23 22:23:39 archlinux kernel: CPU topo: Max. logical nodes:      1
+dec 23 22:23:39 archlinux kernel: CPU topo: Num. nodes per package:  1
+dec 23 22:23:39 archlinux kernel: CPU topo: Max. logical dies:       1
+dec 23 22:23:39 archlinux kernel: CPU topo: Max. dies per package:   1
+dec 23 22:23:39 archlinux kernel: CPU topo: Max. threads per core:   2
+dec 23 22:23:39 archlinux kernel: CPU topo: Num. cores per package:     2
+dec 23 22:23:39 archlinux kernel: CPU topo: Num. threads per package:   4
+dec 23 22:23:39 archlinux kernel: CPU topo: Allowing 4 present CPUs plus 0 hotplug CPUs
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0x00058000-0x00058fff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xb193a000-0xb193bfff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xb68d4000-0xb6918fff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xb8ce0000-0xb8ce0fff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xb9f0a000-0xbaffefff]
+dec 23 22:23:39 archlinux kernel: PM: hibernation: Registered nosave memory: [mem 0xbb000000-0xffffffff]
+dec 23 22:23:39 archlinux kernel: [gap 0xc0000000-0xfdffffff] available for PCI devices
+dec 23 22:23:39 archlinux kernel: Booting paravirtualized kernel on bare hardware
+dec 23 22:23:39 archlinux kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+dec 23 22:23:39 archlinux kernel: Zone ranges:
+dec 23 22:23:39 archlinux kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+dec 23 22:23:39 archlinux kernel:   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+dec 23 22:23:39 archlinux kernel:   Normal   [mem 0x0000000100000000-0x000000083effffff]
+dec 23 22:23:39 archlinux kernel:   Device   empty
+dec 23 22:23:39 archlinux kernel: Movable zone start for each node
+dec 23 22:23:39 archlinux kernel: Early memory node ranges
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x0000000000001000-0x0000000000057fff]
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x0000000000059000-0x000000000009efff]
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x0000000000100000-0x00000000b1939fff]
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x00000000b193c000-0x00000000b9f09fff]
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x00000000bafff000-0x00000000baffffff]
+dec 23 22:23:39 archlinux kernel:   node   0: [mem 0x0000000100000000-0x000000083effffff]
+dec 23 22:23:39 archlinux kernel: Initmem setup node 0 [mem 0x0000000000001000-0x000000083effffff]
+dec 23 22:23:39 archlinux kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone DMA: 97 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone DMA32: 2 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone DMA32: 4341 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone Normal: 20480 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: On node 0, zone Normal: 4096 pages in unavailable ranges
+dec 23 22:23:39 archlinux kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:4 nr_cpu_ids:4 nr_node_ids:1
+dec 23 22:23:39 archlinux kernel: percpu: Embedded 64 pages/cpu s225280 r8192 d28672 u524288
+dec 23 22:23:39 archlinux kernel: pcpu-alloc: s225280 r8192 d28672 u524288 alloc=1*2097152
+dec 23 22:23:39 archlinux kernel: pcpu-alloc: [0] 0 1 2 3 
+dec 23 22:23:39 archlinux kernel: Kernel command line: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+dec 23 22:23:39 archlinux kernel: Unknown kernel command line parameters "splash", will be passed to user space.
+dec 23 22:23:39 archlinux kernel: printk: log buffer data + meta data: 131072 + 557056 = 688128 bytes
+dec 23 22:23:39 archlinux kernel: Dentry cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+dec 23 22:23:39 archlinux kernel: Inode-cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+dec 23 22:23:39 archlinux kernel: software IO TLB: area num 4.
+dec 23 22:23:39 archlinux kernel: Fallback order for Node 0: 0 
+dec 23 22:23:39 archlinux kernel: Built 1 zonelists, mobility grouping on.  Total pages: 8359590
+dec 23 22:23:39 archlinux kernel: Policy zone: Normal
+dec 23 22:23:39 archlinux kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+dec 23 22:23:39 archlinux kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+dec 23 22:23:39 archlinux kernel: Kernel/User page tables isolation: enabled
+dec 23 22:23:39 archlinux kernel: ftrace: allocating 59479 entries in 236 pages
+dec 23 22:23:39 archlinux kernel: ftrace: allocated 236 pages with 5 groups
+dec 23 22:23:39 archlinux kernel: Dynamic Preempt: full
+dec 23 22:23:39 archlinux kernel: rcu: Preemptible hierarchical RCU implementation.
+dec 23 22:23:39 archlinux kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=4.
+dec 23 22:23:39 archlinux kernel: rcu:         RCU priority boosting: priority 1 delay 500 ms.
+dec 23 22:23:39 archlinux kernel:         Trampoline variant of Tasks RCU enabled.
+dec 23 22:23:39 archlinux kernel:         Rude variant of Tasks RCU enabled.
+dec 23 22:23:39 archlinux kernel:         Tracing variant of Tasks RCU enabled.
+dec 23 22:23:39 archlinux kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+dec 23 22:23:39 archlinux kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+dec 23 22:23:39 archlinux kernel: RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+dec 23 22:23:39 archlinux kernel: RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+dec 23 22:23:39 archlinux kernel: NR_IRQS: 524544, nr_irqs: 1024, preallocated irqs: 16
+dec 23 22:23:39 archlinux kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+dec 23 22:23:39 archlinux kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+dec 23 22:23:39 archlinux kernel: kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+dec 23 22:23:39 archlinux kernel: Console: colour dummy device 160x50
+dec 23 22:23:39 archlinux kernel: printk: legacy console [tty0] enabled
+dec 23 22:23:39 archlinux kernel: ACPI: Core revision 20260408
+dec 23 22:23:39 archlinux kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 79635855245 ns
+dec 23 22:23:39 archlinux kernel: APIC: Switch to symmetric I/O mode setup
+dec 23 22:23:39 archlinux kernel: DMAR: Host address width 39
+dec 23 22:23:39 archlinux kernel: DMAR: DRHD base: 0x000000fed90000 flags: 0x0
+dec 23 22:23:39 archlinux kernel: DMAR: dmar0: reg_base_addr fed90000 ver 1:0 cap 1c0000c40660462 ecap 19e2ff0505e
+dec 23 22:23:39 archlinux kernel: DMAR: DRHD base: 0x000000fed91000 flags: 0x1
+dec 23 22:23:39 archlinux kernel: DMAR: dmar1: reg_base_addr fed91000 ver 1:0 cap d2008c40660462 ecap f050da
+dec 23 22:23:39 archlinux kernel: DMAR: RMRR base: 0x000000ba1c8000 end: 0x000000ba1e7fff
+dec 23 22:23:39 archlinux kernel: DMAR: RMRR base: 0x000000bb800000 end: 0x000000bfffffff
+dec 23 22:23:39 archlinux kernel: DMAR-IR: IOAPIC id 2 under DRHD base  0xfed91000 IOMMU 1
+dec 23 22:23:39 archlinux kernel: DMAR-IR: HPET id 0 under DRHD base 0xfed91000
+dec 23 22:23:39 archlinux kernel: DMAR-IR: Queued invalidation will be enabled to support x2apic and Intr-remapping.
+dec 23 22:23:39 archlinux kernel: DMAR-IR: Enabled IRQ remapping in x2apic mode
+dec 23 22:23:39 archlinux kernel: x2apic enabled
+dec 23 22:23:39 archlinux kernel: APIC: Switched APIC routing to: cluster x2apic
+dec 23 22:23:39 archlinux kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+dec 23 22:23:39 archlinux kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x706e415f437, max_idle_ns: 881590810834 ns
+dec 23 22:23:39 archlinux kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 7799.87 BogoMIPS (lpj=3899938)
+dec 23 22:23:39 archlinux kernel: x86/cpu: SGX disabled or unsupported by BIOS.
+dec 23 22:23:39 archlinux kernel: CPU0: Thermal monitoring enabled (TM1)
+dec 23 22:23:39 archlinux kernel: Last level iTLB entries: 4KB 64, 2MB 8, 4MB 8
+dec 23 22:23:39 archlinux kernel: Last level dTLB entries: 4KB 64, 2MB 32, 4MB 32, 1GB 4
+dec 23 22:23:39 archlinux kernel: process: using mwait in idle threads
+dec 23 22:23:39 archlinux kernel: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+dec 23 22:23:39 archlinux kernel: Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+dec 23 22:23:39 archlinux kernel: SRBDS: Mitigation: Microcode
+dec 23 22:23:39 archlinux kernel: Spectre V2 : Mitigation: IBRS
+dec 23 22:23:39 archlinux kernel: RETBleed: Mitigation: IBRS
+dec 23 22:23:39 archlinux kernel: Spectre V2 : User space: Mitigation: STIBP via prctl
+dec 23 22:23:39 archlinux kernel: MDS: Mitigation: Clear CPU buffers
+dec 23 22:23:39 archlinux kernel: MMIO Stale Data: Mitigation: Clear CPU buffers
+dec 23 22:23:39 archlinux kernel: VMSCAPE: Mitigation: IBPB before exit to userspace
+dec 23 22:23:39 archlinux kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+dec 23 22:23:39 archlinux kernel: Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+dec 23 22:23:39 archlinux kernel: Spectre V2 : Enabling IBPB for BPF
+dec 23 22:23:39 archlinux kernel: Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+dec 23 22:23:39 archlinux kernel: GDS: Mitigation: Microcode
+dec 23 22:23:39 archlinux kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+dec 23 22:23:39 archlinux kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+dec 23 22:23:39 archlinux kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+dec 23 22:23:39 archlinux kernel: x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+dec 23 22:23:39 archlinux kernel: x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+dec 23 22:23:39 archlinux kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+dec 23 22:23:39 archlinux kernel: x86/fpu: xstate_offset[3]:  832, xstate_sizes[3]:   64
+dec 23 22:23:39 archlinux kernel: x86/fpu: xstate_offset[4]:  896, xstate_sizes[4]:   64
+dec 23 22:23:39 archlinux kernel: x86/fpu: Enabled xstate features 0x1f, context size is 960 bytes, using 'compacted' format.
+dec 23 22:23:39 archlinux kernel: pid_max: default: 32768 minimum: 301
+dec 23 22:23:39 archlinux kernel: landlock: Up and running.
+dec 23 22:23:39 archlinux kernel: Yama: becoming mindful.
+dec 23 22:23:39 archlinux kernel: LSM support for eBPF active
+dec 23 22:23:39 archlinux kernel: VFS: Disk quotas dquot_6.6.0
+dec 23 22:23:39 archlinux kernel: VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+dec 23 22:23:39 archlinux kernel: Mount-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+dec 23 22:23:39 archlinux kernel: Mountpoint-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+dec 23 22:23:39 archlinux kernel: VFS: Finished mounting rootfs on nullfs
+dec 23 22:23:39 archlinux kernel: smpboot: CPU0: Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz (family: 0x6, model: 0x9e, stepping: 0x9)
+dec 23 22:23:39 archlinux kernel: Performance Events: PEBS fmt3+, Skylake events, 32-deep LBR, full-width counters, Intel PMU driver.
+dec 23 22:23:39 archlinux kernel: ... version:                   4
+dec 23 22:23:39 archlinux kernel: ... bit width:                 48
+dec 23 22:23:39 archlinux kernel: ... generic counters:          4
+dec 23 22:23:39 archlinux kernel: ... generic bitmap:            000000000000000f
+dec 23 22:23:39 archlinux kernel: ... fixed-purpose counters:    3
+dec 23 22:23:39 archlinux kernel: ... fixed-purpose bitmap:      0000000000000007
+dec 23 22:23:39 archlinux kernel: ... value mask:                0000ffffffffffff
+dec 23 22:23:39 archlinux kernel: ... max period:                00007fffffffffff
+dec 23 22:23:39 archlinux kernel: ... global_ctrl mask:          000000070000000f
+dec 23 22:23:39 archlinux kernel: signal: max sigframe size: 2032
+dec 23 22:23:39 archlinux kernel: Estimated ratio of average max frequency by base frequency (times 1024): 1024
+dec 23 22:23:39 archlinux kernel: rcu: Hierarchical SRCU implementation.
+dec 23 22:23:39 archlinux kernel: rcu:         Max phase no-delay instances is 400.
+dec 23 22:23:39 archlinux kernel: Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+dec 23 22:23:39 archlinux kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+dec 23 22:23:39 archlinux kernel: smp: Bringing up secondary CPUs ...
+dec 23 22:23:39 archlinux kernel: smpboot: x86: Booting SMP configuration:
+dec 23 22:23:39 archlinux kernel: .... node  #0, CPUs:      #1 #2 #3
+dec 23 22:23:39 archlinux kernel: MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.
+dec 23 22:23:39 archlinux kernel: MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+dec 23 22:23:39 archlinux kernel: VMSCAPE: SMT on, STIBP is required for full protection. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/vmscape.html for more details.
+dec 23 22:23:39 archlinux kernel: smp: Brought up 1 node, 4 CPUs
+dec 23 22:23:39 archlinux kernel: smpboot: Total of 4 processors activated (31199.50 BogoMIPS)
+dec 23 22:23:39 archlinux kernel: Memory: 32429484K/33438360K available (22578K kernel code, 3078K rwdata, 17956K rodata, 4996K init, 4932K bss, 993972K reserved, 0K cma-reserved)
+dec 23 22:23:39 archlinux kernel: devtmpfs: initialized
+dec 23 22:23:39 archlinux kernel: x86/mm: Memory block size: 128MB
+dec 23 22:23:39 archlinux kernel: ACPI: PM: Registering ACPI NVS region [mem 0xb193a000-0xb193afff] (4096 bytes)
+dec 23 22:23:39 archlinux kernel: ACPI: PM: Registering ACPI NVS region [mem 0xba270000-0xbaa58fff] (8294400 bytes)
+dec 23 22:23:39 archlinux kernel: posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+dec 23 22:23:39 archlinux kernel: futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+dec 23 22:23:39 archlinux kernel: xor: automatically using best checksumming function   avx       
+dec 23 22:23:39 archlinux kernel: PM: RTC time: 21:23:29, date: 2026-12-23
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+dec 23 22:23:39 archlinux kernel: DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+dec 23 22:23:39 archlinux kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+dec 23 22:23:39 archlinux kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+dec 23 22:23:39 archlinux kernel: audit: initializing netlink subsys (disabled)
+dec 23 22:23:39 archlinux kernel: audit: type=2000 audit(1798061009.045:1): state=initialized audit_enabled=0 res=1
+dec 23 22:23:39 archlinux kernel: thermal_sys: Registered thermal governor 'fair_share'
+dec 23 22:23:39 archlinux kernel: thermal_sys: Registered thermal governor 'bang_bang'
+dec 23 22:23:39 archlinux kernel: thermal_sys: Registered thermal governor 'step_wise'
+dec 23 22:23:39 archlinux kernel: thermal_sys: Registered thermal governor 'user_space'
+dec 23 22:23:39 archlinux kernel: thermal_sys: Registered thermal governor 'power_allocator'
+dec 23 22:23:39 archlinux kernel: cpuidle: using governor ladder
+dec 23 22:23:39 archlinux kernel: cpuidle: using governor menu
+dec 23 22:23:39 archlinux kernel: efi: Freeing EFI boot services memory: 156776K
+dec 23 22:23:39 archlinux kernel: ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+dec 23 22:23:39 archlinux kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+dec 23 22:23:39 archlinux kernel: PCI: ECAM [mem 0xf8000000-0xfbffffff] (base 0xf8000000) for domain 0000 [bus 00-3f]
+dec 23 22:23:39 archlinux kernel: PCI: Using configuration type 1 for base access
+dec 23 22:23:39 archlinux kernel: virt/tdx: TDX not supported by the host platform
+dec 23 22:23:39 archlinux kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+dec 23 22:23:39 archlinux kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+dec 23 22:23:39 archlinux kernel: HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+dec 23 22:23:39 archlinux kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+dec 23 22:23:39 archlinux kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+dec 23 22:23:39 archlinux kernel: raid6: using avx2x2 recovery algorithm
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Module Device)
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Processor Device)
+dec 23 22:23:39 archlinux kernel: ACPI: Added _OSI(Processor Aggregator Device)
+dec 23 22:23:39 archlinux kernel: ACPI: 9 ACPI AML tables successfully acquired and loaded
+dec 23 22:23:39 archlinux kernel: ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e7eff]
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_: platform _OSC: OS control mask [0000003b]
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0xFFFF88E9C0288800 0003FF (v02 PmRef  Cpu0Cst  00003001 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0xFFFF88E9C1024000 00079B (v02 PmRef  Cpu0Ist  00003000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0xFFFF88E9C1023800 00065C (v02 PmRef  ApIst    00003000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: Dynamic OEM Table Load:
+dec 23 22:23:39 archlinux kernel: ACPI: SSDT 0xFFFF88E9C0307200 00018A (v02 PmRef  ApCst    00003000 INTL 20160422)
+dec 23 22:23:39 archlinux kernel: ACPI: Interpreter enabled
+dec 23 22:23:39 archlinux kernel: ACPI: PM: (supports S0 S3 S4 S5)
+dec 23 22:23:39 archlinux kernel: ACPI: Using IOAPIC for interrupt routing
+dec 23 22:23:39 archlinux kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+dec 23 22:23:39 archlinux kernel: PCI: Using E820 reservations for host bridge windows
+dec 23 22:23:39 archlinux kernel: ACPI: Enabled 6 GPEs in block 00 to 7F
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.PEG0.PG00: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.PEG1.PG01: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.PEG2.PG02: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP09.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP10.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP11.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP12.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP13.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP01.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP02.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP03.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP04.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP05.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP06.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP07.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP08.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP17.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP18.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP19.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP20.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP14.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP15.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_SB_.PCI0.RP16.PXSX.WRST: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_TZ_.FN00: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_TZ_.FN01: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_TZ_.FN02: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_TZ_.FN03: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: \_TZ_.FN04: New power resource
+dec 23 22:23:39 archlinux kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-3e])
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: platform willing to grant [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: _OSC: platform retains control of PCIe features (AE_ERROR)
+dec 23 22:23:39 archlinux kernel: PCI host bridge to bus 0000:00
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [mem 0xc0000000-0xf7ffffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [mem 0xfd000000-0xfe7fffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: root bus resource [bus 00-3e]
+dec 23 22:23:39 archlinux kernel: acpi PNP0A08:00: OS native features: SHPCHotplug- PCIeHotplug- PME- AER- DPC- LTR-
+dec 23 22:23:39 archlinux kernel: pci 0000:00:00.0: [8086:590f] type 00 class 0x060000 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: [8086:1901] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [io  0xe000-0xefff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [mem 0xf6000000-0xf70fffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [mem 0xe0000000-0xf1ffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:02.0: [8086:5912] type 00 class 0x038000 PCIe Root Complex Integrated Endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:02.0: BAR 0 [mem 0xf5000000-0xf5ffffff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:02.0: BAR 2 [mem 0xd0000000-0xdfffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:02.0: BAR 4 [io  0xf000-0xf03f]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:08.0: [8086:1911] type 00 class 0x088000 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:08.0: BAR 0 [mem 0xf722e000-0xf722efff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:14.0: [8086:a2af] type 00 class 0x0c0330 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:14.0: BAR 0 [mem 0xf7210000-0xf721ffff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:14.0: PME# supported from D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:16.0: [8086:a2ba] type 00 class 0x078000 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:16.0: BAR 0 [mem 0xf722d000-0xf722dfff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:16.0: PME# supported from D3hot
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: [8086:a282] type 00 class 0x010601 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 0 [mem 0xf7228000-0xf7229fff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 1 [mem 0xf722c000-0xf722c0ff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 2 [io  0xf090-0xf097]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 3 [io  0xf080-0xf083]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 4 [io  0xf060-0xf07f]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: BAR 5 [mem 0xf722b000-0xf722b7ff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:17.0: PME# supported from D3hot
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1b.0: [8086:a2eb] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1b.0: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0: [8086:a294] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [io  0xd000-0xdfff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [mem 0xf7100000-0xf71fffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [mem 0xf2100000-0xf21fffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.5: [8086:a295] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.5: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.6: [8086:a296] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.6: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.7: [8086:a297] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.7: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1d.0: [8086:a298] type 01 class 0x060400 PCIe Root Port
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1d.0: PME# supported from D0 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.0: [8086:a2c8] type 00 class 0x060100 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.2: [8086:a2a1] type 00 class 0x058000 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.2: BAR 0 [mem 0xf7224000-0xf7227fff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.3: [8086:a2f0] type 00 class 0x040300 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.3: BAR 0 [mem 0xf7220000-0xf7223fff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.3: BAR 4 [mem 0xf7200000-0xf720ffff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.3: PME# supported from D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.4: [8086:a2a3] type 00 class 0x0c0500 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.4: BAR 0 [mem 0xf722a000-0xf722a0ff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.4: BAR 4 [io  0xf040-0xf05f]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: [10de:1380] type 00 class 0x030000 PCIe Legacy Endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: BAR 0 [mem 0xf6000000-0xf6ffffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: BAR 1 [mem 0xe0000000-0xefffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: BAR 3 [mem 0xf0000000-0xf1ffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: BAR 5 [io  0xe000-0xe07f]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: ROM [mem 0xf7000000-0xf707ffff pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: 32.000 Gb/s available PCIe bandwidth, limited by 2.5 GT/s PCIe x16 link at 0000:00:01.0 (capable of 126.016 Gb/s with 8.0 GT/s PCIe x16 link)
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.1: [10de:0fbc] type 00 class 0x040300 PCIe Endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.1: BAR 0 [mem 0xf7080000-0xf7083fff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: ASPM: current common clock configuration is inconsistent, reconfiguring
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: [10ec:8168] type 00 class 0x020000 PCIe Endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: BAR 0 [io  0xd000-0xd0ff]
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: BAR 2 [mem 0xf7100000-0xf7100fff 64bit]
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: BAR 4 [mem 0xf2100000-0xf2103fff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: supports D1 D2
+dec 23 22:23:39 archlinux kernel: pci 0000:03:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKE configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKF configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKG configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: ACPI: PCI: Interrupt link LNKH configured for IRQ 11
+dec 23 22:23:39 archlinux kernel: iommu: Default domain type: Translated
+dec 23 22:23:39 archlinux kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+dec 23 22:23:39 archlinux kernel: SCSI subsystem initialized
+dec 23 22:23:39 archlinux kernel: libata version 3.00 loaded.
+dec 23 22:23:39 archlinux kernel: ACPI: bus type USB registered
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver usbfs
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver hub
+dec 23 22:23:39 archlinux kernel: usbcore: registered new device driver usb
+dec 23 22:23:39 archlinux kernel: EDAC MC: Ver: 3.0.0
+dec 23 22:23:39 archlinux kernel: efivars: Registered efivars operations
+dec 23 22:23:39 archlinux kernel: NetLabel: Initializing
+dec 23 22:23:39 archlinux kernel: NetLabel:  domain hash size = 128
+dec 23 22:23:39 archlinux kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+dec 23 22:23:39 archlinux kernel: NetLabel:  unlabeled traffic allowed by default
+dec 23 22:23:39 archlinux kernel: mctp: management component transport protocol core
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_MCTP protocol family
+dec 23 22:23:39 archlinux kernel: PCI: Using ACPI for IRQ routing
+dec 23 22:23:39 archlinux kernel: PCI: pci_cache_line_size set to 64 bytes
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0x00058000-0x0005ffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0x0009f000-0x0009ffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0xb193a000-0xb3ffffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0xb68d4000-0xb7ffffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0xb8ce0000-0xbbffffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0xb9f0a000-0xbbffffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0xbb000000-0xbbffffff]
+dec 23 22:23:39 archlinux kernel: e820: register RAM buffer resource [mem 0x83f000000-0x83fffffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: vgaarb: setting as boot VGA device
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: vgaarb: bridge control possible
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+dec 23 22:23:39 archlinux kernel: vgaarb: loaded
+dec 23 22:23:39 archlinux kernel: hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0
+dec 23 22:23:39 archlinux kernel: hpet0: 8 comparators, 64-bit 24.000000 MHz counter
+dec 23 22:23:39 archlinux kernel: clocksource: Switched to clocksource tsc-early
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:00: Reserved [io  0x0a00-0x0a2f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:00: Reserved [io  0x0a30-0x0a3f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:00: Reserved [io  0x0a40-0x0a4f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x002e-0x002f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x004e-0x004f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0061]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0063]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0065]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0067]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0070]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0080]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x0092]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Skipped [io  0x00b2-0x00b3]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Reserved [io  0x0680-0x069f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Reserved [io  0xffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Reserved [io  0xffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Reserved [io  0xffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Could not reserve [io  0x1800-0x18fe]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:01: Reserved [io  0x164e-0x164f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:02: Reserved [io  0x0800-0x087f]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xfed10000-0xfed17fff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xfed18000-0xfed18fff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xfed19000-0xfed19fff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xf8000000-0xfbffffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xfed20000-0xfed3ffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Could not reserve [mem 0xfed90000-0xfed93fff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xfed45000-0xfed8ffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xff000000-0xffffffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Could not reserve [mem 0xfee00000-0xfeefffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:03: Reserved [mem 0xf7fe0000-0xf7ffffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfd000000-0xfdabffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfdad0000-0xfdadffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfdb00000-0xfdffffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Could not reserve [mem 0xfe000000-0xfe01ffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfe036000-0xfe03bfff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfe03d000-0xfe3fffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:04: Reserved [mem 0xfe410000-0xfe7fffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:05: Reserved [io  0xff00-0xfffe]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:06: Reserved [mem 0xfdaf0000-0xfdafffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:06: Reserved [mem 0xfdae0000-0xfdaeffff]
+dec 23 22:23:39 archlinux kernel: acpi PNP0C02:06: Reserved [mem 0xfdac0000-0xfdacffff]
+dec 23 22:23:39 archlinux kernel: pnp: PnP ACPI init
+dec 23 22:23:39 archlinux kernel: pnp 00:00: [dma 0 disabled]
+dec 23 22:23:39 archlinux kernel: pnp: PnP ACPI: found 1 devices
+dec 23 22:23:39 archlinux kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_INET protocol family
+dec 23 22:23:39 archlinux kernel: IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+dec 23 22:23:39 archlinux kernel: tcp_listen_portaddr_hash hash table entries: 16384 (order: 6, 262144 bytes, linear)
+dec 23 22:23:39 archlinux kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+dec 23 22:23:39 archlinux kernel: TCP established hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+dec 23 22:23:39 archlinux kernel: TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+dec 23 22:23:39 archlinux kernel: TCP: Hash tables configured (established 262144 bind 65536)
+dec 23 22:23:39 archlinux kernel: MPTCP token hash table entries: 32768 (order: 8, 786432 bytes, linear)
+dec 23 22:23:39 archlinux kernel: UDP hash table entries: 16384 (order: 8, 1048576 bytes, linear)
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_XDP protocol family
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [io  0xe000-0xefff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [mem 0xf6000000-0xf70fffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:01.0:   bridge window [mem 0xe0000000-0xf1ffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1b.0: PCI bridge to [bus 02]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0: PCI bridge to [bus 03]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [io  0xd000-0xdfff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [mem 0xf7100000-0xf71fffff]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.0:   bridge window [mem 0xf2100000-0xf21fffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.5: PCI bridge to [bus 04]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.6: PCI bridge to [bus 05]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1c.7: PCI bridge to [bus 06]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1d.0: PCI bridge to [bus 07]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: resource 7 [mem 0xc0000000-0xf7ffffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:00: resource 8 [mem 0xfd000000-0xfe7fffff window]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:01: resource 0 [io  0xe000-0xefff]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:01: resource 1 [mem 0xf6000000-0xf70fffff]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:01: resource 2 [mem 0xe0000000-0xf1ffffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:03: resource 0 [io  0xd000-0xdfff]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:03: resource 1 [mem 0xf7100000-0xf71fffff]
+dec 23 22:23:39 archlinux kernel: pci_bus 0000:03: resource 2 [mem 0xf2100000-0xf21fffff 64bit pref]
+dec 23 22:23:39 archlinux kernel: pci 0000:00:14.0: quirk_usb_early_handoff+0x0/0x7f0 took 26657 usecs
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.1: extending delay after power-on from D3hot to 20 msec
+dec 23 22:23:39 archlinux kernel: pci 0000:01:00.1: D0 power state depends on 0000:01:00.0
+dec 23 22:23:39 archlinux kernel: PCI: CLS 64 bytes, default 64
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.1: [8086:a2a0] type 00 class 0x058000 conventional PCI endpoint
+dec 23 22:23:39 archlinux kernel: pci 0000:00:1f.1: BAR 0 [mem 0xfd000000-0xfdffffff 64bit]
+dec 23 22:23:39 archlinux kernel: PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+dec 23 22:23:39 archlinux kernel: software IO TLB: mapped [mem 0x00000000ac434000-0x00000000b0434000] (64MB)
+dec 23 22:23:39 archlinux kernel: Trying to unpack rootfs image as initramfs...
+dec 23 22:23:39 archlinux kernel: Initialise system trusted keyrings
+dec 23 22:23:39 archlinux kernel: Key type blacklist registered
+dec 23 22:23:39 archlinux kernel: workingset: timestamp_bits=36 (anon: 31) max_order=23 bucket_order=0 (anon: 0)
+dec 23 22:23:39 archlinux kernel: fuse: init (API version 7.46)
+dec 23 22:23:39 archlinux kernel: integrity: Platform Keyring initialized
+dec 23 22:23:39 archlinux kernel: integrity: Machine keyring initialized
+dec 23 22:23:39 archlinux kernel: Key type asymmetric registered
+dec 23 22:23:39 archlinux kernel: Asymmetric key parser 'x509' registered
+dec 23 22:23:39 archlinux kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+dec 23 22:23:39 archlinux kernel: io scheduler mq-deadline registered
+dec 23 22:23:39 archlinux kernel: io scheduler kyber registered
+dec 23 22:23:39 archlinux kernel: io scheduler bfq registered
+dec 23 22:23:39 archlinux kernel: raid6: skipped pq benchmark and selected avx2x4
+dec 23 22:23:39 archlinux kernel: ledtrig-cpu: registered to indicate activity on CPUs
+dec 23 22:23:39 archlinux kernel: input: Sleep Button as /devices/platform/PNP0C0E:00/input/input0
+dec 23 22:23:39 archlinux kernel: ACPI: button: Sleep Button [SLPB]
+dec 23 22:23:39 archlinux kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input1
+dec 23 22:23:39 archlinux kernel: ACPI: button: Power Button [PWRB]
+dec 23 22:23:39 archlinux kernel: input: Power Button as /devices/platform/LNXPWRBN:00/input/input2
+dec 23 22:23:39 archlinux kernel: ACPI: button: Power Button [PWRF]
+dec 23 22:23:39 archlinux kernel: acpi LNXTHERM:00: registered as thermal_zone0
+dec 23 22:23:39 archlinux kernel: ACPI: thermal: Thermal Zone [TZ00] (28 C)
+dec 23 22:23:39 archlinux kernel: acpi LNXTHERM:01: registered as thermal_zone1
+dec 23 22:23:39 archlinux kernel: ACPI: thermal: Thermal Zone [TZ01] (30 C)
+dec 23 22:23:39 archlinux kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+dec 23 22:23:39 archlinux kernel: 00:00: ttyS0 I/O:0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+dec 23 22:23:39 archlinux kernel: Non-volatile memory driver v1.3
+dec 23 22:23:39 archlinux kernel: ACPI: bus type drm_connector registered
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: 6/6 ports implemented (port mask 0x3f)
+dec 23 22:23:39 archlinux kernel: ahci 0000:00:17.0: flags: 64bit ncq sntf pm led clo only pio slum part ems deso sadm sds apst 
+dec 23 22:23:39 archlinux kernel: scsi host0: ahci
+dec 23 22:23:39 archlinux kernel: scsi host1: ahci
+dec 23 22:23:39 archlinux kernel: scsi host2: ahci
+dec 23 22:23:39 archlinux kernel: scsi host3: ahci
+dec 23 22:23:39 archlinux kernel: scsi host4: ahci
+dec 23 22:23:39 archlinux kernel: scsi host5: ahci
+dec 23 22:23:39 archlinux kernel: ata1: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b100 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: ata2: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b180 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: ata3: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b200 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: ata4: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b280 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: ata5: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b300 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: ata6: SATA max UDMA/133 abar m2048@0xf722b000 port 0xf722b380 irq 127 lpm-pol 1 ext
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 1
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: hcc params 0x200077c1 hci version 0x100 quirks 0x0000000000009810
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 2
+dec 23 22:23:39 archlinux kernel: xhci_hcd 0000:00:14.0: Host supports USB 3.0 SuperSpeed
+dec 23 22:23:39 archlinux kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+dec 23 22:23:39 archlinux kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+dec 23 22:23:39 archlinux kernel: usb usb1: Product: xHCI Host Controller
+dec 23 22:23:39 archlinux kernel: usb usb1: Manufacturer: Linux 7.3.9-arch1-1 xhci-hcd
+dec 23 22:23:39 archlinux kernel: usb usb1: SerialNumber: 0000:00:14.0
+dec 23 22:23:39 archlinux kernel: hub 1-0:1.0: USB hub found
+dec 23 22:23:39 archlinux kernel: hub 1-0:1.0: 12 ports detected
+dec 23 22:23:39 archlinux kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+dec 23 22:23:39 archlinux kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+dec 23 22:23:39 archlinux kernel: usb usb2: Product: xHCI Host Controller
+dec 23 22:23:39 archlinux kernel: usb usb2: Manufacturer: Linux 7.3.9-arch1-1 xhci-hcd
+dec 23 22:23:39 archlinux kernel: usb usb2: SerialNumber: 0000:00:14.0
+dec 23 22:23:39 archlinux kernel: hub 2-0:1.0: USB hub found
+dec 23 22:23:39 archlinux kernel: hub 2-0:1.0: 6 ports detected
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver usbserial_generic
+dec 23 22:23:39 archlinux kernel: usbserial: USB Serial support registered for generic
+dec 23 22:23:39 archlinux kernel: i8042: PNP: No PS/2 controller found.
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: RTC can wake from S4
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: registered as rtc0
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-23T21:23:29 UTC (1798061009)
+dec 23 22:23:39 archlinux kernel: rtc_cmos PNP0B00:00: alarms up to one month, y3k, 242 bytes nvram
+dec 23 22:23:39 archlinux kernel: intel_pstate: Intel P-state driver initializing
+dec 23 22:23:39 archlinux kernel: intel_pstate: Disabling energy efficiency optimization
+dec 23 22:23:39 archlinux kernel: intel_pstate: HWP enabled
+dec 23 22:23:39 archlinux kernel: Relocating firmware framebuffer to offset 0x0000000001000000[d] within [mem 0xf0000000-0xf1ffffff flags 0x14220c]
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+dec 23 22:23:39 archlinux kernel: fbcon: Deferring console take-over
+dec 23 22:23:39 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+dec 23 22:23:39 archlinux kernel: hid: raw HID events driver (C) Jiri Kosina
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver usbhid
+dec 23 22:23:39 archlinux kernel: usbhid: USB HID core driver
+dec 23 22:23:39 archlinux kernel: drop_monitor: Initializing network drop monitor service
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_INET6 protocol family
+dec 23 22:23:39 archlinux kernel: Segment Routing with IPv6
+dec 23 22:23:39 archlinux kernel: RPL Segment Routing with IPv6
+dec 23 22:23:39 archlinux kernel: In-situ OAM (IOAM) with IPv6
+dec 23 22:23:39 archlinux kernel: NET: Registered PF_PACKET protocol family
+dec 23 22:23:39 archlinux kernel: microcode: Current revision: 0x000000f8
+dec 23 22:23:39 archlinux kernel: microcode: Updated early from: 0x00000084
+dec 23 22:23:39 archlinux kernel: IPI shorthand broadcast: enabled
+dec 23 22:23:39 archlinux kernel: sched_clock: Marking stable (416001063, 3462319)->(421785975, -2322593)
+dec 23 22:23:39 archlinux kernel: registered taskstats version 1
+dec 23 22:23:39 archlinux kernel: Loading compiled-in X.509 certificates
+dec 23 22:23:39 archlinux kernel: Freeing initrd memory: 131120K
+dec 23 22:23:39 archlinux kernel: Loaded X.509 cert 'Build time autogenerated kernel key: e8345dd47dfb661fc18eb6198b756c1d16303410'
+dec 23 22:23:39 archlinux kernel: Demotion targets for Node 0: null
+dec 23 22:23:39 archlinux kernel: Key type .fscrypt registered
+dec 23 22:23:39 archlinux kernel: Key type fscrypt-provisioning registered
+dec 23 22:23:39 archlinux kernel: Btrfs loaded, zoned=yes, fsverity=yes
+dec 23 22:23:39 archlinux kernel: Key type big_key registered
+dec 23 22:23:39 archlinux kernel: PM:   Magic number: 6:817:399
+dec 23 22:23:39 archlinux kernel: RAS: Correctable Errors collector initialized.
+dec 23 22:23:39 archlinux kernel: clk: Disabling unused clocks
+dec 23 22:23:39 archlinux kernel: PM: genpd: Disabling unused power domains
+dec 23 22:23:39 archlinux kernel: usb 1-3: new high-speed USB device number 2 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: ata6: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+dec 23 22:23:39 archlinux kernel: ata4: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+dec 23 22:23:39 archlinux kernel: ata3: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+dec 23 22:23:39 archlinux kernel: ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT5._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT5._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata5: SATA link down (SStatus 0 SControl 300)
+dec 23 22:23:39 archlinux kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+dec 23 22:23:39 archlinux kernel: ata6.00: ATA-10: KINGSTON SA400S37480G, SBFKB1H5, max UDMA/133
+dec 23 22:23:39 archlinux kernel: ata6.00: 937703088 sectors, multi 1: LBA48 NCQ (depth 32), AA
+dec 23 22:23:39 archlinux kernel: ata6.00: Features: DIPM
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT5._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT5._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata2.00: Model 'SAMSUNG SSD PM830 2.5" 7mm 128GB', rev 'CXM03D1Q', applying quirks: zeroaftertrim
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT1._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT1._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT2._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT2._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata6.00: configured for UDMA/133
+dec 23 22:23:39 archlinux kernel: ata2.00: ATA-8: SAMSUNG SSD PM830 2.5" 7mm 128GB, CXM03D1Q, max UDMA/133
+dec 23 22:23:39 archlinux kernel: ata3.00: ATA-8: WDC WD5000AAKX-22ERMA0, 17.01H17, max UDMA/133
+dec 23 22:23:39 archlinux kernel: ata2.00: 250069680 sectors, multi 16: LBA48 NCQ (depth 32), AA
+dec 23 22:23:39 archlinux kernel: ata2.00: Features: HIPM DIPM
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT1._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT1._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT3._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT3._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata3.00: 976773168 sectors, multi 16: LBA48 NCQ (depth 32), AA
+dec 23 22:23:39 archlinux kernel: ata3.00: Features: HIPM
+dec 23 22:23:39 archlinux kernel: ata4.00: ATA-8: WDC WD1002FAEX-00Z3A0, 05.01D05, max UDMA/133
+dec 23 22:23:39 archlinux kernel: ata2.00: configured for UDMA/133
+dec 23 22:23:39 archlinux kernel: ata4.00: 1953525168 sectors, multi 16: LBA48 NCQ (depth 32), AA
+dec 23 22:23:39 archlinux kernel: ata4.00: Features: HIPM
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT2._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT2._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata3.00: configured for UDMA/133
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT3._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT3._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata4.00: configured for UDMA/133
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT0._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT0._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata1.00: ATA-9: SPCC Solid State Disk, H220115, max UDMA/133
+dec 23 22:23:39 archlinux kernel: ata1.00: 500118192 sectors, multi 1: LBA48 NCQ (depth 32), AA
+dec 23 22:23:39 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.SAT0.PRT0._GTF.DSSP], AE_NOT_FOUND (20260408/psargs-365)
+dec 23 22:23:39 archlinux kernel: ACPI Error: Aborting method \_SB.PCI0.SAT0.PRT0._GTF due to previous error (AE_NOT_FOUND) (20260408/psparse-543)
+dec 23 22:23:39 archlinux kernel: ata1.00: configured for UDMA/133
+dec 23 22:23:39 archlinux kernel: scsi 0:0:0:0: Direct-Access     ATA      SPCC Solid State 115  PQ: 0 ANSI: 5
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] 500118192 512-byte logical blocks: (256 GB/238 GiB)
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: scsi 1:0:0:0: Direct-Access     ATA      SAMSUNG SSD PM83 3D1Q PQ: 0 ANSI: 5
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] 250069680 512-byte logical blocks: (128 GB/119 GiB)
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] Mode Sense: 00 3a 00 00
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] Preferred minimum I/O size 512 bytes
+dec 23 22:23:39 archlinux kernel: scsi 2:0:0:0: Direct-Access     ATA      WDC WD5000AAKX-2 1H17 PQ: 0 ANSI: 5
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] 976773168 512-byte logical blocks: (500 GB/466 GiB)
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] Mode Sense: 00 3a 00 00
+dec 23 22:23:39 archlinux kernel: scsi 3:0:0:0: Direct-Access     ATA      WDC WD1002FAEX-0 1D05 PQ: 0 ANSI: 5
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] Preferred minimum I/O size 512 bytes
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] 1953525168 512-byte logical blocks: (1.00 TB/932 GiB)
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] Mode Sense: 00 3a 00 00
+dec 23 22:23:39 archlinux kernel: scsi 5:0:0:0: Direct-Access     ATA      KINGSTON SA400S3 B1H5 PQ: 0 ANSI: 5
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] Preferred minimum I/O size 512 bytes
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] 937703088 512-byte logical blocks: (480 GB/447 GiB)
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] Mode Sense: 00 3a 00 00
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] Preferred minimum I/O size 512 bytes
+dec 23 22:23:39 archlinux kernel:  sdb: sdb1 sdb2
+dec 23 22:23:39 archlinux kernel:  sda: sda1 sda2 sda3 sda4
+dec 23 22:23:39 archlinux kernel: sd 1:0:0:0: [sdb] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel: sd 0:0:0:0: [sda] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel:  sde: sde1 sde2
+dec 23 22:23:39 archlinux kernel: sd 5:0:0:0: [sde] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel:  sdd: sdd1
+dec 23 22:23:39 archlinux kernel: sd 3:0:0:0: [sdd] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel: usb 1-3: New USB device found, idVendor=174c, idProduct=55aa, bcdDevice= 1.00
+dec 23 22:23:39 archlinux kernel: usb 1-3: New USB device strings: Mfr=2, Product=3, SerialNumber=1
+dec 23 22:23:39 archlinux kernel: usb 1-3: Product: ASMT105x
+dec 23 22:23:39 archlinux kernel: usb 1-3: Manufacturer: ASMT
+dec 23 22:23:39 archlinux kernel: usb 1-3: SerialNumber: 234567890126
+dec 23 22:23:39 archlinux kernel:  sdc: sdc1
+dec 23 22:23:39 archlinux kernel: sd 2:0:0:0: [sdc] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel: Freeing unused decrypted memory: 2028K
+dec 23 22:23:39 archlinux kernel: Freeing unused kernel image (initmem) memory: 4996K
+dec 23 22:23:39 archlinux kernel: Write protecting the kernel read-only data: 43008k
+dec 23 22:23:39 archlinux kernel: Freeing unused kernel image (text/rodata gap) memory: 1996K
+dec 23 22:23:39 archlinux kernel: Freeing unused kernel image (rodata/data gap) memory: 476K
+dec 23 22:23:39 archlinux kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+dec 23 22:23:39 archlinux kernel: rodata_test: all tests were successful
+dec 23 22:23:39 archlinux kernel: x86/mm: Checking user space page tables
+dec 23 22:23:39 archlinux kernel: usb 1-7: new full-speed USB device number 3 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+dec 23 22:23:39 archlinux kernel: Run /init as init process
+dec 23 22:23:39 archlinux kernel:   with arguments:
+dec 23 22:23:39 archlinux kernel:     /init
+dec 23 22:23:39 archlinux kernel:     splash
+dec 23 22:23:39 archlinux kernel:   with environment:
+dec 23 22:23:39 archlinux kernel:     HOME=/
+dec 23 22:23:39 archlinux kernel:     TERM=linux
+dec 23 22:23:39 archlinux kernel: usb 1-7: New USB device found, idVendor=0a05, idProduct=7211, bcdDevice= 1.00
+dec 23 22:23:39 archlinux kernel: usb 1-7: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+dec 23 22:23:39 archlinux kernel: usb 1-7: Product: USB2.0 HUB
+dec 23 22:23:39 archlinux kernel: hub 1-7:1.0: USB hub found
+dec 23 22:23:39 archlinux kernel: hub 1-7:1.0: 4 ports detected
+dec 23 22:23:39 archlinux kernel: ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+dec 23 22:23:39 archlinux kernel: input: Video Bus as /devices/pci0000:00/acpi.video_bus.0/input/input3
+dec 23 22:23:39 archlinux kernel: usb-storage 1-3:1.0: USB Mass Storage device detected
+dec 23 22:23:39 archlinux kernel: usb-storage 1-3:1.0: Quirks match for vid 174c pid 55aa: 400000
+dec 23 22:23:39 archlinux kernel: scsi host6: usb-storage 1-3:1.0
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver usb-storage
+dec 23 22:23:39 archlinux kernel: usbcore: registered new interface driver uas
+dec 23 22:23:39 archlinux kernel: tsc: Refined TSC clocksource calibration: 3912.000 MHz
+dec 23 22:23:39 archlinux kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x70c747804da, max_idle_ns: 881591211608 ns
+dec 23 22:23:39 archlinux kernel: clocksource: Switched to clocksource tsc
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: new full-speed USB device number 4 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: New USB device found, idVendor=1395, idProduct=005d, bcdDevice= 0.10
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: Product: Sennheiser Main Audio
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: Manufacturer: Conexant
+dec 23 22:23:39 archlinux kernel: usb 1-7.1: SerialNumber: 00000000
+dec 23 22:23:39 archlinux kernel: input: Conexant Sennheiser Main Audio Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: enabling device (0000 -> 0003)
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Found kabylake (device ID 5912) integrated display version 9.00 stepping C0
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/kbl_dmc_ver1_04.bin (v1.4)
+dec 23 22:23:39 archlinux kernel: input: Conexant Sennheiser Main Audio as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input5
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:1395:005D.0001: input,hiddev96,hidraw0: USB HID v1.11 Device [Conexant Sennheiser Main Audio] on usb-0000:00:14.0-7.1/input5
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: new full-speed USB device number 5 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: New USB device found, idVendor=09da, idProduct=385b, bcdDevice= 0.25
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: Product: USB DEVICE  
+dec 23 22:23:39 archlinux kernel: usb 1-7.3: Manufacturer: COMPANY 
+dec 23 22:23:39 archlinux kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input7
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:09DA:385B.0002: input,hidraw1: USB HID v1.11 Keyboard [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input0
+dec 23 22:23:39 archlinux kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input8
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:09DA:385B.0003: input,hidraw2: USB HID v1.11 Mouse [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input1
+dec 23 22:23:39 archlinux kernel: input: COMPANY  USB DEVICE   Keyboard as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9
+dec 23 22:23:39 archlinux kernel: input: COMPANY  USB DEVICE   Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input10
+dec 23 22:23:39 archlinux kernel: input: COMPANY  USB DEVICE   as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input11
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:09DA:385B.0004: input,hiddev97,hidraw3: USB HID v1.11 Keyboard [COMPANY  USB DEVICE  ] on usb-0000:00:14.0-7.3/input2
+dec 23 22:23:39 archlinux kernel: usb 1-7.4: new low-speed USB device number 6 using xhci_hcd
+dec 23 22:23:39 archlinux kernel: scsi 6:0:0:0: Direct-Access     ST925032 0AS              0    PQ: 0 ANSI: 6
+dec 23 22:23:39 archlinux kernel: usb 1-7.4: New USB device found, idVendor=13ba, idProduct=0018, bcdDevice= 0.01
+dec 23 22:23:39 archlinux kernel: usb 1-7.4: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+dec 23 22:23:39 archlinux kernel: usb 1-7.4: Product: Barcode Reader 
+dec 23 22:23:39 archlinux kernel: input: Barcode Reader  as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input12
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:13BA:0018.0005: input,hidraw4: USB HID v1.10 Keyboard [Barcode Reader ] on usb-0000:00:14.0-7.4/input0
+dec 23 22:23:39 archlinux kernel: input: Barcode Reader  Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13
+dec 23 22:23:39 archlinux kernel: input: Barcode Reader  System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14
+dec 23 22:23:39 archlinux kernel: input: Barcode Reader  Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input15
+dec 23 22:23:39 archlinux kernel: hid-generic 0003:13BA:0018.0006: input,hidraw5: USB HID v1.10 Mouse [Barcode Reader ] on usb-0000:00:14.0-7.4/input1
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] 488397168 512-byte logical blocks: (250 GB/233 GiB)
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Write Protect is off
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Mode Sense: 43 00 00 00
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] [ENCODER:113:DDI A/PHY A] failed to retrieve link info, disabling eDP
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Registered 3 planes with drm panic
+dec 23 22:23:39 archlinux kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+dec 23 22:23:39 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:39 archlinux kernel:  sdf: sdf1 sdf2
+dec 23 22:23:39 archlinux kernel: sd 6:0:0:0: [sdf] Attached SCSI disk
+dec 23 22:23:39 archlinux kernel: BTRFS: device fsid e5649d1d-1f22-414f-8a8b-f3062538f501 devid 1 transid 3575 /dev/sdf2 (8:82) scanned by mount (253)
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2): first mount of filesystem e5649d1d-1f22-414f-8a8b-f3062538f501
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2): using crc32c checksum algorithm
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2): enabling free space tree
+dec 23 22:23:39 archlinux systemd[1]: systemd 262.3-1-arch running in system mode (+PAM +AUDIT -SELINUX +APPARMOR -IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+dec 23 22:23:39 archlinux systemd[1]: Detected architecture x86-64.
+dec 23 22:23:39 archlinux systemd[1]: bpf-restrict-fs: LSM BPF program attached
+dec 23 22:23:39 archlinux kernel: zram: Added device: zram0
+dec 23 22:23:39 archlinux systemd[1]: Queued start job for default target Graphical Interface.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/dirmngr.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/getty.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/gpg-agent.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/gpg-agent-browser.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/gpg-agent-extra.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/gpg-agent-ssh.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/keyboxd.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/modprobe.
+dec 23 22:23:39 archlinux systemd[1]: Created slice Slice /system/systemd-zram-setup.
+dec 23 22:23:39 archlinux systemd[1]: Created slice User and Session Slice.
+dec 23 22:23:39 archlinux systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+dec 23 22:23:39 archlinux systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+dec 23 22:23:39 archlinux systemd[1]: Expecting device /dev/disk/by-uuid/E58E-BE7C...
+dec 23 22:23:39 archlinux systemd[1]: Expecting device /dev/disk/by-uuid/e5649d1d-1f22-414f-8a8b-f3062538f501...
+dec 23 22:23:39 archlinux systemd[1]: Expecting device /dev/zram0...
+dec 23 22:23:39 archlinux systemd[1]: Reached target Local dm-clone Devices.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Login Prompts.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Image Downloads.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Local Integrity Protected Volumes.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Remote File Systems.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Slice Units.
+dec 23 22:23:39 archlinux systemd[1]: Reached target Local Verity Protected Volumes.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Device-mapper event daemon FIFOs.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Query the User Interactively for a Password.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Process Core Dump Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Credential Encryption/Decryption.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Disk Encryption Enrollment Service Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Factory Reset Management.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Hostname Service Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Journal Socket (/dev/log).
+dec 23 22:23:39 archlinux systemd[1]: Listening on Journal Sockets.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Console Output Muting Service Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Network Management Metrics Varlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Network Management Varlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Network Management Netlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+dec 23 22:23:39 archlinux systemd[1]: Listening on Disk Repartitioning Service Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Resolve Monitor Varlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Resolve Service Varlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Simple Block Device Backed Storage Provider.
+dec 23 22:23:39 archlinux systemd[1]: Listening on Simple File System Backed Storage Provider.
+dec 23 22:23:39 archlinux systemd[1]: Listening on System Install Tool.
+dec 23 22:23:39 archlinux systemd[1]: Listening on System Updates.
+dec 23 22:23:39 archlinux systemd[1]: Listening on udev Kernel Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on udev Varlink Socket.
+dec 23 22:23:39 archlinux systemd[1]: Listening on User Database Manager Socket.
+dec 23 22:23:39 archlinux systemd[1]: Mounting Huge Pages File System...
+dec 23 22:23:39 archlinux systemd[1]: Mounting POSIX Message Queue File System...
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Debug File System...
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Trace File System...
+dec 23 22:23:39 archlinux systemd[1]: Starting Create List of Static Device Nodes...
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+dec 23 22:23:39 archlinux systemd[1]: Mounting Kernel Configuration File System...
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+dec 23 22:23:39 archlinux systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+dec 23 22:23:39 archlinux systemd[1]: Mounting FUSE Control File System...
+dec 23 22:23:39 archlinux systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+dec 23 22:23:39 archlinux systemd[1]: Starting Journal Service...
+dec 23 22:23:39 archlinux systemd[1]: Starting Load Kernel Modules...
+dec 23 22:23:39 archlinux systemd[1]: Starting Generate Network Units from Kernel Command Line...
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: Starting Remount Root and Kernel File Systems...
+dec 23 22:23:39 archlinux systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+dec 23 22:23:39 archlinux systemd[1]: TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+dec 23 22:23:39 archlinux systemd[1]: Starting Load udev Rules from Credentials...
+dec 23 22:23:39 archlinux systemd[1]: Starting Coldplug All udev Devices...
+dec 23 22:23:39 archlinux systemd[1]: Starting Virtual Console Setup...
+dec 23 22:23:39 archlinux systemd[1]: Finished Create List of Static Device Nodes.
+dec 23 22:23:39 archlinux systemd-journald[315]: Collecting audit messages is disabled.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: loading out-of-tree module taints kernel.
+dec 23 22:23:39 archlinux kernel: nvidia_340xx_wq: module verification failed: signature and/or required key missing - tainting kernel
+dec 23 22:23:39 archlinux systemd[1]: Started Journal Service.
+dec 23 22:23:39 archlinux kernel: BTRFS info (device sdf2 state M): use zstd compression, level 3
+dec 23 22:23:39 archlinux kernel: nvidia: module license 'NVIDIA' taints kernel.
+dec 23 22:23:39 archlinux kernel: Disabling lock debugging due to kernel taint
+dec 23 22:23:39 archlinux kernel: nvidia: module license taints kernel.
+dec 23 22:23:39 archlinux kernel: ------------[ cut here ]------------
+dec 23 22:23:39 archlinux kernel: Unpatched return thunk in use. This should not happen!
+dec 23 22:23:39 archlinux kernel: WARNING: arch/x86/kernel/cpu/bugs.c:3788 at __warn_thunk+0x10/0x20, CPU#0: systemd-modules/317
+dec 23 22:23:39 archlinux kernel: Modules linked in: nvidia(POE+) nvidia_340xx_wq(OE) zram 842_decompress 842_compress lz4hc_compress i915 uas usb_storage drm_buddy i2c_algo_bit video ttm wmi intel_gtt drm_display_helper cec
+dec 23 22:23:39 archlinux kernel: CPU: 0 UID: 0 PID: 317 Comm: systemd-modules Tainted: P           OE       7.3.9-arch1-1 #1 PREEMPT(full)  0b499f24bb5a9a1d17e164c47f9f5b5621139fa1
+dec 23 22:23:39 archlinux kernel: Tainted: [P]=PROPRIETARY_MODULE, [O]=OOT_MODULE, [E]=UNSIGNED_MODULE
+dec 23 22:23:39 archlinux kernel: Hardware name: Gigabyte Technology Co., Ltd. B250M-D2V/B250M-D2V-CF, BIOS F8 04/10/2018
+dec 23 22:23:39 archlinux kernel: RIP: 0010:__warn_thunk+0x10/0x20
+dec 23 22:23:39 archlinux kernel: Code: c3 cc cc cc cc 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 40 d6 0f 1f 44 00 00 48 8d 3d 50 aa 9f 02 <67> 48 0f b9 3a c3 cc cc cc cc 66 0f 1f 44 00 00 90 90 90 90 90 90
+dec 23 22:23:39 archlinux kernel: RSP: 0000:ffffd0cf405b7a30 EFLAGS: 00010246
+dec 23 22:23:39 archlinux kernel: RAX: 0000000000000000 RBX: 8000000000000000 RCX: 0000000000000000
+dec 23 22:23:39 archlinux kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffffffa8703e40
+dec 23 22:23:39 archlinux kernel: RBP: ffffd0cf405b7a80 R08: 0000000000000002 R09: 0000000000000006
+dec 23 22:23:39 archlinux kernel: R10: ffffd0cf405b785e R11: fffff5bbc4112000 R12: ffffffffc0858960
+dec 23 22:23:39 archlinux kernel: R13: ffff88e9d0d2fc00 R14: 00007f46f8c702b5 R15: 0000000000000004
+dec 23 22:23:39 archlinux kernel: FS:  00007f46f8c78cc0(0000) GS:ffff88f135b0a000(0000) knlGS:0000000000000000
+dec 23 22:23:39 archlinux kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+dec 23 22:23:39 archlinux kernel: CR2: 00007f5f3d77f2e8 CR3: 0000000100f60004 CR4: 00000000003706f0
+dec 23 22:23:39 archlinux kernel: Call Trace:
+dec 23 22:23:39 archlinux kernel:  <TASK>
+dec 23 22:23:39 archlinux kernel:  warn_thunk_thunk+0x16/0x40
+dec 23 22:23:39 archlinux kernel:  nvidia_init_module+0x4a/0x820 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nv_drm_init+0x130/0x130 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? nvidia_frontend_init_module+0x47/0x6a0 [nvidia 8f4f4e07d4d33fe8357a88f108ef0900ec74ef36]
+dec 23 22:23:39 archlinux kernel:  ? do_one_initcall+0x89/0x3d0
+dec 23 22:23:39 archlinux kernel:  ? do_init_module+0x6a/0x280
+dec 23 22:23:39 archlinux kernel:  ? init_module_from_file+0xc8/0x180
+dec 23 22:23:39 archlinux kernel:  ? idempotent_init_module+0x23e/0x360
+dec 23 22:23:39 archlinux kernel:  ? __x64_sys_finit_module+0x7f/0x110
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0xce/0x580
+dec 23 22:23:39 archlinux kernel:  ? do_file_open+0x117/0x1d0
+dec 23 22:23:39 archlinux kernel:  ? ksys_lseek+0x3c/0xb0
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0xce/0x580
+dec 23 22:23:39 archlinux kernel:  ? __pfx_page_put_link+0x10/0x10
+dec 23 22:23:39 archlinux kernel:  ? do_getname+0x62/0x1d0
+dec 23 22:23:39 archlinux kernel:  ? do_sys_openat2+0x9c/0xe0
+dec 23 22:23:39 archlinux kernel:  ? __x64_sys_openat+0x61/0xa0
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0xce/0x580
+dec 23 22:23:39 archlinux kernel:  ? do_syscall_64+0x35/0x580
+dec 23 22:23:39 archlinux kernel:  ? entry_SYSCALL_64_after_hwframe+0x76/0x7e
+dec 23 22:23:39 archlinux kernel:  </TASK>
+dec 23 22:23:39 archlinux kernel: ---[ end trace 0000000000000000 ]---
+dec 23 22:23:39 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+dec 23 22:23:39 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 2
+dec 23 22:23:39 archlinux kernel: NVRM: loading NVIDIA UNIX x86_64 Kernel Module  340.108  Wed Dec 11 11:06:58 PST 2019
+dec 23 22:23:39 archlinux kernel: nvidia_uvm: Loaded the UVM driver, major device number 239
+dec 23 22:23:41 archlinux kernel: zram0: detected capacity change from 0 to 8388608
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux kernel: EDAC ie31200: No ECC support
+dec 23 22:23:41 archlinux kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+dec 23 22:23:42 archlinux kernel: Adding 4194300k swap on /dev/zram0.  Priority:100 extents:1 across:4194300k SSDsc
+dec 23 22:23:42 archlinux kernel: mousedev: PS/2 mouse device common for all mice
+dec 23 22:23:42 archlinux kernel: caller get_primary_reg_base+0x4c/0xa0 [intel_pmc_core] mapping multiple BARs
+dec 23 22:23:42 archlinux kernel: intel_pmc_core INT33A1:00:  initialized
+dec 23 22:23:42 archlinux kernel: mc: Linux media interface: v0.10
+dec 23 22:23:43 archlinux kernel: i915 0000:00:02.0: [drm] Cannot find any crtc or sizes
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: enabling device (0001 -> 0003)
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: SPD Write Disable is set
+dec 23 22:23:43 archlinux kernel: i801_smbus 0000:00:1f.4: SMBus using PCI interrupt
+dec 23 22:23:43 archlinux kernel: i2c i2c-4: Successfully instantiated SPD at 0x50
+dec 23 22:23:43 archlinux kernel: i2c i2c-4: Successfully instantiated SPD at 0x52
+dec 23 22:23:43 archlinux kernel: input: PC Speaker as /devices/platform/pcspkr/input/input16
+dec 23 22:23:43 archlinux kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+dec 23 22:23:43 archlinux kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+dec 23 22:23:43 archlinux kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+dec 23 22:23:43 archlinux kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+dec 23 22:23:43 archlinux kernel: cfg80211: failed to load regulatory.db
+dec 23 22:23:44 archlinux kernel: RAPL PMU: API unit is 2^-32 Joules, 4 fixed counters, 655360 ms ovfl timer
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp0-core 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain package 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain dram 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: RTL8168g/8111g, e0:d5:5e:60:2c:02, XID 4c0, IRQ 135
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: enabling device (0000 -> 0002)
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Disabling MSI
+dec 23 22:23:44 archlinux kernel: snd_hda_intel 0000:01:00.1: Handle vga_switcheroo audio client
+dec 23 22:23:44 archlinux kernel: r8169 0000:03:00.0 enp3s0: renamed from eth0
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: 1:1: cannot get freq at ep 0x81
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: 2:1: cannot get freq at ep 0x1
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: Warning! Unlikely big volume step count (=32767), linear volume or wrong cval->res?
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: [11] FU [Sidetone Playback Volume] ch = 1, val = 0/32767/1
+dec 23 22:23:44 archlinux kernel: usb 1-7.1: 4:1: cannot get freq at ep 0x2
+dec 23 22:23:44 archlinux kernel: usbcore: registered new interface driver snd-usb-audio
+dec 23 22:23:44 archlinux kernel: ee1004 4-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: ee1004 4-0052: 512 byte EE1004-compliant SPD EEPROM, read-only
+dec 23 22:23:44 archlinux kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: Found a Intel PCH TCO device (Version=4, TCOBASE=0x0400)
+dec 23 22:23:44 archlinux kernel: iTCO_wdt iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input17
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+dec 23 22:23:44 archlinux kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0: autoconfig for ALC887-VD: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    mono: mono_out=0x0
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    dig-out=0x11/0x0
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:    inputs:
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:      Rear Mic=0x18
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:      Front Mic=0x19
+dec 23 22:23:44 archlinux kernel: snd_hda_codec_alc882 hdaudioC0D0:      Line=0x1a
+dec 23 22:23:45 archlinux kernel: r8169 0000:03:00.0 enp3s0: Link is Down
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH Rear Mic as /devices/pci0000:00/0000:00:1f.3/sound/card0/input21
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH Front Mic as /devices/pci0000:00/0000:00:1f.3/sound/card0/input22
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH Line as /devices/pci0000:00/0000:00:1f.3/sound/card0/input23
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH Line Out as /devices/pci0000:00/0000:00:1f.3/sound/card0/input24
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH Front Headphone as /devices/pci0000:00/0000:00:1f.3/sound/card0/input25
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:1f.3/sound/card0/input26
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:1f.3/sound/card0/input27
+dec 23 22:23:45 archlinux kernel: input: HDA Intel PCH HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:1f.3/sound/card0/input28
+dec 23 22:23:45 archlinux kernel: intel_tcc_cooling: Programmable TCC Offset detected
+dec 23 22:23:46 archlinux kernel: intel_rapl_common: Found RAPL domain package
+dec 23 22:23:46 archlinux kernel: intel_rapl_common: Found RAPL domain core
+dec 23 22:23:46 archlinux kernel: intel_rapl_common: Found RAPL domain uncore
+dec 23 22:23:46 archlinux kernel: intel_rapl_common: Found RAPL domain dram
+dec 23 22:23:51 archlinux systemd-journald[315]: Received client request to flush runtime journal.
+dec 23 22:23:51 archlinux kernel: r8169 0000:03:00.0 enp3s0: Link is Up - 1Gbps/Full - flow control rx/tx

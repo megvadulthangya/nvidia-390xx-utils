@@ -1,0 +1,135 @@
+=== DRM card mapping ===
+
+--- card0 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0
+device driver: /sys/bus/platform/drivers/simple-framebuffer
+[dev]
+226:0
+[uevent]
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+[/dev/dri/card0]
+crw-rw----+ 1 root video 226, 0 dec   23 22.24 /dev/dri/card0
+type=speciális karakterfájl major:minor=e2:0 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+--- card0-Unknown-1 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/card0-Unknown-1
+device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+device driver: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0/driver
+[uevent]
+DEVTYPE=drm_connector
+Device node missing: /dev/dri/card0-Unknown-1
+
+--- card1 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+device: /sys/devices/pci0000:00/0000:00:02.0
+device driver: /sys/bus/pci/drivers/i915
+[dev]
+226:1
+[uevent]
+MAJOR=226
+MINOR=1
+DEVNAME=dri/card1
+DEVTYPE=drm_minor
+[/dev/dri/card1]
+crw-rw----+ 1 root video 226, 1 dec   23 22.24 /dev/dri/card1
+type=speciális karakterfájl major:minor=e2:1 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+--- card1-DP-1 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-DP-1
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+device driver: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+[uevent]
+DEVTYPE=drm_connector
+Device node missing: /dev/dri/card1-DP-1
+
+--- card1-HDMI-A-1 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-HDMI-A-1
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+device driver: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+[uevent]
+DEVTYPE=drm_connector
+Device node missing: /dev/dri/card1-HDMI-A-1
+
+--- card1-HDMI-A-2 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-HDMI-A-2
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+device driver: /sys/devices/pci0000:00/0000:00:02.0/drm/card1/driver
+[uevent]
+DEVTYPE=drm_connector
+Device node missing: /dev/dri/card1-HDMI-A-2
+
+--- card2 ---
+sysfs card: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card2
+device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+device driver: /sys/bus/pci/drivers/nvidia
+[dev]
+226:2
+[uevent]
+MAJOR=226
+MINOR=2
+DEVNAME=dri/card2
+DEVTYPE=drm_minor
+[/dev/dri/card2]
+crw-rw----+ 1 root video 226, 2 dec   23 22.24 /dev/dri/card2
+type=speciális karakterfájl major:minor=e2:2 mode=660 uid=0 gid=983
+user::rw-
+user:testelek:rw-
+group::rw-
+mask::rw-
+other::---
+
+
+=== DRM connectors ===
+--- card0-Unknown-1 ---
+device: /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/simple-framebuffer.0/drm/card0
+[status]
+connected
+[enabled]
+enabled
+[dpms]
+On
+[modes]
+1024x768
+--- card1-DP-1 ---
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+[status]
+disconnected
+[enabled]
+disabled
+[dpms]
+Off
+[modes]
+--- card1-HDMI-A-1 ---
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+[status]
+disconnected
+[enabled]
+disabled
+[dpms]
+Off
+[modes]
+--- card1-HDMI-A-2 ---
+device: /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+[status]
+disconnected
+[enabled]
+disabled
+[dpms]
+Off
+[modes]

@@ -1,0 +1,1259 @@
+[2026-12-23 22:17:34] 
+XLibre X Server 1.25.2.3
+X Protocol Version 11, Revision 0
+[2026-12-23 22:17:34] Current Operating System: Linux archlinux 7.3.9-arch1-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Dec 2026 17:35:41 +0000 x86_64
+[2026-12-23 22:17:34] Kernel command line: root=PARTUUID=b6b4bbaa-6035-4235-972f-69da6c13c064 zswap.enabled=0 rootflags=subvol=@ rw rootfstype=btrfs quiet splash
+[2026-12-23 22:17:34] Current version of pixman: 0.46.4
+[2026-12-23 22:17:34] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[2026-12-23 22:17:34] (==) Log file: "/var/log/Xorg.0.log", Time: Wed Dec 23 22:17:34 2026
+[2026-12-23 22:17:34] (==) Using config directory: "/etc/X11/xorg.conf.d"
+[2026-12-23 22:17:34] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[2026-12-23 22:17:34] (==) Automatically adding devices
+[2026-12-23 22:17:34] (==) Automatically enabling devices
+[2026-12-23 22:17:34] (==) Automatically adding GPU devices
+[2026-12-23 22:17:34] (==) Automatically binding GPU devices
+[2026-12-23 22:17:34] (==) Allowing more than one driver to add non-GPU screens
+[2026-12-23 22:17:34] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[2026-12-23 22:17:34] (==) No Layout section.  Using the first Screen section.
+[2026-12-23 22:17:34] (==) No screen section available. Using defaults.
+[2026-12-23 22:17:34] (**) |-->Screen "Default Screen Section" (0)
+[2026-12-23 22:17:34] (**) |   |-->Monitor "<default monitor>"
+[2026-12-23 22:17:34] (==) No monitor specified for screen "Default Screen Section".
+	Using a default monitor configuration.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/misc" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/TTF" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/OTF" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/Type1" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/100dpi" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (WW) The directory "/usr/share/fonts/75dpi" does not exist.
+[2026-12-23 22:17:34] 	Entry deleted from font path.
+[2026-12-23 22:17:34] (==) FontPath set to:
+	
+[2026-12-23 22:17:34] (==) ModulePath set to "/usr/lib/xorg/modules"
+[2026-12-23 22:17:34] (II) The server relies on udev to provide the list of input devices.
+	If no devices become available, reconfigure udev or disable AutoAddDevices.
+[2026-12-23 22:17:34] (II) Module ABI versions:
+[2026-12-23 22:17:34] 	X.Org ANSI C Emulation: 1.4
+[2026-12-23 22:17:34] 	X.Org Video Driver: 28.1
+[2026-12-23 22:17:34] 	X.Org XInput driver : 26.0
+[2026-12-23 22:17:34] 	X.Org Server Extension : 11.0
+[2026-12-23 22:17:34] (++) using VT number 7
+
+[2026-12-23 22:17:34] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[2026-12-23 22:17:34] (II) xfree86: Adding drm device (/dev/dri/card0)
+[2026-12-23 22:17:34] (II) Platform probe for /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0
+[2026-12-23 22:17:34] (II) xfree86: Adding drm device (/dev/dri/card1)
+[2026-12-23 22:17:34] (II) Platform probe for /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+[2026-12-23 22:17:34] (--) PCI: (0@0:2:0) 8086:5912:1458:d000 rev 4, Mem @ 0xf5000000/16777216, 0xd0000000/268435456, I/O @ 0xf000/64
+[2026-12-23 22:17:34] (--) PCI:*(1@0:0:0) 10de:1380:1458:36ca rev 162, Mem @ 0xf6000000/16777216, 0xe0000000/268435456, 0xf0000000/33554432, I/O @ 0xe000/128, BIOS @ 0x????????/131072
+[2026-12-23 22:17:34] (II) LoadModule: "glx"
+[2026-12-23 22:17:34] (II) Loading /usr/lib/xorg/modules/xlibre-25/extensions/libglx.so
+[2026-12-23 22:17:34] (II) Module glx: vendor="X.Org Foundation"
+[2026-12-23 22:17:34] 	compiled for 1.25.2.3, module version = 1.0.0
+[2026-12-23 22:17:34] 	ABI class: X.Org Server Extension, version 11.0
+[2026-12-23 22:17:34] (==) Matched nouveau as autoconfigured driver 0
+[2026-12-23 22:17:34] (==) Matched modesetting as autoconfigured driver 1
+[2026-12-23 22:17:34] (==) Matched nvidia as autoconfigured driver 2
+[2026-12-23 22:17:34] (==) Matched nv as autoconfigured driver 3
+[2026-12-23 22:17:34] (==) Matched fbdev as autoconfigured driver 4
+[2026-12-23 22:17:34] (==) Matched vesa as autoconfigured driver 5
+[2026-12-23 22:17:34] (==) Assigned the driver to the xf86ConfigLayout
+[2026-12-23 22:17:34] (II) LoadModule: "nouveau"
+[2026-12-23 22:17:34] (II) Loading /usr/lib/xorg/modules/xlibre-25/drivers/nouveau_drv.so
+[2026-12-23 22:17:35] (II) Module nouveau: vendor="X.Org Foundation"
+[2026-12-23 22:17:35] 	compiled for 1.25.2.2, module version = 25.0.1
+[2026-12-23 22:17:35] 	Module class: X.Org Video Driver
+[2026-12-23 22:17:35] 	ABI class: X.Org Video Driver, version 28.1
+[2026-12-23 22:17:35] (II) LoadModule: "modesetting"
+[2026-12-23 22:17:35] (II) Loading /usr/lib/xorg/modules/xlibre-25/drivers/modesetting_drv.so
+[2026-12-23 22:17:35] (II) Module modesetting: vendor="X.Org Foundation"
+[2026-12-23 22:17:35] 	compiled for 1.25.2.3, module version = 1.25.2
+[2026-12-23 22:17:35] 	Module class: X.Org Video Driver
+[2026-12-23 22:17:35] 	ABI class: X.Org Video Driver, version 28.1
+[2026-12-23 22:17:35] (II) LoadModule: "nvidia"
+[2026-12-23 22:17:35] (WW) LoadModule: If you are using one of the legacy branches of the nvidia proprierary DDX driver (e.g. 470, 390, 340, etc.)
+[2026-12-23 22:17:35] (WW) LoadModule: you need to build Xlibre with -Dlegacy_nvidia_padding=true
+[2026-12-23 22:17:35] (WW) LoadModule: Otherwise, you will get a segmentation fault due to the abi mismatch between the new X server abi and the one these old drivers are compiled against.
+[2026-12-23 22:17:35] (WW) LoadModule: If you are using one of the maintained branches of the nvidia nvidia kernel drivers,
+[2026-12-23 22:17:35] (WW) LoadModule: you can try using the in-tree, open-source modesetting DDX driver instead of the proprietary nvidia DDX driver.
+[2026-12-23 22:17:35] (WW) LoadModule: Implicitly ignoring abi mismatch for the nvidia proprierary DDX driver
+[2026-12-23 22:17:35] (WW) Warning, couldn't open module nvidia
+[2026-12-23 22:17:35] (EE) Failed to load module "nvidia" (module does not exist, 0)
+[2026-12-23 22:17:35] (II) LoadModule: "nv"
+[2026-12-23 22:17:35] (WW) Warning, couldn't open module nv
+[2026-12-23 22:17:35] (EE) Failed to load module "nv" (module does not exist, 0)
+[2026-12-23 22:17:35] (II) LoadModule: "fbdev"
+[2026-12-23 22:17:35] (WW) Warning, couldn't open module fbdev
+[2026-12-23 22:17:35] (EE) Failed to load module "fbdev" (module does not exist, 0)
+[2026-12-23 22:17:35] (II) LoadModule: "vesa"
+[2026-12-23 22:17:35] (WW) Warning, couldn't open module vesa
+[2026-12-23 22:17:35] (EE) Failed to load module "vesa" (module does not exist, 0)
+[2026-12-23 22:17:35] (II) NOUVEAU driver 
+[2026-12-23 22:17:35] (II) NOUVEAU driver for NVIDIA chipset families :
+[2026-12-23 22:17:35] 	RIVA TNT            (NV04)
+[2026-12-23 22:17:35] 	RIVA TNT2           (NV05)
+[2026-12-23 22:17:35] 	GeForce 256         (NV10)
+[2026-12-23 22:17:35] 	GeForce 2           (NV11, NV15)
+[2026-12-23 22:17:35] 	GeForce 4MX         (NV17, NV18)
+[2026-12-23 22:17:35] 	GeForce 3           (NV20)
+[2026-12-23 22:17:35] 	GeForce 4Ti         (NV25, NV28)
+[2026-12-23 22:17:35] 	GeForce FX          (NV3x)
+[2026-12-23 22:17:35] 	GeForce 6           (NV4x)
+[2026-12-23 22:17:35] 	GeForce 7           (G7x)
+[2026-12-23 22:17:35] 	GeForce 8           (G8x)
+[2026-12-23 22:17:35] 	GeForce 9           (G9x)
+[2026-12-23 22:17:35] 	GeForce GTX 2xx/3xx (GT2xx)
+[2026-12-23 22:17:35] 	GeForce GTX 4xx/5xx (GFxxx)
+[2026-12-23 22:17:35] 	GeForce GTX 6xx/7xx (GKxxx)
+[2026-12-23 22:17:35] 	GeForce GTX 9xx     (GMxxx)
+[2026-12-23 22:17:35] 	GeForce GTX 10xx    (GPxxx)
+[2026-12-23 22:17:35] (II) modesetting: Driver for Modesetting Kernel Drivers: kms
+[2026-12-23 22:17:35] (II)  Platform device "/dev/dri/card0" at 0@1:0:0 can be claimed.
+[2026-12-23 22:17:35] (II) [drm] nouveau interface version: 1.4.3
+[2026-12-23 22:17:35] (II)  Platform device "/dev/dri/card0" skipped because
+[2026-12-23 22:17:35] (II)   PCI bus id 0@1:0:0 has already been claimed by "Autoconfigured Video Device".
+[2026-12-23 22:17:35] (II)  PCI device skipped because
+[2026-12-23 22:17:35] (II)   PCI bus id 0@1:0:0 has already been claimed by "Autoconfigured Video Device".
+[2026-12-23 22:17:35] (WW) Falling back to old probe method for modesetting
+[2026-12-23 22:17:35] (II)  DRI device "/dev/dri/card0" has already been claimed by "Autoconfigured Video Device".
+[2026-12-23 22:17:35] (II)  Platform device "/dev/dri/card0" skipped because
+[2026-12-23 22:17:35] (II)   PCI bus id 0@1:0:0 has already been claimed by "Autoconfigured Video Device".
+[2026-12-23 22:17:35] (II)  Platform device "/dev/dri/card0" skipped because
+[2026-12-23 22:17:35] (II)   PCI bus id 0@1:0:0 has already been claimed by "Autoconfigured Video Device".
+[2026-12-23 22:17:35] (II)  Platform device "/dev/dri/card1" at 0@0:2:0 can be claimed.
+[2026-12-23 22:17:35] (II) modeset(G0): using drv /dev/dri/card1
+[2026-12-23 22:17:35] (II) Loading sub module "dri2"
+[2026-12-23 22:17:35] (II) LoadModule: "dri2"
+[2026-12-23 22:17:35] (II) Module "dri2" already built-in
+[2026-12-23 22:17:35] (--) NOUVEAU(0): Chipset: "NVIDIA NV117"
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Creating default Display subsection in Screen section
+	"Default Screen Section" for depth/fbbpp 24/32
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Depth 24, (--) framebuffer bpp 32
+[2026-12-23 22:17:35] (==) NOUVEAU(0): RGB weight 888
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Default visual is TrueColor
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Using HW cursor
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Allowed maximum DRI level 2.
+[2026-12-23 22:17:35] (==) NOUVEAU(0): GLX sync to VBlank enabled.
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Page flipping enabled
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Swap limit set to 1 [Max allowed 2]
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Page flipping synced to vblank by kernel.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Initializing outputs ...
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output DVI-I-1 has no monitor section
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output DVI-D-1 has no monitor section
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output HDMI-1 has no monitor section
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output HDMI-2 has no monitor section
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 4 crtcs needed for screen.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Allocated crtc nr. 0 to this screen.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Allocated crtc nr. 1 to this screen.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Allocated crtc nr. 2 to this screen.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Allocated crtc nr. 3 to this screen.
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID for output DVI-I-1
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID for output DVI-D-1
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Manufacturer: ACI  Model: 26a3  Serial#: 1402
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Year: 7  Week: 2009
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID Version: 1.3
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Digital Display Input
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Max Image Size [cm]: horiz.: 55  vert.: 34
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Gamma: 2.20
+[2026-12-23 22:17:35] (II) NOUVEAU(0): DPMS capabilities: Off
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Supported color encodings: RGB 4:4:4 YCrCb 4:4:4 
+[2026-12-23 22:17:35] (II) NOUVEAU(0): First detailed timing is preferred mode
+[2026-12-23 22:17:35] (II) NOUVEAU(0): redX: 0.64 redY: 0.35   greenX: 0.29 greenY: 0.63
+[2026-12-23 22:17:35] (II) NOUVEAU(0): blueX: 0.14 blueY: 0.08   whiteX: 0.31 whiteY: 0.33
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Supported established timings:
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 720x400@70Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 640x480@60Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 640x480@67Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 640x480@72Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 640x480@75Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 800x600@56Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 800x600@60Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 800x600@72Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 800x600@75Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 832x624@75Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 1024x768@60Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 1024x768@70Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 1024x768@75Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 1280x1024@75Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Manufacturer's mask: 0
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Supported standard timings:
+[2026-12-23 22:17:35] (II) NOUVEAU(0): #0: hsize: 1152  vsize 864  refresh: 75  vid: 20337
+[2026-12-23 22:17:35] (II) NOUVEAU(0): #2: hsize: 1280  vsize 960  refresh: 60  vid: 16513
+[2026-12-23 22:17:35] (II) NOUVEAU(0): #3: hsize: 1280  vsize 1024  refresh: 60  vid: 32897
+[2026-12-23 22:17:35] (II) NOUVEAU(0): #4: hsize: 1440  vsize 900  refresh: 60  vid: 149
+[2026-12-23 22:17:35] (II) NOUVEAU(0): #5: hsize: 1680  vsize 1050  refresh: 60  vid: 179
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Supported detailed timing:
+[2026-12-23 22:17:35] (II) NOUVEAU(0): clock: 154.00 MHz   Image Size:  550 x 340 mm
+[2026-12-23 22:17:35] (II) NOUVEAU(0): h_active: 1920  h_sync: 1968  h_sync_end 2000 h_blank_end 2080 h_border: 0
+[2026-12-23 22:17:35] (II) NOUVEAU(0): v_active: 1200  v_sync: 1203  v_sync_end 1209 v_blanking: 1235 v_border: 0
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Serial No: 92LMTC001402
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Ranges: V min: 50 V max: 75 Hz, H min: 30 H max: 85 kHz, PixClock max 175 MHz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Monitor name: ASUS VK266H
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID (in hex):
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	00ffffffffffff000469a3267a050000
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	07130103803722782acbd0a35a49a024
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	135054bfef00714f0101814081809500
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	b30001010101283c80a070b023403020
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	360026542100001a000000ff0039324c
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	4d54433030313430320a000000fd0032
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	4b1e5511000a202020202020000000fc
+[2026-12-23 22:17:35] (II) NOUVEAU(0): 	004153555320564b323636480a200000
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Printing probed modes for output DVI-D-1
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1920x1200"x59.95  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1680x1050"x59.88  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x1024"x75.02  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x1024"x60.02  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1440x900"x59.90  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x960"x60.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1152x864"x75.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x75.03  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x70.07  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x60.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "832x624"x74.55  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x72.19  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x75.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x60.32  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x56.25  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x75.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x72.81  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x66.67  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x59.94  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "720x400"x70.08  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID for output HDMI-1
+[2026-12-23 22:17:35] (II) NOUVEAU(0): EDID for output HDMI-2
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output DVI-I-1 disconnected
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output DVI-D-1 connected
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output HDMI-1 disconnected
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output HDMI-2 disconnected
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Using exact sizes for initial modes
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Output DVI-D-1 using initial mode 1920x1200 +0+0
+[2026-12-23 22:17:35] (==) NOUVEAU(0): Using gamma correction (1.00, 1.00, 1.00)
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Virtual size is 1920x1200 (pitch 0)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1920x1200": 154.00 MHz (scaled from 0.00 MHz), 74.04 kHz, 59.95 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1920x1200"x59.95  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1680x1050": 119.00 MHz (scaled from 0.00 MHz), 64.67 kHz, 59.88 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1680x1050"x59.88  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1280x1024": 135.00 MHz (scaled from 0.00 MHz), 79.98 kHz, 75.02 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x1024"x75.02  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1280x1024": 108.00 MHz (scaled from 0.00 MHz), 63.98 kHz, 60.02 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x1024"x60.02  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1440x900": 88.75 MHz (scaled from 0.00 MHz), 55.47 kHz, 59.90 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1440x900"x59.90  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1280x960": 108.00 MHz (scaled from 0.00 MHz), 60.00 kHz, 60.00 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1280x960"x60.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1152x864": 108.00 MHz (scaled from 0.00 MHz), 67.50 kHz, 75.00 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1152x864"x75.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1024x768": 78.75 MHz (scaled from 0.00 MHz), 60.02 kHz, 75.03 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x75.03  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1024x768": 75.00 MHz (scaled from 0.00 MHz), 56.48 kHz, 70.07 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x70.07  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "1024x768": 65.00 MHz (scaled from 0.00 MHz), 48.36 kHz, 60.00 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "1024x768"x60.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "832x624": 57.28 MHz (scaled from 0.00 MHz), 49.73 kHz, 74.55 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "832x624"x74.55  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "800x600": 50.00 MHz (scaled from 0.00 MHz), 48.08 kHz, 72.19 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x72.19  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "800x600": 49.50 MHz (scaled from 0.00 MHz), 46.88 kHz, 75.00 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x75.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "800x600": 40.00 MHz (scaled from 0.00 MHz), 37.88 kHz, 60.32 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x60.32  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "800x600": 36.00 MHz (scaled from 0.00 MHz), 35.16 kHz, 56.25 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "800x600"x56.25  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "640x480": 31.50 MHz (scaled from 0.00 MHz), 37.50 kHz, 75.00 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x75.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "640x480": 31.50 MHz (scaled from 0.00 MHz), 37.86 kHz, 72.81 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x72.81  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "640x480": 30.24 MHz (scaled from 0.00 MHz), 35.00 kHz, 66.67 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x66.67  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "640x480": 25.18 MHz (scaled from 0.00 MHz), 31.47 kHz, 59.94 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "640x480"x59.94  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:35] (**) NOUVEAU(0):  Driver mode "720x400": 28.32 MHz (scaled from 0.00 MHz), 31.47 kHz, 70.08 Hz
+[2026-12-23 22:17:35] (II) NOUVEAU(0): Modeline "720x400"x70.08  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:35] (==) NOUVEAU(0): DPI set to (96, 96)
+[2026-12-23 22:17:35] (II) Loading sub module "fb"
+[2026-12-23 22:17:35] (II) LoadModule: "fb"
+[2026-12-23 22:17:35] (II) Module "fb" already built-in
+[2026-12-23 22:17:35] (II) Loading sub module "shadowfb"
+[2026-12-23 22:17:35] (II) LoadModule: "shadowfb"
+[2026-12-23 22:17:35] (II) Loading /usr/lib/xorg/modules/xlibre-25/libshadowfb.so
+[2026-12-23 22:17:35] (II) Module shadowfb: vendor="X.Org Foundation"
+[2026-12-23 22:17:35] 	compiled for 1.25.2.3, module version = 1.0.0
+[2026-12-23 22:17:35] 	ABI class: X.Org ANSI C Emulation, version 1.4
+[2026-12-23 22:17:35] (==) modeset(G0): Depth 24, (==) framebuffer bpp 32
+[2026-12-23 22:17:35] (==) modeset(G0): RGB weight 888
+[2026-12-23 22:17:35] (==) modeset(G0): Default visual is TrueColor
+[2026-12-23 22:17:35] (II) Loading sub module "glamoregl"
+[2026-12-23 22:17:35] (II) LoadModule: "glamoregl"
+[2026-12-23 22:17:35] (II) Loading /usr/lib/xorg/modules/xlibre-25/libglamoregl.so
+[2026-12-23 22:17:35] (II) Module glamoregl: vendor="X.Org Foundation"
+[2026-12-23 22:17:35] 	compiled for 1.25.2.3, module version = 1.0.1
+[2026-12-23 22:17:35] 	ABI class: X.Org ANSI C Emulation, version 1.4
+[2026-12-23 22:17:46] (II) glamor: eglInitialize() succeeded on EGL_PLATFORM_GBM_KHR
+[2026-12-23 22:17:46] (II) glamor: Using OpenGL 4.6 context.
+[2026-12-23 22:17:46] (II) glamor: Can texture gbm buffers
+[2026-12-23 22:17:46] (II) glamor: DRI3 X acceleration enabled on Mesa Intel(R) HD Graphics 630 (KBL GT2)
+[2026-12-23 22:17:46] (II) modeset(G0): glamor initialized
+[2026-12-23 22:17:46] (II) modeset(G0): Atomic modesetting disabled
+[2026-12-23 22:17:46] (WW) modeset(G0): TearFree cannot synchronize PRIME; use 'PRIME Synchronization' instead
+[2026-12-23 22:17:46] (II) modeset(G0): Output HDMI-1-3 has no monitor section
+[2026-12-23 22:17:46] (II) modeset(G0): Output DP-1-1 has no monitor section
+[2026-12-23 22:17:46] (II) modeset(G0): Output HDMI-1-4 has no monitor section
+[2026-12-23 22:17:46] (II) modeset(G0): EDID for output HDMI-1-3
+[2026-12-23 22:17:46] (II) modeset(G0): EDID for output DP-1-1
+[2026-12-23 22:17:46] (II) modeset(G0): EDID for output HDMI-1-4
+[2026-12-23 22:17:46] (==) modeset(G0): Using gamma correction (1.00, 1.00, 1.00)
+[2026-12-23 22:17:46] (==) modeset(G0): DPI set to (96, 96)
+[2026-12-23 22:17:46] (II) Loading sub module "fb"
+[2026-12-23 22:17:46] (II) LoadModule: "fb"
+[2026-12-23 22:17:46] (II) Module "fb" already built-in
+[2026-12-23 22:17:46] (II) NOUVEAU(0): Channel setup complete.
+[2026-12-23 22:17:46] (II) NOUVEAU(0): [COPY] async initialised.
+[2026-12-23 22:17:46] (II) NOUVEAU(0): Hardware support for Present enabled
+[2026-12-23 22:17:46] (II) [DRI2] Setup complete
+[2026-12-23 22:17:46] (II) [DRI2]   DRI driver: nouveau
+[2026-12-23 22:17:46] (II) [DRI2]   VDPAU driver: nouveau
+[2026-12-23 22:17:46] (II) Loading sub module "exa"
+[2026-12-23 22:17:46] (II) LoadModule: "exa"
+[2026-12-23 22:17:46] (II) Loading /usr/lib/xorg/modules/xlibre-25/libexa.so
+[2026-12-23 22:17:46] (II) Module exa: vendor="X.Org Foundation"
+[2026-12-23 22:17:46] 	compiled for 1.25.2.3, module version = 2.6.0
+[2026-12-23 22:17:46] 	ABI class: X.Org Video Driver, version 28.1
+[2026-12-23 22:17:46] (II) EXA(0): Driver allocated offscreen pixmaps
+[2026-12-23 22:17:46] (II) EXA(0): Driver registered support for the following operations:
+[2026-12-23 22:17:46] (II)         Solid
+[2026-12-23 22:17:46] (II)         Copy
+[2026-12-23 22:17:46] (II)         Composite (RENDER acceleration)
+[2026-12-23 22:17:46] (II)         UploadToScreen
+[2026-12-23 22:17:46] (II)         DownloadFromScreen
+[2026-12-23 22:17:46] (==) NOUVEAU(0): Backing store enabled
+[2026-12-23 22:17:46] (==) NOUVEAU(0): Silken mouse enabled
+[2026-12-23 22:17:46] (II) NOUVEAU(0): [XvMC] Associated with Nouveau GeForce 8/9 Textured Video.
+[2026-12-23 22:17:46] (II) NOUVEAU(0): [XvMC] Extension initialized.
+[2026-12-23 22:17:46] (==) NOUVEAU(0): DPMS enabled
+[2026-12-23 22:17:46] (==) modeset(G0): Backing store enabled
+[2026-12-23 22:17:46] (==) modeset(G0): Silken mouse enabled
+[2026-12-23 22:17:46] (II) modeset(G0): Initializing kms color map for depth 24, 8 bpc.
+[2026-12-23 22:17:46] (==) modeset(G0): DPMS enabled
+[2026-12-23 22:17:46] (II) [DRI2] Setup complete
+[2026-12-23 22:17:46] (II) [DRI2]   DRI driver: iris
+[2026-12-23 22:17:46] (II) [DRI2]   VDPAU driver: va_gl
+[2026-12-23 22:17:46] (II) modeset(G0): Disable reverse prime offload mode for i915.
+[2026-12-23 22:17:46] (II) modeset(G0): Async flip capable
+[2026-12-23 22:17:46] (II) Output(s) initialized
+[2026-12-23 22:17:46] (II) Initializing extension Generic Event Extension
+[2026-12-23 22:17:46] (II) Initializing extension SHAPE
+[2026-12-23 22:17:46] (II) Initializing extension MIT-SHM
+[2026-12-23 22:17:46] (II) Initializing extension XInputExtension
+[2026-12-23 22:17:46] (II) Initializing extension XTEST
+[2026-12-23 22:17:46] (II) Initializing extension BIG-REQUESTS
+[2026-12-23 22:17:46] (II) Initializing extension SYNC
+[2026-12-23 22:17:46] (II) Initializing extension XKEYBOARD
+[2026-12-23 22:17:46] (II) Initializing extension XC-MISC
+[2026-12-23 22:17:46] (II) Initializing extension SECURITY
+[2026-12-23 22:17:46] (II) Initializing extension XFIXES
+[2026-12-23 22:17:46] (II) Initializing extension RENDER
+[2026-12-23 22:17:46] (II) Initializing extension RANDR
+[2026-12-23 22:17:46] (II) Initializing extension COMPOSITE
+[2026-12-23 22:17:46] (II) Initializing extension DAMAGE
+[2026-12-23 22:17:46] (II) Initializing extension MIT-SCREEN-SAVER
+[2026-12-23 22:17:46] (II) Initializing extension DOUBLE-BUFFER
+[2026-12-23 22:17:46] (II) Initializing extension RECORD
+[2026-12-23 22:17:46] (II) Initializing extension DPMS
+[2026-12-23 22:17:46] (II) Initializing extension Present
+[2026-12-23 22:17:46] (II) Initializing extension DRI2
+[2026-12-23 22:17:46] (II) Initializing extension DRI3
+[2026-12-23 22:17:46] (II) Initializing extension X-Resource
+[2026-12-23 22:17:46] (II) Initializing extension XVideo
+[2026-12-23 22:17:46] (II) Initializing extension XVideo-MotionCompensation
+[2026-12-23 22:17:46] (II) Initializing extension GLX
+[2026-12-23 22:17:46] (II) AIGLX: Loaded and initialized nouveau
+[2026-12-23 22:17:46] (II) GLX: Initialized DRI2 GL provider for screen 0
+[2026-12-23 22:17:46] (II) Initializing extension XFree86-VidModeExtension
+[2026-12-23 22:17:46] (II) Initializing extension XFree86-DGA
+[2026-12-23 22:17:46] (II) Initializing extension XFree86-DRI
+[2026-12-23 22:17:46] (II) Extensions initialized
+[2026-12-23 22:17:46] (II) modeset(G0): Damage tracking initialized
+[2026-12-23 22:17:46] (II) NOUVEAU(0): NVEnterVT is called.
+[2026-12-23 22:17:46] (II) NOUVEAU(0): Setting screen physical size to 508 x 317
+[2026-12-23 22:17:46] resize called 1920 1200
+[2026-12-23 22:17:46] (II) Screen(s) initialized
+[2026-12-23 22:17:46] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event16)
+[2026-12-23 22:17:46] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:46] (II) This device may have been added with another device file.
+[2026-12-23 22:17:46] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event17)
+[2026-12-23 22:17:46] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:46] (II) This device may have been added with another device file.
+[2026-12-23 22:17:46] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event18)
+[2026-12-23 22:17:46] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:46] (II) This device may have been added with another device file.
+[2026-12-23 22:17:46] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event19)
+[2026-12-23 22:17:46] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:46] (II) This device may have been added with another device file.
+[2026-12-23 22:17:46] (II) config/udev: Adding input device Conexant Sennheiser Main Audio Consumer Control (/dev/input/event4)
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:46] (II) LoadModule: "libinput"
+[2026-12-23 22:17:46] (II) Loading /usr/lib/xorg/modules/xlibre-25/input/libinput_drv.so
+[2026-12-23 22:17:46] (II) Module libinput: vendor="X.Org Foundation"
+[2026-12-23 22:17:46] 	compiled for 1.25.2.2, module version = 25.0.1
+[2026-12-23 22:17:46] 	Module class: X.Org XInput Driver
+[2026-12-23 22:17:46] 	ABI class: X.Org XInput driver, version 26.0
+[2026-12-23 22:17:46] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio Consumer Control'
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio Consumer Control: always reports core events
+[2026-12-23 22:17:46] (**) Option "Device" "/dev/input/event4"
+[2026-12-23 22:17:46] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-23 22:17:46] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device removed
+[2026-12-23 22:17:46] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4/event4"
+[2026-12-23 22:17:46] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio Consumer Control" (type: KEYBOARD, id 6)
+[2026-12-23 22:17:46] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:46] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:46] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:46] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-23 22:17:46] (II) config/udev: Adding input device Conexant Sennheiser Main Audio (/dev/input/event5)
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:46] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio'
+[2026-12-23 22:17:46] (**) Conexant Sennheiser Main Audio: always reports core events
+[2026-12-23 22:17:46] (**) Option "Device" "/dev/input/event5"
+[2026-12-23 22:17:46] (II) event5  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event5  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-23 22:17:46] (II) event5  - Conexant Sennheiser Main Audio: device removed
+[2026-12-23 22:17:46] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input5/event5"
+[2026-12-23 22:17:46] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio" (type: KEYBOARD, id 7)
+[2026-12-23 22:17:46] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:46] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:46] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:46] (II) event5  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event5  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-23 22:17:46] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event6)
+[2026-12-23 22:17:46] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:46] (**) COMPANY  USB DEVICE  : Applying InputClass "system-keyboard"
+[2026-12-23 22:17:46] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-23 22:17:46] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-23 22:17:46] (**) Option "Device" "/dev/input/event6"
+[2026-12-23 22:17:46] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event6  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-23 22:17:46] (II) event6  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:17:46] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input7/event6"
+[2026-12-23 22:17:46] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: KEYBOARD, id 8)
+[2026-12-23 22:17:46] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:46] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:46] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:46] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-23 22:17:46] (II) event6  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-23 22:17:46] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event7)
+[2026-12-23 22:17:46] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput pointer catchall"
+[2026-12-23 22:17:46] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-23 22:17:46] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-23 22:17:46] (**) Option "Device" "/dev/input/event7"
+[2026-12-23 22:17:47] (II) event7  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-23 22:17:47] (II) event7  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-23 22:17:47] (II) event7  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:17:47] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input8/event7"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: MOUSE, id 9)
+[2026-12-23 22:17:47] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE  : (accel) selected scheme none/0
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE  : (accel) acceleration factor: 2.00
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE  : (accel) acceleration threshold: 4
+[2026-12-23 22:17:47] (II) event7  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-23 22:17:47] (II) event7  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-23 22:17:47] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/mouse0)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device COMPANY  USB DEVICE   Mouse (/dev/input/event9)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event10)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device COMPANY  USB DEVICE   Keyboard (/dev/input/event8)
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event8"
+[2026-12-23 22:17:47] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:17:47] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:17:47] (II) libinput: COMPANY  USB DEVICE   Keyboard: needs a virtual subdevice
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9/event8"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: MOUSE, id 10)
+[2026-12-23 22:17:47] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: (accel) selected scheme none/0
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration factor: 2.00
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration threshold: 4
+[2026-12-23 22:17:47] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Barcode Reader  (/dev/input/event11)
+[2026-12-23 22:17:47] (**) Barcode Reader : Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Barcode Reader : Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Barcode Reader '
+[2026-12-23 22:17:47] (**) Barcode Reader : always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event11"
+[2026-12-23 22:17:47] (II) event11 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event11 - Barcode Reader : device is a keyboard
+[2026-12-23 22:17:47] (II) event11 - Barcode Reader : device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input12/event11"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Barcode Reader " (type: KEYBOARD, id 11)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event11 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event11 - Barcode Reader : device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/event12)
+[2026-12-23 22:17:47] (**) Barcode Reader  Mouse: Applying InputClass "libinput pointer catchall"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Barcode Reader  Mouse'
+[2026-12-23 22:17:47] (**) Barcode Reader  Mouse: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event12"
+[2026-12-23 22:17:47] (II) event12 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-23 22:17:47] (II) event12 - Barcode Reader  Mouse: device is a pointer
+[2026-12-23 22:17:47] (II) event12 - Barcode Reader  Mouse: device removed
+[2026-12-23 22:17:47] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13/event12"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Barcode Reader  Mouse" (type: MOUSE, id 12)
+[2026-12-23 22:17:47] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:17:47] (**) Barcode Reader  Mouse: (accel) selected scheme none/0
+[2026-12-23 22:17:47] (**) Barcode Reader  Mouse: (accel) acceleration factor: 2.00
+[2026-12-23 22:17:47] (**) Barcode Reader  Mouse: (accel) acceleration threshold: 4
+[2026-12-23 22:17:47] (II) event12 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-23 22:17:47] (II) event12 - Barcode Reader  Mouse: device is a pointer
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/mouse1)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Barcode Reader  System Control (/dev/input/event13)
+[2026-12-23 22:17:47] (**) Barcode Reader  System Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Barcode Reader  System Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Barcode Reader  System Control'
+[2026-12-23 22:17:47] (**) Barcode Reader  System Control: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event13"
+[2026-12-23 22:17:47] (II) event13 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event13 - Barcode Reader  System Control: device is a keyboard
+[2026-12-23 22:17:47] (II) event13 - Barcode Reader  System Control: device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14/event13"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Barcode Reader  System Control" (type: KEYBOARD, id 13)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event13 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event13 - Barcode Reader  System Control: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Barcode Reader  Consumer Control (/dev/input/event14)
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event14"
+[2026-12-23 22:17:47] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:17:47] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:17:47] (II) libinput: Barcode Reader  Consumer Control: needs a virtual subdevice
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input15/event14"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: MOUSE, id 14)
+[2026-12-23 22:17:47] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: (accel) selected scheme none/0
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: (accel) acceleration factor: 2.00
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: (accel) acceleration threshold: 4
+[2026-12-23 22:17:47] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event20)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event21)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event22)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event23)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event24)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=3 (/dev/input/event25)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=7 (/dev/input/event26)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=8 (/dev/input/event27)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Video Bus (/dev/input/event3)
+[2026-12-23 22:17:47] (**) Video Bus: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Video Bus: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Video Bus'
+[2026-12-23 22:17:47] (**) Video Bus: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event3"
+[2026-12-23 22:17:47] (II) event3  - Video Bus: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event3  - Video Bus: device is a keyboard
+[2026-12-23 22:17:47] (II) event3  - Video Bus: device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/acpi.video_bus.0/input/input3/event3"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Video Bus" (type: KEYBOARD, id 15)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event3  - Video Bus: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event3  - Video Bus: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[2026-12-23 22:17:47] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-23 22:17:47] (**) Power Button: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event2"
+[2026-12-23 22:17:47] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event2  - Power Button: device is a keyboard
+[2026-12-23 22:17:47] (II) event2  - Power Button: device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/platform/LNXPWRBN:00/input/input2/event2"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 16)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event2  - Power Button: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[2026-12-23 22:17:47] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-23 22:17:47] (**) Power Button: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event1"
+[2026-12-23 22:17:47] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event1  - Power Button: device is a keyboard
+[2026-12-23 22:17:47] (II) event1  - Power Button: device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0C:00/input/input1/event1"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 17)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event1  - Power Button: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[2026-12-23 22:17:47] (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Sleep Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Sleep Button'
+[2026-12-23 22:17:47] (**) Sleep Button: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event0"
+[2026-12-23 22:17:47] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-23 22:17:47] (II) event0  - Sleep Button: device removed
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0E:00/input/input0/event0"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 18)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-23 22:17:47] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-23 22:17:47] (II) config/udev: Adding input device PC Speaker (/dev/input/event15)
+[2026-12-23 22:17:47] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:17:47] (II) This device may have been added with another device file.
+[2026-12-23 22:17:47] (II) Input(s) initialized
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-23 22:17:47] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event8"
+[2026-12-23 22:17:47] (II) libinput: COMPANY  USB DEVICE   Keyboard: is a virtual subdevice
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9/event8"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: KEYBOARD, id 19)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:17:47] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-23 22:17:47] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-23 22:17:47] (**) Option "Device" "/dev/input/event14"
+[2026-12-23 22:17:47] (II) libinput: Barcode Reader  Consumer Control: is a virtual subdevice
+[2026-12-23 22:17:47] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input15/event14"
+[2026-12-23 22:17:47] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: KEYBOARD, id 20)
+[2026-12-23 22:17:47] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:17:47] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:17:47] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:17:48] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Using EDID range info for horizontal sync
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Using EDID range info for vertical refresh
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:48] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:53] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:58] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:17:59] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:17:59] resize called 1920 1200
+[2026-12-23 22:18:21] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device removed
+[2026-12-23 22:18:21] (II) event5  - Conexant Sennheiser Main Audio: device removed
+[2026-12-23 22:18:21] (II) event6  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:18:21] (II) event7  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:18:21] (II) event11 - Barcode Reader : device removed
+[2026-12-23 22:18:21] (II) event12 - Barcode Reader  Mouse: device removed
+[2026-12-23 22:18:21] (II) event13 - Barcode Reader  System Control: device removed
+[2026-12-23 22:18:21] (II) event3  - Video Bus: device removed
+[2026-12-23 22:18:21] (II) event2  - Power Button: device removed
+[2026-12-23 22:18:21] (II) event1  - Power Button: device removed
+[2026-12-23 22:18:21] (II) event0  - Sleep Button: device removed
+[2026-12-23 22:18:21] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:18:21] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:18:21] (II) AIGLX: Suspending AIGLX clients for VT switch
+[2026-12-23 22:18:21] (II) NOUVEAU(0): NVLeaveVT is called.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event17)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event16)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event19)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device COMPANY  USB DEVICE  
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event6)
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE  : Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event6"
+[2026-12-23 22:19:26] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event6  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-23 22:19:26] (II) event6  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.0/0003:09DA:385B.0002/input/input7/event6"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: KEYBOARD, id 8)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event18)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device Barcode Reader 
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Barcode Reader  (/dev/input/event11)
+[2026-12-23 22:19:26] (**) Barcode Reader : Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Barcode Reader : Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Barcode Reader '
+[2026-12-23 22:19:26] (**) Barcode Reader : always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event11"
+[2026-12-23 22:19:26] (II) event11 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event11 - Barcode Reader : device is a keyboard
+[2026-12-23 22:19:26] (II) event11 - Barcode Reader : device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.0/0003:13BA:0018.0005/input/input12/event11"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Barcode Reader " (type: KEYBOARD, id 11)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: removing device Conexant Sennheiser Main Audio Consumer Control
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Conexant Sennheiser Main Audio Consumer Control (/dev/input/event4)
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio Consumer Control'
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio Consumer Control: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event4"
+[2026-12-23 22:19:26] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-23 22:19:26] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input4/event4"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio Consumer Control" (type: KEYBOARD, id 6)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   Mouse (/dev/input/event9)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/mouse1)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event10)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device Barcode Reader  System Control
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Barcode Reader  System Control (/dev/input/event13)
+[2026-12-23 22:19:26] (**) Barcode Reader  System Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Barcode Reader  System Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Barcode Reader  System Control'
+[2026-12-23 22:19:26] (**) Barcode Reader  System Control: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event13"
+[2026-12-23 22:19:26] (II) event13 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event13 - Barcode Reader  System Control: device is a keyboard
+[2026-12-23 22:19:26] (II) event13 - Barcode Reader  System Control: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input14/event13"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Barcode Reader  System Control" (type: KEYBOARD, id 13)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: removing device COMPANY  USB DEVICE   Keyboard
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: removing device COMPANY  USB DEVICE   Keyboard
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   Keyboard (/dev/input/event8)
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event8"
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:19:26] (II) libinput: COMPANY  USB DEVICE   Keyboard: needs a virtual subdevice
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9/event8"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: MOUSE, id 10)
+[2026-12-23 22:19:26] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: (accel) selected scheme none/0
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration factor: 2.00
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: (accel) acceleration threshold: 4
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE   Keyboard'
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE   Keyboard: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event8"
+[2026-12-23 22:19:26] (II) libinput: COMPANY  USB DEVICE   Keyboard: is a virtual subdevice
+[2026-12-23 22:19:26] (EE) libinput: COMPANY  USB DEVICE   Keyboard: Parent device not available
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:19:26] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.2/0003:09DA:385B.0004/input/input9/event8"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE   Keyboard" (type: KEYBOARD, id 19)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: removing device Barcode Reader  Consumer Control
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: removing device Barcode Reader  Consumer Control
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Barcode Reader  Consumer Control (/dev/input/event14)
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event14"
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:19:26] (II) libinput: Barcode Reader  Consumer Control: needs a virtual subdevice
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input15/event14"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: MOUSE, id 14)
+[2026-12-23 22:19:26] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: (accel) selected scheme none/0
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: (accel) acceleration factor: 2.00
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: (accel) acceleration threshold: 4
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Barcode Reader  Consumer Control'
+[2026-12-23 22:19:26] (**) Barcode Reader  Consumer Control: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event14"
+[2026-12-23 22:19:26] (II) libinput: Barcode Reader  Consumer Control: is a virtual subdevice
+[2026-12-23 22:19:26] (EE) libinput: Barcode Reader  Consumer Control: Parent device not available
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:19:26] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input15/event14"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Barcode Reader  Consumer Control" (type: KEYBOARD, id 20)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: removing device Barcode Reader  Mouse
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Barcode Reader  Mouse (/dev/input/event12)
+[2026-12-23 22:19:26] (**) Barcode Reader  Mouse: Applying InputClass "libinput pointer catchall"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Barcode Reader  Mouse'
+[2026-12-23 22:19:26] (**) Barcode Reader  Mouse: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event12"
+[2026-12-23 22:19:26] (II) event12 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-23 22:19:26] (II) event12 - Barcode Reader  Mouse: device is a pointer
+[2026-12-23 22:19:26] (II) event12 - Barcode Reader  Mouse: device removed
+[2026-12-23 22:19:26] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:26] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:26] (II) libinput: Barcode Reader  Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.4/1-7.4:1.1/0003:13BA:0018.0006/input/input13/event12"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Barcode Reader  Mouse" (type: MOUSE, id 12)
+[2026-12-23 22:19:26] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:19:26] (**) Barcode Reader  Mouse: (accel) selected scheme none/0
+[2026-12-23 22:19:26] (**) Barcode Reader  Mouse: (accel) acceleration factor: 2.00
+[2026-12-23 22:19:26] (**) Barcode Reader  Mouse: (accel) acceleration threshold: 4
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/mouse0)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device Conexant Sennheiser Main Audio
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Conexant Sennheiser Main Audio (/dev/input/event5)
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Conexant Sennheiser Main Audio'
+[2026-12-23 22:19:26] (**) Conexant Sennheiser Main Audio: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event5"
+[2026-12-23 22:19:26] (II) event5  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event5  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-23 22:19:26] (II) event5  - Conexant Sennheiser Main Audio: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.1/1-7.1:1.5/0003:1395:005D.0001/input/input5/event5"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Conexant Sennheiser Main Audio" (type: KEYBOARD, id 7)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: removing device Video Bus
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Video Bus (/dev/input/event3)
+[2026-12-23 22:19:26] (**) Video Bus: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Video Bus: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Video Bus'
+[2026-12-23 22:19:26] (**) Video Bus: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event3"
+[2026-12-23 22:19:26] (II) event3  - Video Bus: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event3  - Video Bus: device is a keyboard
+[2026-12-23 22:19:26] (II) event3  - Video Bus: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/pci0000:00/acpi.video_bus.0/input/input3/event3"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Video Bus" (type: KEYBOARD, id 15)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=8 (/dev/input/event27)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event22)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event24)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event20)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device Power Button
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[2026-12-23 22:19:26] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:26] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-23 22:19:26] (**) Power Button: always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event2"
+[2026-12-23 22:19:26] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:19:26] (II) event2  - Power Button: device is a keyboard
+[2026-12-23 22:19:26] (II) event2  - Power Button: device removed
+[2026-12-23 22:19:26] (**) Option "config_info" "udev:/sys/devices/platform/LNXPWRBN:00/input/input2/event2"
+[2026-12-23 22:19:26] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 16)
+[2026-12-23 22:19:26] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:26] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:26] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=7 (/dev/input/event26)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=3 (/dev/input/event25)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event21)
+[2026-12-23 22:19:26] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:26] (II) This device may have been added with another device file.
+[2026-12-23 22:19:26] (II) config/udev: removing device COMPANY  USB DEVICE  
+[2026-12-23 22:19:26] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:26] (II) config/udev: Adding input device COMPANY  USB DEVICE   (/dev/input/event7)
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE  : Applying InputClass "libinput pointer catchall"
+[2026-12-23 22:19:26] (II) Using input driver 'libinput' for 'COMPANY  USB DEVICE  '
+[2026-12-23 22:19:26] (**) COMPANY  USB DEVICE  : always reports core events
+[2026-12-23 22:19:26] (**) Option "Device" "/dev/input/event7"
+[2026-12-23 22:19:27] (II) event7  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-23 22:19:27] (II) event7  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-23 22:19:27] (II) event7  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:19:27] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:27] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:27] (II) libinput: COMPANY  USB DEVICE  : Step value 0 was provided, libinput Fallback acceleration function is used.
+[2026-12-23 22:19:27] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7.3/1-7.3:1.1/0003:09DA:385B.0003/input/input8/event7"
+[2026-12-23 22:19:27] (II) XINPUT: Adding extended input device "COMPANY  USB DEVICE  " (type: MOUSE, id 9)
+[2026-12-23 22:19:27] (**) Option "AccelerationScheme" "none"
+[2026-12-23 22:19:27] (**) COMPANY  USB DEVICE  : (accel) selected scheme none/0
+[2026-12-23 22:19:27] (**) COMPANY  USB DEVICE  : (accel) acceleration factor: 2.00
+[2026-12-23 22:19:27] (**) COMPANY  USB DEVICE  : (accel) acceleration threshold: 4
+[2026-12-23 22:19:27] (II) config/udev: removing device Power Button
+[2026-12-23 22:19:27] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:27] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[2026-12-23 22:19:27] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:27] (**) Power Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:27] (II) Using input driver 'libinput' for 'Power Button'
+[2026-12-23 22:19:27] (**) Power Button: always reports core events
+[2026-12-23 22:19:27] (**) Option "Device" "/dev/input/event1"
+[2026-12-23 22:19:27] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:19:27] (II) event1  - Power Button: device is a keyboard
+[2026-12-23 22:19:27] (II) event1  - Power Button: device removed
+[2026-12-23 22:19:27] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0C:00/input/input1/event1"
+[2026-12-23 22:19:27] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 17)
+[2026-12-23 22:19:27] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:27] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:27] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:27] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event23)
+[2026-12-23 22:19:27] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:27] (II) This device may have been added with another device file.
+[2026-12-23 22:19:27] (II) config/udev: removing device Sleep Button
+[2026-12-23 22:19:27] (II) UnloadModule: "libinput"
+[2026-12-23 22:19:27] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[2026-12-23 22:19:27] (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+[2026-12-23 22:19:27] (**) Sleep Button: Applying InputClass "system-keyboard"
+[2026-12-23 22:19:27] (II) Using input driver 'libinput' for 'Sleep Button'
+[2026-12-23 22:19:27] (**) Sleep Button: always reports core events
+[2026-12-23 22:19:27] (**) Option "Device" "/dev/input/event0"
+[2026-12-23 22:19:27] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-23 22:19:27] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-23 22:19:27] (II) event0  - Sleep Button: device removed
+[2026-12-23 22:19:27] (**) Option "config_info" "udev:/sys/devices/platform/PNP0C0E:00/input/input0/event0"
+[2026-12-23 22:19:27] (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 18)
+[2026-12-23 22:19:27] (**) Option "xkb_model" "pc105"
+[2026-12-23 22:19:27] (**) Option "xkb_layout" "hu"
+[2026-12-23 22:19:27] (**) Option "xkb_options" "terminate:ctrl_alt_bksp"
+[2026-12-23 22:19:27] (II) config/udev: Adding input device PC Speaker (/dev/input/event15)
+[2026-12-23 22:19:27] (II) No input driver specified, ignoring this device.
+[2026-12-23 22:19:27] (II) This device may have been added with another device file.
+[2026-12-23 22:22:51] (II) AIGLX: Resuming AIGLX clients after VT switch
+[2026-12-23 22:22:51] (II) NOUVEAU(0): NVEnterVT is called.
+[2026-12-23 22:22:51] (II) NOUVEAU(0): EDID vendor "ACI", prod id 9891
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Using hsync ranges from config file
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Using vrefresh ranges from config file
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Printing DDC gathered Modelines:
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1920x1200"x0.00  154.00  1920 1968 2000 2080  1200 1203 1209 1235 +hsync -vsync (74.04 kHz eP)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "800x600"x0.00  40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.88 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "800x600"x0.00  36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.16 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.50 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "640x480"x0.00  31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.86 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "640x480"x0.00  30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.00 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "640x480"x0.00  25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.47 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "720x400"x0.00  28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.47 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (79.98 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1024x768"x0.00  78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.02 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1024x768"x0.00  75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.48 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1024x768"x0.00  65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.36 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "832x624"x0.00  57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.73 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "800x600"x0.00  49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.88 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "800x600"x0.00  50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.08 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1152x864"x0.00  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.50 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1280x960"x0.00  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.00 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1280x1024"x0.00  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (63.98 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1440x900"x0.00  88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.47 kHz e)
+[2026-12-23 22:22:51] (II) NOUVEAU(0): Modeline "1680x1050"x0.00  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.67 kHz e)
+[2026-12-23 22:22:51] (II) event6  - COMPANY  USB DEVICE  : is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event6  - COMPANY  USB DEVICE  : device is a keyboard
+[2026-12-23 22:22:51] (II) event11 - Barcode Reader : is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event11 - Barcode Reader : device is a keyboard
+[2026-12-23 22:22:51] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device is a keyboard
+[2026-12-23 22:22:51] (II) event13 - Barcode Reader  System Control: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event13 - Barcode Reader  System Control: device is a keyboard
+[2026-12-23 22:22:51] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:22:51] (II) event8  - COMPANY  USB DEVICE   Keyboard: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event8  - COMPANY  USB DEVICE   Keyboard: device is a keyboard
+[2026-12-23 22:22:51] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:22:51] (II) event14 - Barcode Reader  Consumer Control: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event14 - Barcode Reader  Consumer Control: device is a keyboard
+[2026-12-23 22:22:51] (II) event12 - Barcode Reader  Mouse: is tagged by udev as: Mouse
+[2026-12-23 22:22:51] (II) event12 - Barcode Reader  Mouse: device is a pointer
+[2026-12-23 22:22:51] (II) event5  - Conexant Sennheiser Main Audio: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event5  - Conexant Sennheiser Main Audio: device is a keyboard
+[2026-12-23 22:22:51] (II) event3  - Video Bus: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event3  - Video Bus: device is a keyboard
+[2026-12-23 22:22:51] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event2  - Power Button: device is a keyboard
+[2026-12-23 22:22:51] (II) event7  - COMPANY  USB DEVICE  : is tagged by udev as: Mouse
+[2026-12-23 22:22:51] (II) event7  - COMPANY  USB DEVICE  : device is a pointer
+[2026-12-23 22:22:51] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event1  - Power Button: device is a keyboard
+[2026-12-23 22:22:51] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[2026-12-23 22:22:51] (II) event0  - Sleep Button: device is a keyboard
+[2026-12-23 22:22:51] (II) event6  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:22:52] (II) event11 - Barcode Reader : device removed
+[2026-12-23 22:22:52] (II) event4  - Conexant Sennheiser Main Audio Consumer Control: device removed
+[2026-12-23 22:22:52] (II) event13 - Barcode Reader  System Control: device removed
+[2026-12-23 22:22:52] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:22:52] (II) event8  - COMPANY  USB DEVICE   Keyboard: device removed
+[2026-12-23 22:22:52] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:22:52] (II) event14 - Barcode Reader  Consumer Control: device removed
+[2026-12-23 22:22:52] (II) event12 - Barcode Reader  Mouse: device removed
+[2026-12-23 22:22:52] (II) event5  - Conexant Sennheiser Main Audio: device removed
+[2026-12-23 22:22:52] (II) event3  - Video Bus: device removed
+[2026-12-23 22:22:52] (II) event2  - Power Button: device removed
+[2026-12-23 22:22:52] (II) event7  - COMPANY  USB DEVICE  : device removed
+[2026-12-23 22:22:52] (II) event1  - Power Button: device removed
+[2026-12-23 22:22:52] (II) event0  - Sleep Button: device removed
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) UnloadModule: "libinput"
+[2026-12-23 22:22:52] (II) NOUVEAU(0): NVLeaveVT is called.
+[2026-12-23 22:22:52] (II) Server terminated successfully (0). Closing log file.

@@ -1,0 +1,60 @@
+=== NVIDIA/Xorg-related installed packages ===
+dkms 3.5.1-1
+lib32-libglvnd 1.7.1-1
+lib32-mesa 1:26.3.2-2
+lib32-nvidia-340xx-utils-debian-based 340.108-1
+lib32-opencl-nvidia-340xx-debian-based 340.108-1
+libglvnd 1.7.1-1
+linux-firmware-nvidia 20261124-1
+mesa 1:26.3.2-2
+mesa-utils 9.0.0-7
+nvidia-340xx-dkms-debian-based 340.108-8
+nvidia-340xx-settings-debian-based 340.108-1
+nvidia-340xx-settings-debian-based-debug 340.108-1
+nvidia-340xx-utils-debian-based 340.108-8
+opencl-nvidia-340xx-debian-based 340.108-8
+vulkan-icd-loader 1.4.370.0-1
+vulkan-intel 1:26.3.2-2
+vulkan-mesa-implicit-layers 1:26.3.2-2
+vulkan-nouveau 1:26.3.2-2
+vulkan-radeon 1:26.3.2-2
+vulkan-tools 1.4.370.0-1
+xlibre-input-libinput 25.0.1-51
+xlibre-meta 25.2-51
+xlibre-video-amdgpu 25.1.1-51
+xlibre-video-ati 25.0.1-51
+xlibre-video-intel 25.0.2-51
+xlibre-video-nouveau 25.0.1-51
+xlibre-xserver 25.2.3-1
+xlibre-xserver-common 25.2.3-1
+xorg-fonts-encodings 1.1.0-2
+xorg-iceauth 1.0.11-1
+xorg-setxkbmap 1.3.5-1
+xorg-xauth 1.1.5-1
+xorg-xdpyinfo 1.4.0-1
+xorg-xinit 1.4.4-1
+xorg-xkbcomp 1.5.0-1
+xorg-xmodmap 1.0.12-1
+xorg-xprop 1.2.8-1
+xorg-xrandr 1.5.4-1
+xorg-xrdb 1.2.3-1
+xorg-xwininfo 1.1.7-1
+xorgproto 2026.1-1
+
+=== Ownership of NVIDIA/Xorg files ===
+--- /usr/bin/nvidia-modprobe ---
+a(z) /usr/bin/nvidia-modprobe tulajdonosa: nvidia-340xx-utils-debian-based 340.108-8
+
+-rwsr-xr-x 1 root root 25432 dec   23 22.18 /usr/bin/nvidia-modprobe
+--- /usr/lib/xorg/modules/drivers/nvidia_drv.so ---
+a(z) /usr/lib/xorg/modules/drivers/nvidia_drv.so tulajdonosa: nvidia-340xx-utils-debian-based 340.108-8
+
+-rwxr-xr-x 1 root root 9761088 dec   23 22.18 /usr/lib/xorg/modules/drivers/nvidia_drv.so
+--- /usr/lib/nvidia/xorg/libglx.so ---
+a(z) /usr/lib/nvidia/xorg/libglx.so tulajdonosa: nvidia-340xx-utils-debian-based 340.108-8
+
+lrwxrwxrwx 1 root root 17 dec   23 22.18 /usr/lib/nvidia/xorg/libglx.so -> libglx.so.340.108
+--- /usr/src/nvidia-340.108 ---
+a(z) /usr/src/nvidia-340.108/ tulajdonosa: nvidia-340xx-dkms-debian-based 340.108-8
+
+drwxr-xr-x 1 root root 1450 dec   23 22.19 /usr/src/nvidia-340.108
