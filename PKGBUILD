@@ -11,7 +11,7 @@
 pkgbase=nvidia-390xx-utils-debian-based
 pkgname=('nvidia-390xx-utils-debian-based' 'opencl-nvidia-390xx-debian-based' 'nvidia-390xx-dkms-debian-based')
 pkgver=390.157
-pkgrel=14
+pkgrel=15
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
@@ -128,7 +128,7 @@ source=("https://us.download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.r
 
 # SHA-256 checksums cover all source entries (11 fixed inputs and 90 patch files).
 sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
-            'a1db5ecbd68b91bcd1e35ac61a0eb3aad3bb13c2ffb0a6d3aa28d1f6e36d7510'
+            '6b12b044f6f38a00da5cdec5526466a272cfd2c33198354d8b7a6f6555a3d300'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
             'e30714f9b473d810c28763d067e0b85c75f86f23618d968b49b9d1fced9a1dd6'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
