@@ -11,7 +11,7 @@
 pkgbase=nvidia-390xx-utils-debian-based
 pkgname=('nvidia-390xx-utils-debian-based' 'opencl-nvidia-390xx-debian-based' 'nvidia-390xx-dkms-debian-based')
 pkgver=390.157
-pkgrel=13
+pkgrel=14
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
@@ -133,7 +133,7 @@ sha256sums=('162317a49aa5a521eb888ec12119bfe5a45cec4e8653efc575a2d04fb05bf581'
             'e30714f9b473d810c28763d067e0b85c75f86f23618d968b49b9d1fced9a1dd6'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
             '942bb852968290c7e6dfc6b79c3fea8af19429a30c9bad4d433b890b13e0dd7d'
-            '089d6dc247c9091b320c418b0d91ae6adda65e170934d178cdd4e9bd0785b182'
+            'be99ff3def641bb900c2486cce96530394c5dc60548fc4642f19d3a4c784134d'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             '9e6f14afaa7523370ad96e6675d3357441ee3985e60405cb3e0ced30b2ddaf76'
