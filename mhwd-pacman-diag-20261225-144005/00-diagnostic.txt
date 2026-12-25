@@ -1,0 +1,2320 @@
+Collected: 2026-12-25T14:40:05+00:00
+Kernel: Linux manjaro 6.18.71-1-MANJARO #1 SMP PREEMPT_DYNAMIC Wed, 23 Dec 2026 18:13:03 +0000 x86_64 GNU/Linux
+Cmdline: BOOT_IMAGE=/boot/vmlinuz-x86_64 lang=en_US keytable=hu tz=UTC misobasedir=manjaro misolabel=MANJARO_XFCE_2612DEVELOPMENT quiet systemd.show_status=1 splash apparmor=1 security=apparmor driver=nonfree nouveau.modeset=0 i915.modeset=1 radeon.modeset=1
+NAME="Manjaro Linux"
+PRETTY_NAME="Manjaro Linux"
+ID=manjaro
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="32;1;24;144;200"
+HOME_URL="https://manjaro.org/"
+DOCUMENTATION_URL="https://wiki.manjaro.org/"
+SUPPORT_URL="https://forum.manjaro.org/"
+BUG_REPORT_URL="https://manjaro.org/help/"
+PRIVACY_POLICY_URL="https://manjaro.org/privacy-policy/"
+LOGO=manjarolinux
+
+===== SYSTEMD UNIT TIMINGS / ORDERING =====
+--- pacman-init.service ---
+Requires=sysinit.target system.slice etc-pacman.d-gnupg.mount
+Wants=
+Before=multi-user.target shutdown.target
+After=sysinit.target system.slice basic.target systemd-journald.socket etc-pacman.d-gnupg.mount
+LoadState=loaded
+ActiveState=active
+SubState=exited
+FragmentPath=/usr/lib/systemd/system/pacman-init.service
+DropInPaths=
+Result=success
+ExecMainStartTimestamp=Fri 2026-12-25 14:35:50 UTC
+ExecMainExitTimestamp=Fri 2026-12-25 14:35:58 UTC
+ExecMainCode=1
+ExecMainStatus=0
+--- mhwd-live.service ---
+Requires=system.slice sysinit.target
+Wants=
+Before=multi-user.target systemd-user-sessions.service lightdm.service shutdown.target
+After=systemd-journald.socket system.slice basic.target sysinit.target
+LoadState=loaded
+ActiveState=inactive
+SubState=dead
+FragmentPath=/usr/lib/systemd/system/mhwd-live.service
+DropInPaths=
+Result=success
+ExecMainStartTimestamp=Fri 2026-12-25 14:35:49 UTC
+ExecMainExitTimestamp=Fri 2026-12-25 14:35:52 UTC
+ExecMainCode=1
+ExecMainStatus=0
+--- manjaro-live.service ---
+Requires=system.slice sysinit.target
+Wants=
+Before=systemd-user-sessions.service shutdown.target multi-user.target
+After=systemd-journald.socket basic.target sysinit.target system.slice
+LoadState=loaded
+ActiveState=inactive
+SubState=dead
+FragmentPath=/usr/lib/systemd/system/manjaro-live.service
+DropInPaths=
+Result=success
+ExecMainStartTimestamp=Fri 2026-12-25 14:35:49 UTC
+ExecMainExitTimestamp=Fri 2026-12-25 14:35:52 UTC
+ExecMainCode=1
+ExecMainStatus=0
+--- haveged.service ---
+Requires=
+Wants=
+Before=
+After=
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+FragmentPath=
+DropInPaths=
+Result=success
+ExecMainStartTimestamp=
+ExecMainExitTimestamp=
+ExecMainCode=0
+ExecMainStatus=0
+--- etc-pacman.d-gnupg.mount ---
+Requires=system.slice -.mount
+Wants=
+Before=umount.target keyboxd@etc-pacman.d-gnupg.socket gpg-agent-browser@etc-pacman.d-gnupg.socket gpg-agent@etc-pacman.d-gnupg.socket pacman-init.service dirmngr@etc-pacman.d-gnupg.socket local-fs.target gpg-agent-extra@etc-pacman.d-gnupg.socket gpg-agent-ssh@etc-pacman.d-gnupg.socket
+After=-.mount swap.target systemd-journald.socket system.slice local-fs-pre.target
+LoadState=loaded
+ActiveState=active
+SubState=mounted
+FragmentPath=/usr/lib/systemd/system/etc-pacman.d-gnupg.mount
+DropInPaths=
+Result=success
+
+===== INSTALLED UNIT FILES =====
+--- /usr/lib/systemd/system/pacman-init.service ---
+[Unit]
+Description=Initialize Pacman keyring
+Requires=etc-pacman.d-gnupg.mount
+After=etc-pacman.d-gnupg.mount
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStartPre=/usr/bin/touch /etc/pacman.d/mirrorlist
+ExecStart=/usr/bin/pacman-key --init
+ExecStart=/usr/bin/pacman-key --populate archlinux manjaro
+
+[Install]
+WantedBy=multi-user.target
+--- /usr/lib/systemd/system/mhwd-live.service ---
+[Unit]
+Description=LiveMedia MHWD Script
+Before=systemd-user-sessions.service
+Before=display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/mhwd-live
+
+[Install]
+WantedBy=multi-user.target
+--- /usr/lib/systemd/system/manjaro-live.service ---
+[Unit]
+Description=LiveMedia Config Script
+Before=systemd-user-sessions.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/manjaro-live
+
+[Install]
+WantedBy=multi-user.target
+
+===== BOOT JOURNAL: RELEVANT UNITS =====
+[   20.275363] manjaro systemd[1]: Mounting Temporary /etc/pacman.d/gnupg directory...
+[   20.308152] manjaro systemd[1]: Mounted Temporary /etc/pacman.d/gnupg directory.
+[   23.193692] manjaro systemd[1]: Starting LiveMedia Config Script...
+[   23.213706] manjaro systemd[1]: Starting LiveMedia MHWD Script...
+[   23.240360] manjaro systemd[1]: Starting Initialize Pacman keyring...
+[   23.831579] manjaro pacman-key[1521]: gpg: /etc/pacman.d/gnupg/trustdb.gpg: trustdb created
+[   23.831579] manjaro pacman-key[1521]: gpg: no ultimately trusted keys found
+[   23.901472] manjaro pacman-key[1551]: gpg: starting migration from earlier GnuPG versions
+[   23.940273] manjaro pacman-key[1551]: gpg: porting secret keys from '/etc/pacman.d/gnupg/secring.gpg' to gpg-agent
+[   23.940349] manjaro pacman-key[1551]: gpg: migration succeeded
+[   23.968097] manjaro pacman-key[1446]: ==> Generating pacman master key. This may take some time.
+[   23.970598] manjaro pacman-key[1559]: gpg: Generating pacman keyring master key...
+[   24.199807] manjaro manjaro-live[1569]: Generating locales...
+[   24.839952] manjaro pacman-key[1559]: gpg: directory '/etc/pacman.d/gnupg/openpgp-revocs.d' created
+[   24.866430] manjaro pacman-key[1559]: gpg: revocation certificate stored as '/etc/pacman.d/gnupg/openpgp-revocs.d/9C0B4FD925EFF692BA12BF336577DD7D54B128A4.rev'
+[   24.866430] manjaro pacman-key[1559]: gpg: Done
+[   24.869554] manjaro pacman-key[1446]: ==> Updating trust database...
+[   24.873004] manjaro pacman-key[1623]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[   24.873365] manjaro pacman-key[1623]: gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[   24.921784] manjaro pacman-key[1624]: ==> Appending keys from archlinux.gpg...
+[   26.209070] manjaro manjaro-live[1569]:   en_US.UTF-8... done
+[   26.218604] manjaro manjaro-live[1569]: Generation complete.
+[   26.231363] manjaro manjaro-live[1703]: cp: cannot stat '/etc/samba/smb.conf.default': No such file or directory
+[   26.232540] manjaro manjaro-live[1704]: sed: can't read /etc/samba/smb.conf: No such file or directory
+[   26.237139] manjaro systemd[1]: manjaro-live.service: Deactivated successfully.
+[   26.237507] manjaro systemd[1]: Finished LiveMedia Config Script.
+[   26.239630] manjaro systemd[1]: manjaro-live.service: Consumed 2.129s CPU time over 3.043s wall clock time, 156M memory peak.
+[   26.251913] manjaro systemd[1]: mhwd-live.service: Deactivated successfully.
+[   26.252173] manjaro systemd[1]: Finished LiveMedia MHWD Script.
+[   26.253760] manjaro systemd[1]: mhwd-live.service: Consumed 1.952s CPU time over 3.038s wall clock time, 44.2M memory peak.
+[   28.486822] manjaro pacman-key[1624]: ==> Appending keys from manjaro.gpg...
+[   29.404176] manjaro pacman-key[1624]: ==> Locally signing trusted keys in keyring...
+[   32.360155] manjaro pacman-key[1624]:   -> Locally signed 23 keys.
+[   32.361221] manjaro pacman-key[1624]: ==> Importing owner trust values...
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: inserting ownertrust of 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: inserting ownertrust of 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: inserting ownertrust of 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.367439] manjaro pacman-key[1624]: ==> Disabling revoked keys in keyring...
+[   32.679636] manjaro pacman-key[1624]:   -> Disabled 47 keys.
+[   32.680767] manjaro pacman-key[1624]: ==> Updating trust database...
+[   32.684399] manjaro pacman-key[2251]: gpg: Note: third-party key signatures using the SHA1 algorithm are rejected
+[   32.684399] manjaro pacman-key[2251]: gpg: (use option "--allow-weak-key-signatures" to override)
+[   32.715482] manjaro pacman-key[2251]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[   32.752729] manjaro pacman-key[2251]: gpg: depth: 0  valid:   1  signed:  21  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[   32.782868] manjaro pacman-key[2251]: gpg: depth: 1  valid:  21  signed:  88  trust: 0-, 0q, 0n, 21m, 0f, 0u
+[   32.801375] manjaro pacman-key[2251]: gpg: depth: 2  valid:  78  signed:  18  trust: 78-, 0q, 0n, 0m, 0f, 0u
+[   32.801814] manjaro pacman-key[2251]: gpg: next trustdb check due at 2027-02-02
+[   32.803185] manjaro systemd[1]: Finished Initialize Pacman keyring.
+
+===== BOOT JOURNAL: FILTERED PACMAN/MHWD/KEYRING EVENTS =====
+[   18.079680] manjaro kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370452778343963 ns
+[   18.080125] manjaro kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+[   18.080211] manjaro kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 79635855245 ns
+[   18.080335] manjaro kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x706e415f437, max_idle_ns: 881590810834 ns
+[   18.080626] manjaro kernel: LSM: initializing lsm=capability,landlock,lockdown,yama,bpf,apparmor
+[   18.080637] manjaro kernel: landlock: Up and running.
+[   18.080943] manjaro kernel: x86/mm: Memory block size: 128MB
+[   18.081348] manjaro kernel: ACPI: Enabled 6 GPEs in block 00 to 7F
+[   18.081786] manjaro kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[   18.094438] manjaro kernel: pci 0000:00:01.0: ASPM: current common clock configuration is inconsistent, reconfiguring
+[   18.097287] manjaro kernel: pci 0000:01:00.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[   18.097320] manjaro kernel: clocksource: Switched to clocksource tsc-early
+[   18.101974] manjaro kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[   18.106080] manjaro kernel: Initialise system trusted keyrings
+[   18.106147] manjaro kernel: integrity: Platform Keyring initialized
+[   18.106165] manjaro kernel: integrity: Machine keyring initialized
+[   18.106231] manjaro kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[   18.111764] manjaro kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-25T14:35:26 UTC (1798209326)
+[   18.112317] manjaro kernel: sched_clock: Marking stable (466670297, 454463)->(470769942, -3645182)
+[   18.112417] manjaro kernel: clk: Disabling unused clocks
+[   18.113234] manjaro kernel: sd 0:0:0:0: [sda] 500118192 512-byte logical blocks: (256 GB/238 GiB)
+[   18.114149] manjaro kernel: sd 1:0:0:0: [sdb] 250069680 512-byte logical blocks: (128 GB/119 GiB)
+[   18.115032] manjaro kernel: sd 2:0:0:0: [sdc] 976773168 512-byte logical blocks: (500 GB/466 GiB)
+[   18.115913] manjaro kernel: sd 3:0:0:0: [sdd] 1953525168 512-byte logical blocks: (1.00 TB/932 GiB)
+[   18.117184] manjaro kernel: sd 5:0:0:0: [sde] 937703088 512-byte logical blocks: (480 GB/447 GiB)
+[   18.123066] manjaro kernel: tsc: Refined TSC clocksource calibration: 3912.012 MHz
+[   18.123079] manjaro kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x70c75a21ee6, max_idle_ns: 881590662274 ns
+[   18.123091] manjaro kernel: clocksource: Switched to clocksource tsc
+[   18.127636] manjaro kernel: sd 7:0:0:0: [sdf] 250069680 512-byte logical blocks: (128 GB/119 GiB)
+[   18.127886] manjaro kernel: sd 7:0:0:0: [sdf] 4096-byte physical blocks
+[   18.129127] manjaro kernel: sd 7:0:0:0: [sdf] Optimal transfer size 33553920 bytes not a multiple of preferred minimum block size (4096 bytes)
+[   18.131466] manjaro kernel: sd 6:0:0:0: [sdg] 488397168 512-byte logical blocks: (250 GB/233 GiB)
+[   18.135360] manjaro systemd[1]: Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-keyring-setup.service' → '/usr/lib/systemd/system/systemd-keyring-setup.service'.
+[   18.135935] manjaro systemd[1]: Created symlink '/etc/systemd/system/sockets.target.wants/systemd-sysupdate-notify-pcrlock.socket' → '/usr/lib/systemd/system/systemd-sysupdate-notify-pcrlock.socket'.
+[   18.136807] manjaro systemd[1]: Listening on Simple Block Device Backed Storage Provider.
+[   18.137101] manjaro systemd[1]: Starting Enroll Certificates into Kernel Keyrings...
+[   18.186233] manjaro audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-keyring-setup comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   18.187559] manjaro systemd-keyring-setup[976]: Sealed keyring .fs-verity with 0 key(s), 0 enrolled now.
+[   18.188582] manjaro systemd[1]: Finished Enroll Certificates into Kernel Keyrings.
+[   20.275363] manjaro systemd[1]: Mounting Temporary /etc/pacman.d/gnupg directory...
+[   20.308152] manjaro systemd[1]: Mounted Temporary /etc/pacman.d/gnupg directory.
+[   23.076645] manjaro systemd[1]: Started Refresh existing PGP keys of archlinux-keyring regularly.
+[   23.081784] manjaro systemd[1]: Listening on GnuPG network certificate management daemon for /etc/pacman.d/gnupg.
+[   23.082223] manjaro systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers) for /etc/pacman.d/gnupg.
+[   23.082624] manjaro systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache (restricted) for /etc/pacman.d/gnupg.
+[   23.083019] manjaro systemd[1]: Listening on GnuPG cryptographic agent (ssh-agent emulation) for /etc/pacman.d/gnupg.
+[   23.083414] manjaro systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg.
+[   23.083793] manjaro systemd[1]: Listening on GnuPG public key management service for /etc/pacman.d/gnupg.
+[   23.213706] manjaro systemd[1]: Starting LiveMedia MHWD Script...
+[   23.230392] manjaro systemd[1]: Starting LiveMedia Pacman mirror ranking script...
+[   23.240360] manjaro systemd[1]: Starting Initialize Pacman keyring...
+[   23.831579] manjaro pacman-key[1521]: gpg: /etc/pacman.d/gnupg/trustdb.gpg: trustdb created
+[   23.831579] manjaro pacman-key[1521]: gpg: no ultimately trusted keys found
+[   23.901472] manjaro pacman-key[1551]: gpg: starting migration from earlier GnuPG versions
+[   23.902950] manjaro systemd[1]: Started GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg.
+[   23.899233] manjaro audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=gpg-agent@etc-pacman.d-gnupg comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   23.939515] manjaro gpg-agent[1553]: gpg-agent[1553]: directory '/etc/pacman.d/gnupg/private-keys-v1.d' created
+[   23.939515] manjaro gpg-agent[1553]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+[   23.939515] manjaro gpg-agent[1553]: using fd 3 for ssh socket (/etc/pacman.d/gnupg/S.gpg-agent.ssh)
+[   23.939515] manjaro gpg-agent[1553]: using fd 4 for std socket (/etc/pacman.d/gnupg/S.gpg-agent)
+[   23.939515] manjaro gpg-agent[1553]: using fd 5 for browser socket (/etc/pacman.d/gnupg/S.gpg-agent.browser)
+[   23.939515] manjaro gpg-agent[1553]: using fd 6 for extra socket (/etc/pacman.d/gnupg/S.gpg-agent.extra)
+[   23.940273] manjaro pacman-key[1551]: gpg: porting secret keys from '/etc/pacman.d/gnupg/secring.gpg' to gpg-agent
+[   23.940349] manjaro pacman-key[1551]: gpg: migration succeeded
+[   23.968097] manjaro pacman-key[1446]: ==> Generating pacman master key. This may take some time.
+[   23.970598] manjaro pacman-key[1559]: gpg: Generating pacman keyring master key...
+[   24.839952] manjaro pacman-key[1559]: gpg: directory '/etc/pacman.d/gnupg/openpgp-revocs.d' created
+[   24.866430] manjaro pacman-key[1559]: gpg: revocation certificate stored as '/etc/pacman.d/gnupg/openpgp-revocs.d/9C0B4FD925EFF692BA12BF336577DD7D54B128A4.rev'
+[   24.866430] manjaro pacman-key[1559]: gpg: Done
+[   24.869554] manjaro pacman-key[1446]: ==> Updating trust database...
+[   24.873004] manjaro pacman-key[1623]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[   24.873365] manjaro pacman-key[1623]: gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[   24.921784] manjaro pacman-key[1624]: ==> Appending keys from archlinux.gpg...
+[   25.643353] manjaro pacman-mirrors[1416]: ::WARNING
+[   25.643353] manjaro pacman-mirrors[1416]: Connection: 'http://ping.manjaro.org/pacmanmirrors' => 'HTTPConnectionPool(host='ping.manjaro.org', port=80): Max retries exceeded with url: /pacmanmirrors (Caused by NameResolutionError("HTTPConnection(host='ping.manjaro.org', port=80): Failed to resolve 'ping.manjaro.org' ([Errno -3] Temporary failure in name resolution)"))'
+[   25.643353] manjaro pacman-mirrors[1416]: Connection: 'https://wikipedia.org' => 'HTTPSConnectionPool(host='wikipedia.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='wikipedia.org', port=443): Failed to resolve 'wikipedia.org' ([Errno -3] Temporary failure in name resolution)"))'
+[   25.643353] manjaro pacman-mirrors[1416]: Connection: 'https://archlinux.org' => 'HTTPSConnectionPool(host='archlinux.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='archlinux.org', port=443): Failed to resolve 'archlinux.org' ([Errno -3] Temporary failure in name resolution)"))'
+[   25.643353] manjaro pacman-mirrors[1416]: ::INFO Internet connection appears to be down
+[   25.643353] manjaro pacman-mirrors[1416]: ::INFO Mirror ranking is not available
+[   25.643353] manjaro pacman-mirrors[1416]: ::INFO Mirror list is generated using random method
+[   25.643353] manjaro pacman-mirrors[1416]: ::WARNING There are no up-to-date mirrors for your branch in the chosen mirror pool - Please extend the pool or try again later
+[   25.643353] manjaro pacman-mirrors[1416]: ::INFO The mirror list has not been modified
+[   25.697511] manjaro systemd[1]: Finished LiveMedia Pacman mirror ranking script.
+[   25.698057] manjaro systemd[1]: mirrors-live.service: Consumed 772ms CPU time over 2.466s wall clock time, 74.5M memory peak.
+[   26.239630] manjaro systemd[1]: manjaro-live.service: Consumed 2.129s CPU time over 3.043s wall clock time, 156M memory peak.
+[   26.251913] manjaro systemd[1]: mhwd-live.service: Deactivated successfully.
+[   26.252173] manjaro systemd[1]: Finished LiveMedia MHWD Script.
+[   26.246233] manjaro audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mhwd-live comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   26.249233] manjaro audit[1]: SERVICE_STOP pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mhwd-live comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   26.253760] manjaro systemd[1]: mhwd-live.service: Consumed 1.952s CPU time over 3.038s wall clock time, 44.2M memory peak.
+[   27.188547] manjaro systemd[1]: Starting LiveMedia Pacman mirror ranking script...
+[   27.386680] manjaro systemd-timesyncd[1056]: Initial clock synchronization to Fri 2026-12-25 14:35:53.566182 UTC.
+[   27.777128] manjaro pacman-mirrors[1735]: ::INFO Downloading mirrors from Manjaro
+[   27.777128] manjaro pacman-mirrors[1735]: ::INFO => Mirror pool: https://repo.manjaro.org/mirrors.json
+[   27.777128] manjaro pacman-mirrors[1735]: ::INFO => Mirror status: https://repo.manjaro.org/status.json
+[   27.777128] manjaro pacman-mirrors[1735]: ::INFO Using default mirror file
+[   27.777128] manjaro pacman-mirrors[1735]: ::INFO Querying mirrors - This may take some time
+[   28.486822] manjaro pacman-key[1624]: ==> Appending keys from manjaro.gpg...
+[   29.258192] manjaro pacman-mirrors[1735]: [67B blob data]
+[   29.404176] manjaro pacman-key[1624]: ==> Locally signing trusted keys in keyring...
+[   29.818341] manjaro pacman-mirrors[1735]: [63B blob data]
+[   29.881233] manjaro audit[1932]: USER_AUTH pid=1932 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:authentication grantors=pam_faillock,pam_shells,pam_permit,pam_gnome_keyring acct="manjaro" exe="/usr/bin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   29.886785] manjaro kernel: audit: type=1100 audit(1798209355.918:382): pid=1932 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:authentication grantors=pam_faillock,pam_shells,pam_permit,pam_gnome_keyring acct="manjaro" exe="/usr/bin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   29.891234] manjaro audit[1932]: CRED_ACQ pid=1932 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_faillock,pam_shells,pam_permit,pam_gnome_keyring acct="manjaro" exe="/usr/bin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   29.896783] manjaro kernel: audit: type=1103 audit(1798209355.928:384): pid=1932 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_faillock,pam_shells,pam_permit,pam_gnome_keyring acct="manjaro" exe="/usr/bin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   30.212129] manjaro systemd[1954]: Listening on GnuPG network certificate management daemon.
+[   30.212215] manjaro systemd[1954]: Listening on GNOME Keyring daemon.
+[   30.212275] manjaro systemd[1954]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers).
+[   30.212331] manjaro systemd[1954]: Listening on GnuPG cryptographic agent and passphrase cache (restricted).
+[   30.212387] manjaro systemd[1954]: Listening on GnuPG cryptographic agent (ssh-agent emulation).
+[   30.212444] manjaro systemd[1954]: Listening on GnuPG cryptographic agent and passphrase cache.
+[   30.212502] manjaro systemd[1954]: Listening on GnuPG public key management service.
+[   30.225521] manjaro systemd[1954]: Started GNOME Keyring daemon.
+[   30.251250] manjaro gnome-keyring-daemon[1969]: GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+[   30.272264] manjaro lightdm[1932]: gkr-pam: couldn't unlock the login keyring.
+[   30.266233] manjaro audit[1932]: USER_START pid=1932 uid=0 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env,pam_gnome_keyring acct="manjaro" exe="/usr/bin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   31.257443] manjaro pacman-mirrors[1735]: [78B blob data]
+[   31.489948] manjaro systemd[1954]: Started GnuPG cryptographic agent and passphrase cache.
+[   31.514195] manjaro gpg-agent[2073]: gpg-agent[2073]: directory '/home/manjaro/.gnupg' created
+[   31.514567] manjaro gpg-agent[2073]: gpg-agent[2073]: directory '/home/manjaro/.gnupg/private-keys-v1.d' created
+[   31.514567] manjaro gpg-agent[2073]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+[   31.514567] manjaro gpg-agent[2073]: using fd 3 for std socket (/run/user/1000/gnupg/S.gpg-agent)
+[   31.514567] manjaro gpg-agent[2073]: using fd 4 for ssh socket (/run/user/1000/gnupg/S.gpg-agent.ssh)
+[   31.514567] manjaro gpg-agent[2073]: using fd 5 for extra socket (/run/user/1000/gnupg/S.gpg-agent.extra)
+[   31.514567] manjaro gpg-agent[2073]: using fd 6 for browser socket (/run/user/1000/gnupg/S.gpg-agent.browser)
+[   31.529213] manjaro systemd[1954]: Started GnuPG cryptographic agent and passphrase cache.
+[   31.535125] manjaro gpg-agent[2077]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+[   31.535125] manjaro gpg-agent[2077]: using fd 3 for std socket (/run/user/1000/gnupg/S.gpg-agent)
+[   31.535125] manjaro gpg-agent[2077]: using fd 4 for ssh socket (/run/user/1000/gnupg/S.gpg-agent.ssh)
+[   31.535125] manjaro gpg-agent[2077]: using fd 5 for extra socket (/run/user/1000/gnupg/S.gpg-agent.extra)
+[   31.535125] manjaro gpg-agent[2077]: using fd 6 for browser socket (/run/user/1000/gnupg/S.gpg-agent.browser)
+[   31.912439] manjaro pacman-mirrors[1735]: [70B blob data]
+[   32.360155] manjaro pacman-key[1624]:   -> Locally signed 23 keys.
+[   32.361221] manjaro pacman-key[1624]: ==> Importing owner trust values...
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.363360] manjaro pacman-key[2105]: gpg: inserting ownertrust of 4
+[   32.363360] manjaro pacman-key[2105]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: inserting ownertrust of 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.365856] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: inserting ownertrust of 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.366302] manjaro pacman-key[2106]: gpg: setting ownertrust to 4
+[   32.367439] manjaro pacman-key[1624]: ==> Disabling revoked keys in keyring...
+[   32.679636] manjaro pacman-key[1624]:   -> Disabled 47 keys.
+[   32.680767] manjaro pacman-key[1624]: ==> Updating trust database...
+[   32.684399] manjaro pacman-key[2251]: gpg: Note: third-party key signatures using the SHA1 algorithm are rejected
+[   32.684399] manjaro pacman-key[2251]: gpg: (use option "--allow-weak-key-signatures" to override)
+[   32.715482] manjaro pacman-key[2251]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[   32.752729] manjaro pacman-key[2251]: gpg: depth: 0  valid:   1  signed:  21  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[   32.782868] manjaro pacman-key[2251]: gpg: depth: 1  valid:  21  signed:  88  trust: 0-, 0q, 0n, 21m, 0f, 0u
+[   32.801375] manjaro pacman-key[2251]: gpg: depth: 2  valid:  78  signed:  18  trust: 78-, 0q, 0n, 0m, 0f, 0u
+[   32.801814] manjaro pacman-key[2251]: gpg: next trustdb check due at 2027-02-02
+[   32.803185] manjaro systemd[1]: Finished Initialize Pacman keyring.
+[   32.800233] manjaro audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=pacman-init comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   34.199174] manjaro pacman-mirrors[1735]: [65B blob data]
+[   34.199174] manjaro pacman-mirrors[1735]: ::INFO Writing mirror list
+[   34.199174] manjaro pacman-mirrors[1735]: ::Spain           : https://ftp.caliu.cat/manjaro/unstable
+[   34.199174] manjaro pacman-mirrors[1735]: ::United_States   : https://coresite.mm.fcix.net/manjaro/unstable
+[   34.199174] manjaro pacman-mirrors[1735]: ::Indonesia       : https://kartolo.sby.datautama.net.id/manjaro/unstable
+[   34.199174] manjaro pacman-mirrors[1735]: ::Costa_Rica      : https://mirrors.ucr.ac.cr/manjaro/unstable
+[   34.199174] manjaro pacman-mirrors[1735]: ::Japan           : https://mirrors.xtom.jp/manjaro/unstable
+[   34.199174] manjaro pacman-mirrors[1735]: ::INFO Mirror list generated and saved to: /etc/pacman.d/mirrorlist
+[   34.248628] manjaro systemd[1]: Finished LiveMedia Pacman mirror ranking script.
+[   43.306233] manjaro audit[2514]: CRED_REFR pid=2514 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   43.310062] manjaro kernel: audit: type=1110 audit(1798209369.343:401): pid=2514 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   43.312233] manjaro audit[2514]: CRED_DISP pid=2514 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   43.423234] manjaro audit[2608]: CRED_REFR pid=2608 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+[   43.436233] manjaro audit[2608]: CRED_DISP pid=2608 uid=1000 auid=1000 ses=1 msg='op=PAM:setcred grantors=pam_faillock,pam_permit,pam_env,pam_faillock acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+
+===== INSTALLED MHWD LIVE SCRIPT AND PACMAN CONFIG =====
+--- /usr/bin/mhwd-live ---
+#!/bin/sh
+
+[[ -r /usr/lib/manjaro-tools/util-live.sh ]] && source /usr/lib/manjaro-tools/util-live.sh
+
+DRIVER="$(kernel_cmdline driver nonfree)"
+VIDEO="$(kernel_cmdline xdriver no)"
+
+REPO_PATH='/opt/mhwd'
+PAC_CONF="${REPO_PATH}/pacman-mhwd.conf"
+
+# In a live session we should never have a database lock at boot, this is a bug!
+# In the past pamac caused issues about that.
+# Fixed here: https://github.com/manjaro/manjaro-tools/commit/57a039088ae4485bc5dc411e36a90c0753e670f1
+seconds="0"
+while [ -e "/var/lib/pacman/db.lck" ];
+do
+    echo 'Pacman is not ready yet. Will try again in 10 seconds.' >> /var/log/mhwd-live.log
+    echo '----' >> /var/log/mhwd-live.log
+    ps -ef >> /var/log/mhwd-live.log
+    echo '----' >> /var/log/mhwd-live.log
+    seconds=$(($seconds + 10))
+    sleep 10
+    if [[ "$seconds" == "30" ]]; then
+        echo 'Warning: removing pacman db.lck!' >> /var/log/mhwd-live.log
+        rm /var/lib/pacman/db.lck
+    fi
+done
+
+# hwdetect_graphics
+if [[ -e "${PAC_CONF}" ]]; then
+    MODULES_DIR='/etc/calamares/modules'
+    echo "Running MHWD..." >> /var/log/mhwd-live.log
+    sed -e "s|^.*driver:.*|driver: ${DRIVER}|" -i "${MODULES_DIR}/mhwdcfg.conf"
+    if  [[ "${VIDEO}" == "vesa" ]]; then
+        mhwd --install pci video-vesa --pmconfig "${PAC_CONF}" >> /var/log/mhwd-live.log
+    else
+        mhwd --auto pci ${DRIVER} 0300 --pmconfig "${PAC_CONF}" >> /var/log/mhwd-live.log
+    fi
+    echo "MHWD DONE" >> /var/log/mhwd-live.log
+fi
+--- /opt/mhwd/pacman-mhwd.conf ---
+#
+# /etc/pacman.conf
+#
+# See the pacman.conf(5) manpage for option and repository directives
+
+#
+# GENERAL OPTIONS
+#
+[options]
+# The following paths are commented out with their default values listed.
+# If you wish to use different paths, uncomment and update the paths.
+#RootDir     = /
+#DBPath      = /var/lib/pacman/
+#CacheDir    = /var/cache/pacman/pkg/
+#LogFile     = /var/log/pacman.log
+#GPGDir      = /etc/pacman.d/gnupg/
+HoldPkg     = pacman glibc
+#XferCommand = /usr/bin/curl -L -C - -f -o %o %u
+#XferCommand = /usr/bin/wget --passive-ftp -c -O %o %u
+#CleanMethod = KeepInstalled
+Architecture = auto
+
+# Pacman won't upgrade packages listed in IgnorePkg and members of IgnoreGroup
+#IgnorePkg   =
+#IgnoreGroup =
+
+#NoUpgrade   =
+#NoExtract   =
+
+# Misc options
+#UseSyslog
+#UseDelta
+#NoProgressBar
+CheckSpace
+#VerbosePkgLists
+#ParallelDownloads = 5
+
+# PGP signature checking
+# NOTE: None of this will work without running `pacman-key --init` first.
+# The compiled in default is equivalent to the following line. This requires
+# you to locally sign and trust packager keys using `pacman-key` for them to be
+# considered valid.
+#SigLevel = Optional TrustedOnly
+# If you wish to check signatures but avoid local sign and trust issues, use
+# the following line. This will treat any key imported into pacman's keyring as
+# trusted.
+#SigLevel = Optional TrustAll
+# For now, off by default unless you read the above.
+SigLevel = Never
+
+#
+# REPOSITORIES
+#   - can be defined here or included from another file
+#   - pacman will search repositories in the order defined here
+#   - local/custom mirrors can be added here or in separate files
+#   - repositories listed first will take precedence when packages
+#     have identical names, regardless of version number
+#   - URLs will have $repo replaced by the name of the current repo
+#   - URLs will have $arch replaced by the name of the architecture
+#
+# Repository entries are of the format:
+#       [repo-name]
+#       Server = ServerName
+#       Include = IncludePath
+#
+# The header [repo-name] is crucial - it must be present and
+# uncommented to enable the repo.
+#
+
+[mhwd]
+#SigLevel = Optional TrustAll
+Server = file:///opt/mhwd/pkg
+
+===== PACMAN LOCK / PROCESSES / KEYRING =====
+
+===== lock file =====
+ls: cannot access '/var/lib/pacman/db.lck': No such file or directory
+[exit status: 2]
+
+===== process tree =====
+    PID    PPID                  STARTED STAT COMMAND
+   1553       1 Fri Dec 25 14:35:49 2026 SLs   \_ /usr/bin/gpg-agent --homedir /etc/pacman.d/gnupg --supervised
+   1969    1954 Fri Dec 25 14:35:56 2026 Ssl   |   \_ /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+   2077    1954 Fri Dec 25 14:35:57 2026 SLs   |   \_ /usr/bin/gpg-agent --supervised
+   4865    4775 Fri Dec 25 14:40:05 2026 S+    |           \_ bash mhwd-pacman-race-diag.sh
+   4876    4865 Fri Dec 25 14:40:05 2026 S+    |               \_ tee /home/manjaro/mhwd-pacman-diag-20261225-144005/00-diagnostic.txt
+   4910    4865 Fri Dec 25 14:40:05 2026 S+    |               \_ bash -c ps -eo pid,ppid,lstart,stat,args --forest | grep -E "PID|pacman|mhwd|gpg|dirmngr|keyring"
+   4912    4910 Fri Dec 25 14:40:05 2026 S+    |                   \_ grep -E PID|pacman|mhwd|gpg|dirmngr|keyring
+
+===== keyring directory =====
+total 2920
+drwxr-xr-x 4 root root     360 Dec 25 14:35 .
+drwxr-xr-x 1 root root      80 Dec 25 14:35 ..
+-rw-r--r-- 1 root root      17 Dec 25 14:35 gpg-agent.conf
+-rw-r--r-- 1 root root     130 Dec 25 14:35 gpg.conf
+-rw-r--r-- 1 root root       0 Dec 25 14:35 .gpg-v21-migrated
+drwx------ 2 root root      60 Dec 25 14:35 openpgp-revocs.d
+drwx------ 2 root root      60 Dec 25 14:35 private-keys-v1.d
+-rw-r--r-- 1 root root 1457343 Dec 25 14:35 pubring.gpg
+-rw-r--r-- 1 root root 1457343 Dec 25 14:35 pubring.gpg~
+srw------- 1 root root       0 Dec 25 14:35 S.dirmngr
+-rw------- 1 root root       0 Dec 25 14:35 secring.gpg
+srw------- 1 root root       0 Dec 25 14:35 S.gpg-agent
+srw------- 1 root root       0 Dec 25 14:35 S.gpg-agent.browser
+srw------- 1 root root       0 Dec 25 14:35 S.gpg-agent.extra
+srw------- 1 root root       0 Dec 25 14:35 S.gpg-agent.ssh
+srw------- 1 root root       0 Dec 25 14:35 S.keyboxd
+-rw-r--r-- 1 root root   49152 Dec 25 14:35 tofu.db
+-rw-r--r-- 1 root root   15440 Dec 25 14:35 trustdb.gpg
+
+===== keyring key listing =====
+gpg: Note: trustdb not writable
+/etc/pacman.d/gnupg/pubring.gpg
+-------------------------------
+pub   rsa4096 2026-12-25 [SC]
+      9C0B4FD925EFF692BA12BF336577DD7D54B128A4
+uid           [ultimate] Pacman Keyring Master Key <pacman@localhost>
+
+pub   rsa2048 2011-08-12 [SC]
+      02FD1C7A934E614545849F19A6234074498E9CEE
+      Revocable by: DD12A30E507068C7B405C18ED51C8A5363B4835B
+      Revocable by: BDF456E33168B3A87FEF7191829E9C732C3FFEBC
+uid           [  full  ] Christian Hesse <eworm@archlinux.org>
+sub   rsa2048 2011-08-12 [E]
+sub   ed25519 2019-08-29 [S]
+sub   cv25519 2019-08-29 [E]
+
+pub   ed25519 2016-11-03 [C]
+      034D823DA2055BEE6A6BF0BB25EA6900D9EA5EBC
+uid           [ unknown] George Rawlinson <george@rawlinson.net.nz>
+uid           [  full  ] George Rawlinson <grawlinson@archlinux.org>
+sub   ed25519 2016-11-04 [A]
+sub   ed25519 2016-11-03 [S]
+sub   cv25519 2016-11-04 [E]
+
+pub   ed25519 2022-12-07 [SC] [expires: 2027-12-31]
+      04CF0CD6F6EE93AE1896F58407D06351CA5B31BE
+uid           [  full  ] Torsten Keßler <tpkessler@archlinux.org>
+sub   cv25519 2022-12-07 [E] [expires: 2027-12-31]
+
+pub   rsa4096 2016-01-03 [SC] [expires: 2027-09-18]
+      04DC3FB1445FECA813C27EFAEA4F7B321A906AD9
+uid           [  full  ] Daniel M. Capella <polyzen@archlinux.org>
+sub   rsa4096 2016-01-03 [E] [expires: 2027-09-18]
+
+pub   rsa4096 2015-06-08 [SC]
+      04F7A0E31E08D3E08D39AFEBD147F94364295E8C
+uid           [  full  ] Carsten Haitzler <raster@archlinux.org>
+uid           [ unknown] Carsten Haitzler <raster@rasterman.com>
+sub   rsa4096 2015-06-08 [E]
+
+pub   rsa4096 2017-05-22 [SC]
+      051EAD6A6155389D69DA02E5EB763B4E9DB887A6
+uid           [  full  ] Thore Bödecker <foxxx0@archlinux.org>
+sub   rsa4096 2017-05-22 [E]
+
+pub   ed25519 2018-10-31 [SC] [expires: 2027-12-21]
+      05C7775A9E8B977407FE08E69D4C5AA15426DA0A
+uid           [ unknown] Frederik Schwan <frederik@tty42.de>
+uid           [ unknown] Frederik Schwan <frederik.schwan@mailbox.org>
+uid           [ unknown] Frederik Schwan <frederik@schw4n.de>
+uid           [ unknown] Frederik Schwan <frederik@schwan.it>
+uid           [  full  ] Frederik Schwan <freswa@archlinux.org>
+sub   ed25519 2020-04-18 [A] [expires: 2027-12-21]
+sub   cv25519 2018-10-31 [E] [expires: 2027-12-21]
+
+pub   rsa2048 2013-01-17 [SC]
+      07DFD3A0BC213FA12EDC217559B3122E2FA915EC
+uid           [ unknown] Alexandre Filgueira <alexfilgueira@cinnarch.com>
+sub   rsa2048 2013-01-17 [E]
+
+pub   ed25519 2024-06-23 [C] [expires: 2027-06-24]
+      09AC932ED7B1EC1E2DA7C6797A08E72CD906F59E
+uid           [  full  ] Giovanni Harting <anonfunc@archlinux.org>
+sub   ed25519 2024-06-23 [A]
+sub   ed25519 2024-06-23 [S]
+sub   cv25519 2024-06-23 [E]
+
+pub   ed25519 2019-04-12 [SC] [expired: 2026-03-13]
+      *** This key has been disabled
+      0A9DDABB64B993D82AD45E4F32EAB0A976938292
+uid           [ expired] Konstantin Gizdov (Arch Linux) <kgizdov@archlinux.org>
+uid           [ expired] Konstantin Gizdov <arch@kge.pw>
+uid           [ expired] Konstantin Gizdov <kgizdov@gmail.com>
+uid           [ expired] keybase.io/kgizdov (Keybase) <kgizdov@keybase.io>
+
+pub   rsa2048 2011-10-30 [SC]
+      0B20CA1931F5DA3A70D0F8D2EA6836E1AB441196
+uid           [ unknown] Stéphane Gaudreault <stephane@archlinux.org>
+sub   rsa2048 2011-10-30 [E]
+
+pub   ed25519 2017-12-20 [SC] [expires: 2028-12-31]
+      0CADAACF70F64C654E131B3111675C743429DDEF
+uid           [  full  ] Massimiliano Torromeo <mtorromeo@archlinux.org>
+uid           [ unknown] Massimiliano Torromeo <massimiliano.torromeo@gmail.com>
+sub   ed25519 2017-12-20 [A] [expires: 2028-12-31]
+sub   cv25519 2017-12-20 [E] [expires: 2028-12-31]
+
+pub   rsa4096 2013-03-22 [SC] [expired: 2023-10-31]
+      0E87D6C3F9AF7FDED0C8588D22E3B67B4A86FDE7
+uid           [ expired] Dan Printzell <me@vild.io>
+uid           [ expired] Dan Printzell <arch@vild.io>
+uid           [ expired] Dan Printzell <dan@mutate.se>
+uid           [ expired] Dan Printzell <xwildn00bx@gmail.com>
+
+pub   rsa3072 2011-11-18 [SC] [revoked: 2018-10-07]
+      *** This key has been disabled
+      0E8B644079F599DFC1DDC3973348882F6AC6A4C2
+uid           [ revoked] Pierre Schmitz (Arch Linux Master Key) <pierre@master-key.archlinux.org>
+
+pub   rsa2048 2012-10-26 [SC]
+      0F334D8698881578F65D2AE55ED514A45BD5C938
+uid           [ unknown] Gerardo Exequiel Pozzi <vmlinuz386@gmail.com>
+uid           [ unknown] Gerardo Exequiel Pozzi <djgera@archlinux.org>
+sub   rsa2048 2012-10-26 [E]
+
+pub   ed25519 2026-04-04 [SC] [expires: 2028-08-20]
+      100A50E46DC2C244F838DCBFABD48F465F4434BD
+uid           [  full  ] Josephine Pfeiffer <josie@archlinux.org>
+uid           [ unknown] Josephine Pfeiffer <hi@josie.lol>
+uid           [ unknown] Josephine Pfeiffer <josie@redhat.com>
+sub   ed25519 2026-04-04 [A] [expires: 2028-08-20]
+sub   cv25519 2026-04-04 [E] [expires: 2028-08-20]
+
+pub   ed25519 2023-12-05 [SC] [expires: 2027-12-31]
+      109415E692007609CA7EBFE4001CF4810BE8D911
+uid           [  full  ] Jakub Klinkovský <lahwaacz@archlinux.org>
+sub   cv25519 2023-12-05 [E] [expires: 2027-12-31]
+
+pub   rsa4096 2022-12-09 [SC] [expires: 2027-12-31]
+      14E46FE5FD69F2E287E244DB632C3CC0D1C9CAF6
+uid           [  full  ] Balló György <bgyorgy@archlinux.org>
+sub   rsa4096 2022-12-09 [A] [expires: 2027-12-31]
+sub   rsa4096 2022-12-09 [E] [expires: 2027-12-31]
+
+pub   rsa4096 2022-02-13 [SC] [revoked: 2022-02-13]
+      *** This key has been disabled
+      159F3A43AEB246C5746C033814BC4F30B3B92EBA
+uid           [ revoked] Giancarlo Razzolini (Arch Linux Master Key) <grazzolini@master-key.archlinux.org>
+
+pub   rsa4096 2021-01-03 [SC]
+      165E0FF7C48C226E1EC363A7F83424824B3E4B90
+uid           [  full  ] Orhun Parmaksız <orhun@archlinux.org>
+uid           [ unknown] Orhun Parmaksız <orhunparmaksiz@gmail.com>
+sub   rsa4096 2021-01-03 [E]
+
+pub   rsa4096 2013-10-16 [SC] [expired: 2025-01-01]
+      *** This key has been disabled
+      169704C6FB490C6892C7F23C37E0AF1FDA48F373
+uid           [ expired] Jerome Leclanche <jerome@leclan.ch>
+uid           [ expired] Jerome Leclanche <jleclanche@archlinux.org>
+
+pub   ed25519 1998-03-24 [SCA]
+      *** This key has been disabled
+      1A60DC44245D06FEF90623D6EEEEE2EEEE2EEEEE
+uid           [  undef ] Gaetan Bisson <gaetan@fenua.org>
+uid           [  undef ] Gaetan Bisson <bisson@gaati.org>
+sub   cv25519 2017-08-27 [E]
+
+pub   ed25519 2023-12-21 [SC]
+      1AB6C278FF41229BCF747B2C8DFDB575B0538C5D
+uid           [ unknown] tippfehlr <tippfehlr@tippfehlr.dev>
+uid           [  full  ] Jonathan Grotelüschen <tippfehlr@archlinux.org>
+uid           [ unknown] tippfehlr <tippfehlr@tippfehlr.eu>
+sub   ed25519 2024-04-21 [A]
+sub   cv25519 2023-12-21 [E]
+
+pub   ed25519 2023-09-22 [SC] [expires: 2030-05-08]
+      1F7156C2AD7D3B15873C5E2940825C6BDD1A4146
+uid           [  full  ] Remi Gacogne <rgacogne@archlinux.org>
+sub   cv25519 2023-09-22 [E] [expires: 2030-05-08]
+
+pub   ed25519 2021-10-29 [SC] [expires: 2028-12-31]
+      209A36D43CE2E87DA861FC58539DFD48135182EF
+uid           [  full  ] Jürgen Hötzel (Arch Linux Developer Key) <juergen@archlinux.org>
+sub   cv25519 2021-10-29 [E] [expires: 2028-12-31]
+
+pub   ed25519 2023-11-16 [SC]
+      2191B89431BAC0A8B96DE93D244740D17C7FD0EC
+uid           [ unknown] Leonidas Spyropoulos <artafinde@gmail.com>
+uid           [  full  ] Leonidas Spyropoulos (Arch Linux Packager key) <artafinde@archlinux.org>
+sub   cv25519 2023-11-16 [E]
+
+pub   rsa4096 2021-09-01 [C]
+      24E80F8B10FFDDEB4AD3C0D3D11E9FC4F7C9DA3C
+uid           [  full  ] Claudia Pellegrino <auerhuhn@archlinux.org>
+uid           [ unknown] Claudia Pellegrino <arch@cpellegrino.de>
+sub   rsa4096 2021-09-01 [S] [expires: 2031-03-15]
+sub   rsa4096 2021-09-01 [A] [expires: 2031-03-15]
+sub   rsa4096 2021-09-01 [E] [expires: 2031-03-15]
+
+pub   ed25519 2021-10-25 [SC]
+      25ACE777F62C5E5ACBF2C0474E532176DBAD6F47
+uid           [  full  ] Connor Behan <cbehan@archlinux.org>
+sub   cv25519 2021-10-25 [E]
+
+pub   rsa2048 2010-06-26 [SC]
+      2612B04099DBD9B9A3DD92A0456C7A9B91B842AE
+uid           [ unknown] Jakob Gruber <jakob.gruber@gmail.com>
+sub   rsa2048 2010-06-26 [E]
+
+pub   rsa4096 2023-01-25 [SC] [expires: 2028-12-31]
+      262A58EC6C51F7EA395B2E2DFDC3040B92ACA748
+uid           [  full  ] Robin Candau <antiz@archlinux.org>
+sub   rsa4096 2023-01-25 [E] [expires: 2028-12-31]
+
+pub   rsa3072 2011-11-29 [SC] [revoked: 2011-11-29]
+      *** This key has been disabled
+      27FFC4769E19F096D41D9265A04F9397CDFD6BB0
+uid           [ revoked] Dan McGee (Arch Linux Master Key) <dan@master-key.archlinux.org>
+
+pub   ed25519 2021-04-26 [SC]
+      2AC0A42EFB0B5CBC7A0402ED4DC95B6D7BE9892E
+uid           [  full  ] David Runge (Arch Linux Master Key) <dvzrv@master-key.archlinux.org>
+sub   cv25519 2021-04-26 [E]
+
+pub   dsa1024 2008-09-25 [SC]
+      2C118C620F02DB9AC1D0F9FA94DD2393DA2EE423
+uid           [ unknown] Massimiliano Torromeo (Personal non-work identity) <massimiliano.torromeo@gmail.com>
+sub   elg1024 2008-09-25 [E]
+
+pub   rsa4096 2011-10-12 [SC]
+      2E36D8620221482FC45CB7F2A91764759326B440
+uid           [marginal] Lukas Fleischer <lfleischer@lfos.de>
+uid           [  full  ] Lukas Fleischer (Arch Linux) <lfleischer@archlinux.org>
+uid           [ unknown] Lukas Fleischer (calcurse) <lfleischer@calcurse.org>
+sub   rsa4096 2011-10-12 [E]
+
+pub   ed25519 2025-09-21 [C] [expires: 2028-09-21]
+      335A1BAD44C6A737C6ACB3D4B817191D947490D3
+uid           [  full  ] Martin Rys <martin@archlinux.org>
+sub   ed25519 2025-09-21 [S]
+sub   ed25519 2025-09-21 [A]
+sub   cv25519 2025-09-21 [E]
+
+pub   rsa4096 2011-11-01 [SC] [revoked: 2018-09-03]
+      *** This key has been disabled
+      34C5D94FE7E7913E86DC427E7FB1A3800C84C0A5
+uid           [ revoked] Thomas Dziedzic <gostrc@gmail.com>
+
+pub   dsa1024 2005-06-23 [SC]
+      355BDB97ED4724E6B3A450E7A3D9562A589874AB
+uid           [ unknown] Jürgen Hötzel (Arch Linux developer key) <juergen@archlinux.org>
+uid           [ unknown] Jürgen Hötzel <juergen@hoetzel.info>
+sub   elg1024 2005-06-23 [E]
+
+pub   ed25519 2023-10-12 [SC]
+      3572FA2A1B067F22C58AF155F8B821B42A6FDCD7
+uid           [  full  ] Leonidas Spyropoulos (Arch Linux Master Key) <artafinde@master-key.archlinux.org>
+sub   cv25519 2023-10-12 [E]
+
+pub   ed25519 2024-06-16 [SC] [expires: 2027-12-31]
+      38100C24376CD5F6ED4FF4B46918400C2703040C
+uid           [  full  ] Bert Peters (packager key) <bertptrs@archlinux.org>
+sub   cv25519 2024-06-16 [E] [expires: 2027-12-31]
+
+pub   rsa4096 2011-10-23 [SC] [expires: 2027-12-08]
+      38EDD1886756924E1224E49524E4CDB0013C2580
+uid           [  full  ] Jaroslav Lichtblau <svetlemodry@archlinux.org>
+uid           [ unknown] Jaroslav Lichtblau (trusted user) <dragonlord@aur.archlinux.org>
+uid           [ unknown] Jaroslav Lichtblau <dragonlord@aur.archlinux.org>
+sub   rsa4096 2011-10-23 [E] [expires: 2027-12-08]
+
+pub   dsa2048 2009-02-20 [SC] [expired: 2024-02-29]
+      39F880E50E49A4D11341E8F939E4F17F295AFBF4
+uid           [ expired] Thorsten Töpper <atsutane@freethoughts.de>
+uid           [ expired] Thorsten Toepper (Atsutane) <atsutane@freethoughts.de>
+uid           [ expired] Thorsten Töpper <t.toepper@gmx.de>
+
+pub   rsa4096 2018-04-18 [SC] [expires: 2027-04-21]
+      3DCE51D60930EBA47858BA4146F633CBB0EB4BF2
+uid           [  full  ] Filipe Laíns (FFY00) <lains@archlinux.org>
+uid           [  undef ] Filipe Laíns (FFY00) <filipe.lains@gmail.com>
+uid           [ unknown] Filipe Laíns (FFY00) <lains@python.org>
+uid           [ unknown] Filipe Laíns (FFY00) <lains@riseup.net>
+sub   rsa4096 2019-10-13 [A] [expires: 2027-04-21]
+sub   rsa4096 2022-10-18 [S] [expires: 2027-10-17]
+sub   rsa4096 2023-06-21 [E] [expires: 2033-06-18]
+sub   rsa4096 2025-05-20 [E] [expires: 2030-05-19]
+sub   rsa4096 2018-07-27 [S] [expires: 2027-04-21]
+sub   rsa4096 2025-05-20 [S] [expires: 2030-05-19]
+sub   rsa4096 2018-04-18 [E] [expires: 2027-04-21]
+sub   rsa4096 2018-07-27 [E] [expires: 2027-04-21]
+
+pub   rsa4096 2011-07-15 [SC]
+      3E518BF2526FD1979E8AAE4965C110C1EA433FC7
+uid           [ unknown] Sergej Pupykin <sergej@p5n.pp.ru>
+uid           [ unknown] Sergej Pupykin <arch@sergej.pp.ru>
+uid           [ unknown] Sergej Pupykin <ml@sergej.pp.ru>
+uid           [ unknown] Sergej Pupykin <pupykin.s@gmail.com>
+sub   rsa4096 2011-07-15 [E]
+
+pub   ed25519 2022-10-31 [SC] [expires: 2037-10-27]
+      3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+uid           [  full  ] Pierre Schmitz <pierre@archlinux.org>
+uid           [ unknown] Pierre Schmitz <pierre@archlinux.de>
+sub   ed25519 2022-10-31 [A] [expires: 2037-10-27]
+sub   cv25519 2022-10-31 [E] [expires: 2037-10-27]
+
+pub   rsa2048 2016-06-27 [SC]
+      3FFA6AB7B69AAE6CCA263DDE019A7474297D8577
+uid           [ unknown] Daniel Bermond <danielbermond@gmail.com>
+uid           [ unknown] Daniel Bermond <dbermond@archlinux.org>
+sub   rsa2048 2016-06-27 [E]
+
+pub   rsa2048 2013-07-14 [SC]
+      40440DC037C05620984379A6761FAD69BA06C6A9
+uid           [ unknown] Dicebot <public@dicebot.lv>
+sub   rsa2048 2013-07-14 [E]
+
+pub   rsa2048 2011-04-19 [SC]
+      40776A5221EF5AD468A4906D42A1DB15EC133BAD
+uid           [ unknown] Angel Velásquez <angvp@archlinux.org>
+sub   rsa2048 2011-04-19 [E]
+
+pub   rsa4096 2022-05-01 [SCEA] [expires: 2027-12-31]
+      42DFAFB7C03B2E4E7BBDBA69930B82BFC2BDA011
+uid           [  full  ] Fabio Castelli (Muflone) (Arch Linux) <muflone@archlinux.org>
+uid           [ unknown] Fabio Castelli (Muflone) (Primary) <muflone@muflone.com>
+uid           [ unknown] Fabio Castelli (Muflone) (VBSimple) <muflone@vbsimple.net>
+sub   rsa4096 2022-05-01 [A] [expires: 2027-12-31]
+sub   rsa4096 2025-10-11 [E] [expires: 2027-12-31]
+
+pub   ed25519 2024-02-02 [C] [expires: 2027-02-02]
+      44A62127789A949F2F082ED429C71CE612B57264
+uid           [  full  ] Daniel M. Capella <polyzen@archlinux.org>
+sub   ed25519 2024-02-02 [S] [expires: 2027-02-02]
+sub   ed25519 2024-02-02 [A] [expires: 2027-02-02]
+sub   cv25519 2024-02-02 [E] [expires: 2027-02-02]
+
+pub   rsa3072 2011-11-25 [SC] [revoked: 2011-11-25]
+      *** This key has been disabled
+      44D4A033AC140143927397D47EFD567D4C7EA887
+uid           [ revoked] Ionut Biru (Arch Linux Master Key) <ionut@master-key.archlinux.org>
+
+pub   rsa4096 2011-02-16 [SC]
+      *** This key has been disabled
+      44EA62ACDBC81B6A0D1FD267206CBC892D1493D2
+uid           [ unknown] Rémy Oudompheng <oudomphe@phare.normalesup.org>
+uid           [ unknown] Rémy Oudompheng <remy@archlinux.org>
+sub   rsa4096 2011-02-16 [E]
+
+pub   dsa3072 2016-04-05 [SC] [revoked: 2022-12-10]
+      *** This key has been disabled
+      481C4474AF1572165AE4C6AF3FDDD575826C5C30
+uid           [ revoked] Chih-Hsuan Yen <yan12125@archlinux.org>
+uid           [ revoked] Chih-Hsuan Yen <d06922023@ntu.edu.tw>
+uid           [ revoked] Chih-Hsuan Yen <yan12125@gmail.com>
+uid           [ revoked] Chih-Hsuan Yen <yan12125@macports.org>
+uid           [ revoked] Chih-Hsuan Yen <yan16037741@hotmail.com.tw>
+uid           [ revoked] Yen Chi Hsuan <yan12125@gmail.com>
+
+pub   rsa2048 2011-06-25 [SC]
+      *** This key has been disabled
+      487EACC08557AD082088DABA1EB2638FF56C0C53
+uid           [ unknown] Dave Reisner <d@falconindy.com>
+uid           [ unknown] Dave Reisner <dreisner@archlinux.org>
+sub   rsa2048 2011-06-25 [E]
+
+pub   rsa2048 2011-02-03 [SC]
+      48C3B1F30DDD0FE67E516D16396E3E25BAB142C1
+uid           [ unknown] Kyle Keen <keenerd@archlinux.org>
+uid           [ unknown] Kyle Keen <keenerd@gmail.com>
+sub   rsa2048 2011-02-03 [E]
+
+pub   rsa2048 2011-11-24 [SC]
+      4A8B17E20B88ACA61860009B5CED81B7C2E5C0D2
+uid           [ unknown] Xyne. <xyne@archlinux.ca>
+sub   rsa2048 2011-11-24 [E]
+
+pub   rsa2048 2011-04-10 [SC]
+      *** This key has been disabled
+      4AA4767BBC9C4B1D18AE28B77F2D434B9741E8AC
+uid           [marginal] Pierre Schmitz <pierre@archlinux.de>
+uid           [ unknown] Pierre Schmitz <pierre@archlinux.org>
+sub   rsa2048 2011-04-10 [E]
+
+pub   rsa2048 2014-10-23 [SC]
+      4B1DE545A801D4549BFD3FEF90CB3D62C13D4796
+uid           [ unknown] farseerfc <farseerfc@archlinuxcn.org>
+uid           [ unknown] Jiachen Yang <farseerfc@gmail.com>
+sub   rsa2048 2014-10-23 [E]
+
+pub   rsa4096 2015-02-26 [SCEA]
+      4BE61D684CB4E31741614E7089AA27231C530226
+uid           [  undef ] Konstantin Gizdov <arch@kge.pw>
+uid           [  undef ] Konstantin Gizdov <kgizdov@gmail.com>
+uid           [ unknown] keybase.io/kgizdov <kgizdov@keybase.io>
+
+pub   dsa2048 2010-02-15 [SC]
+      4D913AECD81726D9A6C74F0ADA6426DD215B37AD
+uid           [ unknown] Guillaume ALAUX <guillaume@archlinux.org>
+uid           [ unknown] Guillaume ALAUX <guillaume@alaux.net>
+uid           [ unknown] Guillaume ALAUX <guillaume@linux.com>
+sub   elg2048 2010-02-15 [E]
+
+pub   rsa2048 2011-04-19 [SC]
+      4FCF887689C41B09506BE8D5F3E1D5C5D30DB0AD
+uid           [ unknown] Andrea Scarpino <me@andreascarpino.it>
+uid           [ unknown] Andrea Scarpino (Arch Linux) <andrea@archlinux.org>
+uid           [ unknown] Andrea Scarpino (KDE) <scarpino@kde.org>
+
+pub   rsa2048 2015-09-26 [SC] [expired: 2022-10-06]
+      50F33E2E5B0C3D900424ABE89BDCF497A4BBCC7F
+uid           [ expired] Pierre Neidhardt <mail@ambrevar.xyz>
+uid           [ expired] Ambrevar <ambrevar@gmail.com>
+uid           [ expired] Pierre Neidhardt <pe.neidhardt@gmail.com>
+uid           [ expired] Pierre Neidhardt <pe.neidhardt@googlemail.com>
+uid           [ expired] Pierre Neidhardt <pierre@atlas.engineer>
+
+pub   rsa8192 2014-01-14 [SC] [expires: 2027-07-03]
+      5134EF9EAF65F95B6BB1608E50FB9B273A9D0BB5
+uid           [marginal] Johannes Löthberg <johannes@kyriasis.com>
+uid           [  full  ] Johannes Löthberg <demize@archlinux.org>
+sub   rsa8192 2014-01-14 [E] [expires: 2027-07-03]
+sub   rsa8192 2014-09-21 [S] [expires: 2027-07-03]
+
+pub   ed25519 2021-10-30 [SC] [expires: 2028-12-31]
+      531ECF3644A44FEA0B47DBCDE1E3CF0539448BFF
+uid           [  full  ] Ike Devolder <ike.devolder@archlinux.org>
+sub   cv25519 2021-10-30 [E] [expires: 2028-12-31]
+
+pub   rsa2048 2011-04-20 [SC]
+      5357F3B111688D88C1D88119FCF2CB179205AC90
+uid           [ unknown] Eric Belanger <eric@archlinux.org>
+sub   rsa2048 2011-04-20 [E]
+
+pub   rsa2048 2011-10-30 [SC]
+      535F8C0339450F054A4D282706096A6AD1CEDDAC
+uid           [marginal] Laurent Carlier <lordheavym@gmail.com>
+uid           [  full  ] Laurent Carlier <lordheavym@archlinux.org>
+sub   rsa2048 2011-10-30 [E]
+
+pub   ed25519 2022-08-08 [SC]
+      54C1FD273361EA514A237793F296BDE50368C6CE
+uid           [  full  ] T.J. Townsend <blakkheim@archlinux.org>
+uid           [ unknown] T.J. Townsend <tj@mrsk.me>
+sub   ed25519 2022-09-04 [SA]
+sub   cv25519 2022-08-08 [E]
+
+pub   rsa4096 2015-12-29 [SC] [expired: 2024-11-18]
+      *** This key has been disabled
+      54EB4D6DB209862C8945CACCED84945B35B2555C
+uid           [ expired] Robin Broda <robin@broda.me>
+uid           [ expired] Robin Broda (Arch Linux) <coderobe@archlinux.org>
+uid           [ expired] Robin Broda (Milliways) <coderobe@milliways.info>
+uid           [ expired] Robin Broda <rob@coderobe.net>
+
+pub   rsa2048 2012-03-02 [SC] [revoked: 2019-08-07]
+      *** This key has been disabled
+      5559BC1A32B8F76B3FCCD9555FA5E5544F010D48
+uid           [ revoked] Daniel Wallace (AutoDesk) <daniel.wallace@autodesk.com>
+uid           [ revoked] Daniel Wallace (gtmanfred) <daniel.wallace@gatech.edu>
+uid           [ revoked] Daniel Wallace (plangrid) <daniel.wallace@plangrid.com>
+uid           [ revoked] Daniel Wallace <daniel.wallace12@gmail.com>
+uid           [ revoked] Daniel Wallace <danielwallace@gtmanfred.com>
+
+pub   rsa2048 2011-11-02 [SC]
+      5696C003B0854206450C8E5BE613C09CB4440678
+uid           [ unknown] Daniel Isenmann <daniel@archlinux.org>
+sub   rsa2048 2011-11-02 [E]
+
+pub   ed25519 2021-10-24 [SC]
+      *** This key has been disabled
+      56C3E775E72B0C8B1C0C1BD0B5DB77409B11B601
+uid           [ unknown] Maxim Baz <pgp@maximbaz.com>
+uid           [ unknown] Maxim Baz <git@maximbaz.com>
+uid           [marginal] Maxim Baz <maximbaz@archlinux.org>
+sub   ed25519 2021-10-24 [S]
+sub   ed25519 2021-10-24 [A]
+sub   cv25519 2021-10-24 [E]
+
+pub   dsa2048 2010-01-10 [SCA] [revoked: 2020-11-21]
+      *** This key has been disabled
+      5A2257D19FF7E1E0E415968CE62F853100F0D0F0
+uid           [ revoked] Gaetan Bisson <gaetan@fenua.org>
+uid           [ revoked] Gaetan Bisson <bisson@archlinux.org>
+uid           [ revoked] Gaetan Bisson <bisson@gaati.org>
+uid           [ revoked] Gaetan Bisson <gaetan.bisson@normalesup.org>
+uid           [ revoked] Gaetan Bisson <root@vesath.org>
+
+pub   rsa2048 2011-07-18 [SC]
+      5B7E3FB71B7F10329A1C03AB771DF6627EDF681F
+uid           [ unknown] Tobias Powalowski <tobias.powalowski@googlemail.com>
+uid           [  full  ] Tobias Powalowski <tpowa@archlinux.org>
+sub   rsa2048 2011-07-18 [E]
+
+pub   rsa4096 2014-11-04 [SC]
+      5C81C9D6C8D7475DF65A0C884FE7F4FEAC8EBE67
+uid           [ unknown] Justin Kromlinger <justin@kromlinger.eu>
+uid           [  full  ] Justin Kromlinger <hashworks@archlinux.org>
+uid           [ unknown] Justin Kromlinger <jk@hash.works>
+uid           [ unknown] Justin Kromlinger <jk@hashworks.net>
+uid           [ unknown] Justin Kromlinger <jkromlinger@hashworks.net>
+uid           [ unknown] Justin Kromlinger <justin.kromlinger@streamonkey.de>
+uid           [ unknown] hashworks <mail@hash.works>
+uid           [ unknown] hashworks <mail@hashworks.net>
+sub   rsa4096 2020-07-12 [E] [expires: 2027-12-31]
+sub   rsa4096 2020-07-12 [S] [expires: 2027-12-31]
+sub   rsa4096 2020-07-12 [A] [expires: 2027-12-31]
+
+pub   ed25519 2023-09-03 [SC] [expires: 2028-09-01]
+      5E6D49448958B384301F1F22498EF247F340C1E0
+uid           [  full  ] Fabian Bornschein <fabiscafe@archlinux.org>
+sub   cv25519 2023-09-03 [E] [expires: 2028-09-01]
+
+pub   dsa1024 2005-04-24 [SC]
+      5E7585ADFF106BFFBBA319DC654B877A0864983E
+uid           [ unknown] Martin Wimpress (http://www.flexion.org) <martin@flexion.org>
+uid           [ unknown] Martin Wimpress (Arch Mailing Lists) <martin+arch@flexion.org>
+uid           [ unknown] Martin Wimpress (Development and Packages) <code@flexion.org>
+uid           [ unknown] Martin Wimpress (HantsLUG Mailing List) <lug@flexion.plus.com>
+uid           [ unknown] Martin Wimpress (wimpress.com) <martin@wimpress.com>
+uid           [ unknown] Martin Wimpress (wimpress.org) <martin@wimpress.org>
+sub   elg2048 2005-04-24 [E]
+
+pub   rsa2048 2017-11-17 [SC] [expires: 2027-11-26]
+      601F20F1D1BBBF4A78CF5B6DF6B1610B3ECDBC9F
+uid           [  full  ] Andrew Crerar <crerar@archlinux.org>
+uid           [ unknown] Andrew Crerar <andrew@crerar.io>
+sub   rsa2048 2017-11-17 [E] [expires: 2027-11-26]
+
+pub   ed25519 2021-10-31 [SC] [expires: 2027-12-31]
+      60939E55F6D5ABF7EE419F08B1A1D3C5F2DF9BC5
+uid           [ unknown] Dan Printzell <me@vild.io>
+uid           [ unknown] Dan Printzell <arch@vild.io>
+uid           [ unknown] Dan Printzell <dan@dagg.ai>
+uid           [ unknown] Dan Printzell <dan@mutate.se>
+uid           [  full  ] Dan Printzell <wild@archlinux.org>
+uid           [ unknown] Dan Printzell <xwildn00bx@gmail.com>
+sub   ed25519 2021-10-31 [A] [expires: 2027-12-31]
+sub   cv25519 2021-10-31 [E] [expires: 2027-12-31]
+
+pub   rsa2048 2011-11-19 [SC]
+      63F395DE2D6398BBE458F281F2DBB4931985A992
+uid           [ unknown] Dieter Plaetinck <dieter@plaetinck.be>
+sub   rsa2048 2011-11-19 [E]
+
+pub   rsa4096 2018-10-16 [SC] [expires: 2028-09-15]
+      64B13F7117D6E07D661BBCE0FE763A64F5E54FD6
+uid           [marginal] kpcyrd <git@rxv.cc>
+uid           [  full  ] kpcyrd <kpcyrd@archlinux.org>
+sub   rsa4096 2019-02-07 [S] [expires: 2028-09-15]
+sub   rsa4096 2018-10-16 [E] [expires: 2028-09-15]
+
+pub   rsa4096 2012-12-06 [SC]
+      65EEFE022108E2B708CBFCF7F9E712E59AF5F22A
+uid           [ unknown] Daniel Micay <danielmicay@gmail.com>
+uid           [ unknown] Daniel Micay <daniel.micay@attestation.app>
+uid           [ unknown] Daniel Micay <daniel.micay@grapheneos.org>
+uid           [ unknown] Daniel Micay <daniel.micay@seamlessupdate.app>
+uid           [ unknown] Daniel Micay <security@attestation.app>
+uid           [ unknown] Daniel Micay <security@grapheneos.org>
+uid           [ unknown] Daniel Micay <security@seamlessupdate.app>
+sub   rsa4096 2012-12-06 [E]
+
+pub   rsa2048 2011-06-03 [SC]
+      *** This key has been disabled
+      6645B0A8C7005E78DB1D7864F99FFE0FEAE999BD
+uid           [ unknown] Allan McRae <me@allanmcrae.com>
+uid           [marginal] Allan McRae (Developer) <allan@archlinux.org>
+sub   rsa2048 2011-06-03 [E]
+
+pub   rsa2048 2011-08-21 [SC] [revoked: 2020-11-07]
+      *** This key has been disabled
+      66BD74A036D522F51DD70A3C7F2A16726521E06D
+uid           [ revoked] Christopher Brannon <chris@the-brannons.com>
+
+pub   rsa3072 2011-11-19 [SC] [revoked: 2011-11-20]
+      *** This key has been disabled
+      684148BB25B49E986A4944C55184252D824B18E8
+uid           [ revoked] Thomas Bächler (Arch Linux Master Key) <thomas@master-key.archlinux.org>
+
+pub   rsa2048 2011-08-22 [SC]
+      69DA34D78FE0EFD596AC6D049D893EC4DAAF9129
+uid           [ unknown] Bruno Pagani <bruno.pagani@astrophysics.eu>
+uid           [  undef ] Bruno Pagani (Key for Launchpad) <bruno.n.pagani@gmail.com>
+uid           [  full  ] Bruno Pagani <archange@archlinux.org>
+uid           [ unknown] Bruno Pagani <bruno.pagani@ac-reunion.fr>
+uid           [ unknown] Bruno Pagani <bruno.pagani@ac-versailles.fr>
+uid           [ unknown] Bruno Pagani <bruno.pagani@cea.fr>
+uid           [  undef ] Bruno Pagani <bruno.pagani@ens-lyon.fr>
+uid           [  undef ] Bruno Pagani <bruno.pagani@ens-lyon.org>
+uid           [  undef ] Bruno Pagani <bruno.pagani@obspm.fr>
+uid           [ unknown] Bruno Pagani <bruno.pagani@u-psud.fr>
+uid           [ unknown] Bruno Pagani <bruno.pagani@universite-paris-saclay.fr>
+uid           [  undef ] Bruno Pagani <pagani@iap.fr>
+sub   rsa2048 2011-08-22 [E]
+
+pub   ed25519 2022-10-24 [SC]
+      69E6471E3AE065297529832E6BA0F5A2037F4F41
+uid           [  full  ] Johannes Löthberg (Arch Linux Master Key) <demize@master-key.archlinux.org>
+sub   cv25519 2022-10-24 [E]
+
+pub   ed25519 2024-04-01 [C] [expires: 2027-04-02]
+      69F8E5E5E85F771020A0777C3D309011083BA25E
+uid           [  full  ] Carl Smedstad <carsme@archlinux.org>
+sub   ed25519 2024-04-01 [S]
+sub   ed25519 2024-04-01 [A]
+sub   cv25519 2024-04-01 [E]
+
+pub   rsa4096 2020-03-04 [SC] [expires: 2027-12-31]
+      6C7F7F22E0152A6FD5728592DAD6F3056C897266
+uid           [ unknown] Alexander Epaneshnikov <email@alex19ep.me>
+uid           [ unknown] Alexander Epaneshnikov <aarnaarn2@gmail.com>
+uid           [  full  ] Alexander Epaneshnikov <alex19ep@archlinux.org>
+sub   rsa4096 2020-03-04 [E]
+sub   rsa4096 2020-03-04 [A]
+sub   rsa4096 2020-03-04 [S]
+
+pub   rsa4096 2015-07-16 [SC]
+      6DAF7B808F9DF25139620000D21461E3DFE2060D
+uid           [marginal] Christian Rebischke (Archlinux Security Team-Member) <chris.rebischke@archlinux.org>
+uid           [  full  ] Christian Rebischke (Arch Linux Security Team-Member) <Chris.Rebischke@archlinux.org>
+uid           [  undef ] Christian Rebischke (TU-Clausthal) <christian.rebischke@tu-clausthal.de>
+uid           [  undef ] Christian Rebischke (www.nullday.de) <Chris.Rebischke@gmail.com>
+uid           [  undef ] Christian Rebischke / Shibumi (Milliways) <shibumi@milliways.info>
+uid           [marginal] Christian Rebischke <Chris.Rebischke@posteo.de>
+uid           [marginal] Christian Rebischke <chris@nullday.de>
+uid           [ unknown] Christian Rebischke <chris@shibumi.dev>
+uid           [ unknown] Christian Rebischke <christian.rebischke@mailbox.org>
+sub   rsa4096 2015-07-16 [E]
+sub   rsa4096 2019-04-12 [A]
+
+pub   rsa2048 2012-03-17 [SC]
+      6EA3F3F3B9082632A9CBE931D53A0445B47A0DAB
+uid           [ unknown] Connor Behan <connor.behan@gmail.com>
+sub   rsa2048 2012-03-17 [E]
+
+pub   rsa2048 2012-06-19 [SC]
+      717026A9D4779FC53940726640F557B731496106
+uid           [ unknown] Andrzej Giniewicz (giniu) <gginiu@gmail.com>
+sub   rsa2048 2012-06-19 [E]
+
+pub   rsa4096 2022-06-30 [SC] [revoked: 2022-06-30]
+      *** This key has been disabled
+      75BD80E4D834509F6E740257B1B73B02CC52A02A
+uid           [ revoked] Jonas Witschel (Arch Linux Master Key) <diabonas@master-key.archlinux.org>
+
+pub   rsa2048 2011-11-04 [SC]
+      76B4192E902C0A52642C63C273B8ED52F1D357C1
+uid           [ unknown] Lukas Jirkovsky <l.jirkovsky@gmail.com>
+sub   rsa2048 2011-11-04 [E]
+
+pub   rsa4096 2013-10-18 [SC]
+      779CD2942629B7FA04AB8F172E89012331361F01
+uid           [ unknown] Evgeniy Alekseev <arcanis@archlinux.org>
+uid           [ unknown] Evgeniy Alekseev <arcanis.arch@gmail.com>
+uid           [ unknown] Evgeniy Alekseev <darkarcanis@mail.ru>
+uid           [ unknown] Evgeniy Alekseev <esalexeev@gmail.com>
+sub   rsa4096 2013-10-18 [E]
+
+pub   rsa2048 2011-11-28 [SC]
+      7FA647CD89891DEDC060287BB9113D1ED21E1A55
+uid           [ unknown] Kaiting Chen <kaitocracy@gmail.com>
+sub   rsa2048 2011-11-28 [E]
+
+pub   ed25519 2021-10-30 [SC] [expires: 2028-12-31]
+      80247D99EABD3A4D1E3A1836E85B8683EB48BC95
+uid           [  full  ] Daniel Bermond <dbermond@archlinux.org>
+sub   cv25519 2021-10-30 [E] [expires: 2028-12-31]
+
+pub   rsa2048 2011-11-19 [SC]
+      81D7F8241DB38BC759C80FCE3A726C6170E80477
+uid           [ unknown] Роман Кирилич (Roman Kyrylych) <roman@archlinux.org>
+sub   rsa2048 2011-11-19 [E]
+
+pub   rsa2048 2011-08-25 [SC]
+      8218F88849AAC522E94CF470A5E9288C4FA415FA
+uid           [marginal] Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
+sub   rsa2048 2011-08-25 [E]
+sub   rsa4096 2019-05-08 [A]
+sub   ed25519 2019-05-08 [A]
+
+pub   ed25519 2023-12-11 [SC]
+      83BC8889351B5DEBBB68416EB8AC08600F108CDF
+uid           [ unknown] Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
+uid           [  full  ] Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+sub   ed25519 2023-12-11 [A]
+sub   cv25519 2023-12-11 [E]
+
+pub   rsa2048 2010-11-12 [SC]
+      86CFFCA918CF3AF47147588051E8B148A9999C34
+uid           [  full  ] Evangelos Foutras <foutrelis@archlinux.org>
+uid           [marginal] Evangelos Foutras <foutrelis@gmail.com>
+sub   rsa2048 2010-11-12 [E]
+
+pub   rsa2048 2012-08-12 [SC]
+      8742F7535E7B394A1B048163332C9C40F40D2072
+uid           [ unknown] Jonathan Steel <jsteel@aur.archlinux.org>
+uid           [  full  ] Jonathan Steel <jsteel@archlinux.org>
+uid           [ unknown] Jonathan Steel <mail@jsteel.org>
+sub   rsa2048 2012-08-12 [E]
+
+pub   rsa2048 2011-11-28 [SC]
+      8840BD07FC24CB7CE394A07CCF7037A4F27FB7DA
+uid           [ unknown] speps <speps@aur.archlinux.org>
+uid           [ unknown] SpepS <speps@gmx.com>
+uid           [ unknown] speps <speps@gmx.com>
+sub   rsa2048 2011-11-28 [E]
+
+pub   rsa4096 2021-10-22 [SC] [expires: 2031-10-20]
+      89E7B9331C4AE7D7FAF7D305C132293954BBE4AD
+uid           [  full  ] Sergej Pupykin <spupykin@archlinux.org>
+sub   rsa4096 2021-10-22 [E] [expires: 2031-10-20]
+
+pub   rsa4096 2022-05-30 [SC] [expires: 2064-05-19]
+      8A9BC5819C54FEB3DC2A9B48C32217F6F13FF192
+uid           [  full  ] Alexander F. Rødseth <xyproto@archlinux.org>
+sub   rsa4096 2022-05-30 [A] [expires: 2064-05-19]
+sub   rsa4096 2022-05-30 [E] [expires: 2064-05-19]
+
+pub   ed25519 2023-04-13 [SC]
+      8AA2213C8464C82D879C8127D4B58E897A929F2E
+uid           [  full  ] Anton Hvornum <torxed@archlinux.org>
+sub   rsa4096 2023-05-01 [A] [expires: 2028-12-31]
+sub   rsa4096 2023-05-01 [E] [expires: 2028-12-31]
+
+pub   rsa2048 2011-11-28 [SC]
+      8CF934E339CAD8ABF342E822E711306E3C4F88BC
+uid           [ unknown] Timothy Redaelli <timothy.redaelli@gmail.com>
+sub   rsa2048 2011-11-28 [E]
+
+pub   rsa4096 2014-02-04 [SC] [expires: 2030-05-27]
+      8E1992167465DB5FB045557CB02854ED753E0F1F
+uid           [  full  ] Anatol Pomozov (Arch Linux developer account) <anatolik@archlinux.org>
+uid           [marginal] Anatol Pomozov <anatol.pomozov@gmail.com>
+sub   rsa4096 2014-02-04 [E] [expires: 2030-05-27]
+
+pub   rsa2048 2011-08-11 [SC]
+      8F76BEEA0289F9E1D3E229C05F946DED983D4366
+uid           [ unknown] Justin Davis (juster) <jrcd83@gmail.com>
+
+pub   rsa4096 2011-09-10 [SC]
+      8FC15A064950A99DD1BD14DD39E4B877E62EB915
+uid           [marginal] Sven-Hendrik Haase <sh@lutzhaase.com>
+uid           [  full  ] Sven-Hendrik Haase <svenstaro@archlinux.org>
+uid           [marginal] Sven-Hendrik Haase <svenstaro@gmail.com>
+sub   rsa4096 2022-07-10 [A]
+sub   rsa4096 2011-09-10 [E]
+
+pub   ed25519 2023-11-22 [SC] [expires: 2027-11-21]
+      8FE6A7D4CC42C83C9BCCA8E32DA2ACC3ECE4DCE6
+uid           [  full  ] Tomaz Canabrava <tcanabrava@archlinux.org>
+sub   ed25519 2023-11-22 [A]
+sub   cv25519 2023-11-22 [E] [expires: 2027-11-21]
+
+pub   rsa4096 2014-05-22 [SC] [expires: 2027-10-05]
+      903BAB73640EB6D65533EFF3468F122CE8162295
+uid           [  full  ] Santiago Torres-Arias <santiago@archlinux.org>
+uid           [marginal] Santiago Torres <torresariass@gmail.com>
+uid           [ unknown] Santiago Torres-Arias (Academic profile) <santiagotorres@purdue.edu>
+uid           [marginal] Santiago Torres-Arias <santiago@nyu.edu>
+sub   rsa4096 2014-05-22 [E]
+
+pub   rsa4096 2012-05-06 [SCA] [revoked: 2022-05-09]
+      *** This key has been disabled
+      91BD8815FE0040FA7FF5D68754C28F4FF5A1A949
+uid           [ revoked] David Runge <dave@sleepmap.de>
+uid           [ revoked] David Runge <dave@c-base.org>
+uid           [ revoked] David Runge <david.runge@campus.tu-berlin.de>
+uid           [ revoked] David Runge <runge@pool.math.tu-berlin.de>
+
+pub   rsa4096 2015-12-17 [SC] [revoked: 2015-12-17]
+      *** This key has been disabled
+      91FFE0700E80619CEB73235CA88E23E377514E00
+uid           [ revoked] Florian Pritz (Arch Linux Master Key) <florian@master-key.archlinux.org>
+
+pub   rsa2048 2013-01-21 [SC]
+      *** This key has been disabled
+      9437DD3815A7A9169E3D3946AFF5D95098BC6FF5
+uid           [marginal] Maxime Gauduin <alucryd@alucryd.xyz>
+uid           [ unknown] Maxime Gauduin <alucryd@archlinux.org>
+uid           [ unknown] Maxime Gauduin <alucryd@gmail.com>
+sub   rsa2048 2013-01-21 [E]
+
+pub   rsa4096 2013-05-24 [SC]
+      9515D8A8EAB88E49BB65EDBCE6B456CAF15447D5
+uid           [ unknown] Federico Cinelli <cinelli@aur.archlinux.org>
+uid           [ unknown] Federico Cinelli <cinelli.federico@gmail.com>
+sub   rsa2048 2013-06-09 [E]
+sub   rsa4096 2013-05-24 [E]
+
+pub   rsa4096 2022-01-30 [SC]
+      95220BE99CE6FF778AE0DC670F65C7D881506130
+uid           [ unknown] Maxime Gauduin <alucryd@gmail.com>
+uid           [ unknown] Maxime Gauduin <alucryd@alucryd.xyz>
+uid           [  full  ] Maxime Gauduin <alucryd@archlinux.org>
+sub   rsa4096 2022-01-30 [E]
+sub   rsa4096 2022-01-30 [A]
+
+pub   rsa4096 2015-01-25 [SC] [expires: 2027-06-29]
+      954A3772D62EF90E4B31FBC6C91A9911192C187A
+uid           [marginal] Daurnimator <quae@daurnimator.com>
+uid           [  full  ] Daurnimator <daurnimator@archlinux.org>
+sub   rsa4096 2016-04-06 [S] [expires: 2027-06-29]
+sub   rsa4096 2016-04-06 [A] [expires: 2027-06-29]
+sub   rsa4096 2015-01-25 [E] [expires: 2027-06-29]
+
+pub   rsa2048 2011-09-29 [SC]
+      962855F072C7A01846405864FCF3C8CB5CF9C8D4
+uid           [ unknown] Alexander Rødseth <rodseth@gmail.com>
+sub   rsa2048 2011-09-29 [E]
+
+pub   rsa4096 2021-12-10 [SC]
+      9674D4ED3DFB6ADCC4F9F1EA1C736AEF96402E7C
+uid           [  full  ] Andreas Schleifer <segaja@archlinux.org>
+sub   rsa4096 2021-12-10 [E]
+
+pub   rsa4096 2015-06-17 [SCA] [expired: 2026-01-30]
+      *** This key has been disabled
+      97312D5EB9D7AE7D0BD4307351DAE9B7C1AE9161
+uid           [ expired] NicoHood <pgp@nicohood.de>
+uid           [ expired] N <mail@nicohood.de>
+uid           [ expired] NNNNN <blog@nicohood.de>
+uid           [ expired] NNNNN <nico-2006@nicohood.de>
+uid           [ expired] NNNNN <shop@nicohood.de>
+uid           [ expired] Nico Schulz <info@bikefittingfinder.de>
+uid           [ expired] NicoHood <archlinux@nicohood.de>
+uid           [ expired] NicoHood <aur@nicohood.de>
+uid           [ expired] NicoHood <blog@nicohood.de>
+uid           [ expired] NicoHood <git@nicohood.de>
+uid           [ expired] NicoHood <info@nicohood.de>
+uid           [ expired] NicoHood <mooltipass@nicohood.de>
+uid           [ expired] NicoHood <nicohood@archlinux.org>
+uid           [ expired] _____ <Wohnung@nicohood.de>
+uid           [ expired] _____ <inbox@nicohood.de>
+uid           [ expired] _____ <outbox@nicohood.de>
+
+pub   ed25519 2022-05-10 [SC] [expires: 2030-01-08]
+      991F6E3F0765CF6295888586139B09DA5BF0D338
+uid           [  full  ] David Runge <dvzrv@archlinux.org>
+sub   ed25519 2022-05-10 [A]
+sub   ed25519 2023-08-12 [S]
+sub   cv25519 2022-05-10 [E]
+
+pub   ed25519 2026-01-17 [SC]
+      99B6618472A3B3B814185BAED7D3D823B88BDB9B
+uid           [  full  ] Christian Heusel (Arch Linux Master Key) <gromit@master-key.archlinux.org>
+sub   cv25519 2026-01-17 [E]
+
+pub   rsa4096 2014-10-21 [SC]
+      9D74DF6F91B7BDABD5815CA84AC5588F941C2A25
+uid           [  full  ] Antonio Rojas <arojas@archlinux.org>
+uid           [ unknown] Antonio Rojas <arojas@us.es>
+uid           [ unknown] Antonio Rojas <nqn1976@gmail.com>
+uid           [ unknown] Antonio Rojas <nqn76sw@gmail.com>
+sub   rsa2048 2014-11-07 [S]
+sub   rsa2048 2014-11-07 [E]
+
+pub   ed25519 2020-05-11 [SC]
+      *** This key has been disabled
+      A2FF3A36AAA56654109064AB19802F8B0D70FC30
+uid           [ unknown] Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
+uid           [marginal] Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+uid           [ unknown] Jan Alexander Steffens (heftig) <jan.steffens@ltnglobal.com>
+sub   ed25519 2020-05-11 [A]
+sub   ed25519 2020-05-11 [S]
+sub   cv25519 2020-05-11 [E]
+
+pub   rsa4096 2011-05-04 [SC]
+      A314827C4E4250A204CE6E13284FC34C8E4B1A25
+uid           [ unknown] Thomas Bächler <thomas@bchlr.de>
+uid           [ unknown] Thomas Bächler <thomas.baechler@gmx.de>
+uid           [ unknown] Thomas Bächler <thomas@archlinux.org>
+sub   rsa4096 2011-05-04 [E]
+
+pub   rsa4096 2014-10-22 [SC] [revoked: 2021-01-31]
+      *** This key has been disabled
+      A4CBEA7974898599195E4FEC46EC46F39F3E2EF1
+uid           [ revoked] Remi Gacogne <rgacogne@archlinux.org>
+
+pub   dsa1024 2007-06-26 [SC]
+      A5CA9D5515DC2CA73DF748CA5C2E46A0F53A76ED
+uid           [ unknown] Dan McGee <dpmcgee@gmail.com>
+uid           [ unknown] Dan McGee (Developer) <dan@archlinux.org>
+uid           [ unknown] Dan McGee (Jabber) <toofishes@toofishes.net>
+sub   elg2048 2007-06-26 [E]
+
+pub   ed25519 2021-11-01 [SC] [revoked: 2022-08-14]
+      *** This key has been disabled
+      A667E8A1B61D07A50FC430DF69DF1F2EB44B05BE
+uid           [ revoked] Nicola Squartini <tensor5@archlinux.org>
+
+pub   rsa2048 2011-06-06 [SC]
+      A84B8DC73AB832067BE54C3C976AC6FA3B94FA10
+uid           [ unknown] Jan de Groot <info@jandegrootict.nl>
+uid           [ unknown] Jan de Groot <jgc@archlinux.org>
+sub   rsa2048 2011-06-06 [E]
+
+pub   rsa2048 2013-07-27 [SC]
+      A9B6710D760F6617C530746EC847B6AEB0544167
+uid           [ unknown] Nicola Squartini <tensor5@gmail.com>
+sub   rsa2048 2013-07-27 [E]
+
+pub   rsa4096 2011-11-29 [SC] [revoked: 2022-05-10]
+      *** This key has been disabled
+      AB19265E5D7D20687D303246BA1DFB64FFF979E7
+uid           [ revoked] Allan McRae (Arch Linux Master Key) <allan@master-key.archlinux.org>
+
+pub   rsa2048 2011-05-14 [SC]
+      ADC8A1FCC15E01D45310419E94657AB20F2A092B
+uid           [  full  ] Andreas Radke <andyrtr@archlinux.org>
+uid           [  undef ] Andreas Radke <andreas.radke@mailbox.org>
+uid           [  undef ] Andreas Radke <andyrtr@mailbox.org>
+sub   rsa2048 2011-05-14 [E]
+
+pub   rsa2048 2011-11-05 [SC]
+      B1F2C889CB2CCB2ADA36D963097D629E437520BD
+uid           [ unknown] Vesa Kaihlavirta <vegai@iki.fi>
+sub   rsa2048 2011-11-05 [E]
+
+pub   rsa4096 2017-06-18 [SC] [expired: 2025-07-18]
+      B4B759625D4633430B74877059E43E106B247368
+uid           [ expired] Leonidas Spyropoulos <artafinde@gmail.com>
+
+pub   rsa4096 2012-01-20 [SC]
+      B5971F2C5C10A9A08C60030F786C63F330D7CB92
+uid           [  full  ] Felix Yan <felixonmars@archlinux.org>
+uid           [  undef ] Felix Yan <felixonmars@163.com>
+uid           [ unknown] Felix Yan <felixonmars@189.cn>
+uid           [  undef ] Felix Yan <felixonmars@archlinuxcn.org>
+uid           [  undef ] Felix Yan <felixonmars@fedoraproject.org>
+uid           [  undef ] Felix Yan <felixonmars@gmail.com>
+uid           [  undef ] Felix Yan <felixonmars@member.fsf.org>
+uid           [  undef ] Felix Yan <felixonmars@nyaa.cat>
+uid           [  undef ] Felix Yan <felixonmars@qq.com>
+uid           [ unknown] Felix Yan <felixonmars@ubuntukylin.com>
+uid           [  undef ] Felix Yan <felixyan@bbtechgroup.com>
+uid           [  undef ] Felix Yan <i@felixc.at>
+uid           [  undef ] Felix Yan <yanran@deepin.com>
+uid           [ unknown] Felix Yan <yanran@uniontech.com>
+uid           [  undef ] Yan, Ran (Name on Passport) <felixonmars@gmail.com>
+uid           [  undef ] keybase.io/felixonmars <felixonmars@keybase.io>
+sub   rsa4096 2012-01-20 [E]
+
+pub   rsa4096 2011-11-11 [SC]
+      B81B051F2D7FC867AAFF35A58DBD63B82072D77A
+uid           [marginal] Sébastien Luttringer <seblu@seblu.net>
+uid           [  undef ] Sébastien Luttringer <root@seblu.net>
+uid           [marginal] Sébastien Luttringer <sebastien.luttringer@gmail.com>
+uid           [marginal] Sébastien Luttringer <sebastien@luttringer.net>
+uid           [  full  ] Sébastien Luttringer <seblu@archlinux.org>
+sub   rsa4032 2014-03-30 [E]
+sub   rsa4032 2017-07-07 [S]
+sub   rsa4032 2017-07-07 [E]
+sub   rsa4032 2014-03-30 [S]
+sub   rsa4096 2013-03-30 [S]
+sub   rsa4096 2013-03-30 [E]
+sub   rsa4096 2011-11-11 [E]
+sub   ed25519 2019-10-10 [S]
+sub   cv25519 2019-10-10 [E]
+
+pub   ed25519 2024-11-05 [C]
+      BC08D317EC2DC6E1F337DB4FC4EE8370D5490BD3
+uid           [  full  ] Quentin Michaud <mh4ckt3mh4ckt1c4s@archlinux.org>
+sub   ed25519 2024-11-05 [A]
+sub   ed25519 2024-11-05 [S]
+sub   cv25519 2024-11-05 [E]
+
+pub   rsa2048 2012-11-30 [SC]
+      BC1FBE4D2826A0B51E47ED62E2539214C6C11350
+uid           [ unknown] Federico Cinelli <cinelli.federico@gmail.com>
+sub   rsa2048 2012-11-30 [E]
+
+pub   rsa4096 2016-05-04 [SC] [expired: 2022-07-10]
+      BD27B07A5EF45C2ADAF70E0484818A6819AF4A9B
+uid           [ expired] Eli Schwartz <eschwartz@archlinux.org>
+uid           [ expired] Eli Schwartz <eschwartz93@gmail.com>
+
+pub   ed25519 2018-10-03 [SC] [expires: 2028-07-17]
+      BE2DBCF2B1E3E588AC325AEAA06B49470F8E620A
+uid           [ unknown] Brett Cornwall <brett@i--b.com>
+uid           [  full  ] Brett Cornwall <ainola@archlinux.org>
+sub   ed25519 2021-11-18 [A] [expires: 2028-07-17]
+sub   ed25519 2021-11-18 [S] [expires: 2028-07-17]
+sub   cv25519 2021-11-18 [E] [expires: 2028-07-17]
+
+pub   rsa4096 2015-02-08 [SC] [expired: 2024-06-12]
+      BFA1ECFEF1524EE4099CDE971F0CD4921ECAA030
+uid           [ expired] Baptiste Jonglez <baptiste@bitsofnetworks.org>
+uid           [ expired] Baptiste Jonglez <baptiste@jonglez.org>
+
+pub   rsa4096 2014-09-05 [SC]
+      C100346676634E80C940FB9E9C02FF419FECBE16
+uid           [  undef ] Morten Linderud <morten@linderud.pw>
+uid           [  full  ] Morten Linderud <foxboron@archlinux.org>
+uid           [  undef ] Morten Linderud <mcfoxax@gmail.com>
+uid           [ unknown] Morten Linderud <morten.linderud@fribyte.uib.no>
+sub   rsa4096 2018-11-26 [A]
+sub   rsa4096 2014-09-05 [E]
+sub   rsa4096 2018-11-13 [S]
+
+pub   dsa1024 2009-07-04 [SCA]
+      C521846436D75A3294795B27B4360204B250F0D3
+uid           [ unknown] Fabio Castelli <muflone@vbsimple.net>
+uid           [ unknown] Fabio Castelli (Muflone) (Arch Linux packaging key) <muflone@archlinux.org>
+uid           [ unknown] Muflone (Packages for Arch Linux) <muflone@vbsimple.net>
+uid           [ unknown] Muflone (Repository for www.ubuntutrucchi.it) <muflone@vbsimple.net>
+sub   elg1024 2009-07-04 [E]
+
+pub   rsa4096 2023-03-12 [SC] [expires: 2031-01-02]
+      C5D2A6E0ED2D11C66B9FA2A306313911057DD5A8
+uid           [ unknown] George Hu <integral@archlinuxcn.org>
+uid           [  full  ] George Hu <integral@archlinux.org>
+uid           [ unknown] Integral <integral@member.fsf.org>
+uid           [ unknown] Integral <integral@murena.io>
+sub   rsa4096 2023-03-12 [E] [expires: 2031-01-02]
+
+pub   ed25519 2019-10-01 [SC] [revoked: 2022-05-09]
+      *** This key has been disabled
+      C7E7849466FE2358343588377258734B41C31549
+uid           [ revoked] David Runge <dvzrv@archlinux.org>
+
+pub   rsa4096 2021-08-09 [SC] [expired: 2022-08-09]
+      *** This key has been disabled
+      CAA1D2323A05219AA2F01AA4E642299183ED727E
+uid           [ expired] Fabio Castelli (Muflone) (Primary) <muflone@muflone.com>
+uid           [ expired] Fabio Castelli (Muflone) (Arch Linux) <muflone@archlinux.org>
+uid           [ expired] Fabio Castelli (Muflone) (VBSimple) <muflone@vbsimple.net>
+
+pub   ed25519 2022-08-16 [SC] [revoked: 2026-01-30]
+      *** This key has been disabled
+      CAAE0C97533C35D3A0C6C34066E60E5F785A6824
+uid           [ revoked] Campbell Jones (for package signing only) <serebit@archlinux.org>
+
+pub   rsa4096 2012-07-31 [SC] [expired: 2024-01-21]
+      CB33B736591A9CA06098A9A5FCAC9CF5A6EE1209
+uid           [ expired] Ivy Foster <i@iff.ink>
+uid           [ expired] Ivy F. Foster <code@escondida.tk>
+uid           [ expired] Ivy F. Foster <code@iff.ink>
+uid           [ expired] Ivy F. Foster <escondida@escondida.tk>
+uid           [ expired] Ivy F. Foster <i@escondida.tk>
+uid           [ expired] Ivy F. Foster <if@escondida.tk>
+uid           [ expired] Ivy F. Foster <if@iff.ink>
+uid           [ expired] Ivy F. Foster <iff@archlinux.org>
+uid           [ expired] Ivy F. Foster <iff@escondida.tk>
+uid           [ expired] Ivy F. Foster <iff@iff.ink>
+uid           [ expired] Ivy F. Foster <ivy.foster@gmail.com>
+uid           [ expired] Ivy F. Foster <ivy@escondida.tk>
+uid           [ expired] Ivy F. Foster <ivy@iff.ink>
+uid           [ expired] Ivy Foster (For MLs) <joyfulgirl@archlinux.us>
+uid           [ expired] Ivy Foster <escondida@iff.ink>
+
+pub   ed25519 2026-04-10 [SC] [expires: 2028-04-09]
+      CB5F69140E781CBEE262C4E21AB16E76811A0002
+uid           [ unknown] DeepChirp (Primary) <DeepChirp@outlook.com>
+uid           [ unknown] DeepChirp (Arch Linux CN) <deepchirp@archlinuxcn.org>
+uid           [  full  ] DeepChirp (Arch Linux) <deepchirp@archlinux.org>
+sub   ed25519 2026-05-04 [S] [expires: 2028-04-09]
+sub   cv25519 2026-04-10 [E] [expires: 2028-04-09]
+
+pub   rsa2048 2018-03-02 [SC]
+      CC5967D4095B4F3B42D45FA081A402D4F382BBBD
+uid           [ unknown] Brad Fanella <cesura@archlinux.org>
+uid           [ unknown] Brad Fanella <bradfanella@gmail.com>
+uid           [ unknown] Brad Fanella <cesura@aur.archlinux.org>
+sub   rsa2048 2018-03-02 [E]
+
+pub   ed25519 2021-07-12 [SC] [expires: 2027-12-31]
+      CCB34EBBB9541EF3F7B366C1D4A753468A5A5B67
+uid           [  full  ] Caleb Maclennan <alerque@archlinux.org>
+sub   rsa4096 2021-07-12 [S] [expires: 2027-12-31]
+sub   cv25519 2021-07-12 [E] [expires: 2027-12-31]
+
+pub   rsa2048 2012-03-01 [SC]
+      CE0BDE71A759A87F23F0F7D8B61DBCE10901C163
+uid           [marginal] Balló György <ballogyor@gmail.com>
+sub   rsa2048 2012-03-01 [E]
+
+pub   ed25519 2022-05-07 [SC] [expired: 2026-05-06]
+      *** This key has been disabled
+      CE536327AED18EABC3B99A17F4AA4E0ED2568E87
+uid           [ expired] Jiachen YANG (Arch Linux Packager Signing Key) <farseerfc@archlinux.org>
+
+pub   rsa4096 2008-08-01 [SCA]
+      *** This key has been disabled
+      CFA6AF15E5C74149FC1D8C086D1655C14CE1C13E
+uid           [marginal] Florian Pritz <bluewind@xinu.at>
+uid           [marginal] Florian Pritz <bluewind@archlinux.org>
+uid           [marginal] Florian Pritz <flo@xinu.at>
+sub   rsa4096 2008-08-01 [E]
+
+pub   ed25519 2024-09-24 [SC]
+      D2E95FEC015CF1F911AAAB0C3D4C5008BB5C8D29
+uid           [  full  ] Peter Jung <ptr1337@archlinux.org>
+sub   cv25519 2024-09-24 [E]
+
+pub   dsa1024 2006-03-01 [SC]
+      D4DE5ABDE2A7287644EAC7E36D1A9E70E19DAA50
+uid           [ unknown] Peter Richard Lewis <pete@muddygoat.org>
+uid           [ unknown] Peter Richard Lewis <p.r.lewis@cs.bham.ac.uk>
+uid           [ unknown] Peter Richard Lewis <plewis@aur.archlinux.org>
+uid           [ unknown] Peter Richard Lewis <prlewis@letterboxes.org>
+sub   rsa1024 2008-03-04 [S]
+sub   rsa1024 2008-03-04 [A]
+sub   rsa1024 2008-03-04 [E]
+sub   elg2048 2006-03-01 [E]
+
+pub   ed25519 2021-11-12 [SC]
+      *** This key has been disabled
+      D89FAAEB4CECAFD199A2F5E612C6F735F7A9A519
+uid           [ unknown] Xyne. (Replaces EC3CBE7F607D11E663149E811D1F0DC78F173680.) <xyne@archlinux.org>
+sub   cv25519 2021-11-12 [E]
+
+pub   rsa4096 2018-11-08 [SC]
+      D8AFDDA07A5B6EDFA7D8CCDAD6D055F927843F1C
+uid           [  full  ] Levente Polyak (Arch Linux Master Key) <anthraxx@master-key.archlinux.org>
+sub   rsa4096 2018-11-08 [E]
+sub   rsa4096 2018-11-08 [A]
+
+pub   rsa2048 2011-10-31 [SC]
+      D921CABED130A5690EF1896E81AF739EC0711BF1
+uid           [ unknown] Rashif Rahman (Ray) <schiv@archlinux.org>
+sub   rsa2048 2011-10-31 [E]
+
+pub   rsa4096 2011-11-03 [SC]
+      DB2277BCD500AA3825610BDDDB323392796CA067
+uid           [marginal] Ike Devolder <ike.devolder@gmail.com>
+sub   rsa4096 2011-11-03 [E]
+
+pub   ed25519 2026-05-10 [C] [expires: 2029-05-10]
+      DB310957BB30360A67311D87886D7ACFED689539
+uid           [  full  ] Hyacinthe Cartiaux <hyacinthe@archlinux.org>
+sub   ed25519 2026-05-10 [A]
+sub   ed25519 2026-05-10 [S]
+sub   cv25519 2026-05-10 [E]
+
+pub   ed25519 2021-10-27 [SC] [expired: 2026-10-26]
+      *** This key has been disabled
+      DB5B4A9546601F945389C66940AC6F48D55AB11D
+uid           [ expired] Ivy Foster <i@iff.ink>
+uid           [ expired] Ivy Foster <code@iff.ink>
+uid           [ expired] Ivy Foster <dev@iff.ink>
+uid           [ expired] Ivy Foster <escondida@iff.ink>
+uid           [ expired] Ivy Foster <f@iff.ink>
+uid           [ expired] Ivy Foster <if@iff.ink>
+uid           [ expired] Ivy Foster <iff@archlinux.org>
+uid           [ expired] Ivy Foster <iff@iff.ink>
+uid           [ expired] Ivy Foster <ivy.foster@gmail.com>
+uid           [ expired] Ivy Foster <lists@iff.ink>
+uid           [ expired] Ivy Foster <r@iff.ink>
+
+pub   ed25519 2017-09-07 [SC] [expired: 2022-11-16]
+      DBE7D3DD8C81D58D0A13D0E76BC26A17B9B7018A
+uid           [ expired] Alad Wenter <alad@archlinux.org>
+
+pub   rsa4096 2017-05-15 [SC] [revoked: 2017-05-15]
+      *** This key has been disabled
+      DDB867B92AA789C165EEFA799B729B06A680C281
+uid           [ revoked] Bartłomiej Piotrowski (Arch Linux Master Key) <bpiotrowski@master-key.archlinux.org>
+
+pub   rsa4096 2011-11-07 [SC] [expires: 2027-12-31]
+      E240B57E2C4630BA768E2F26FC1B547C8D8172C8
+uid           [marginal] Levente Polyak (anthraxx) <levente@leventepolyak.net>
+uid           [  undef ] Levente Polyak (Jabber/XMPP only) <anthraxx@jabber.ccc.de>
+uid           [marginal] Levente Polyak <Z3r0.0x00@gmail.com>
+uid           [  full  ] Levente Polyak <anthraxx@archlinux.org>
+uid           [marginal] Levente Polyak <anthraxx@hamburg.ccc.de>
+uid           [marginal] Levente Polyak <levente@leventepolyak.de>
+sub   rsa4096 2023-12-26 [A]
+sub   rsa4096 2011-11-07 [E]
+
+pub   rsa2048 2011-10-08 [SC]
+      E499C79F53C96A54E572FEE1C06086337C50773E
+uid           [marginal] Jelle van der Waa <jelle@vdwaa.nl>
+uid           [  full  ] Jelle van der Waa <jelle@archlinux.org>
+sub   rsa2048 2011-10-08 [E]
+
+pub   ed25519 2022-08-10 [SC] [expires: 2028-12-31]
+      E62545315B012B69C8C94A1D56EC201BFC794362
+uid           [  full  ] Chih-Hsuan Yen <yan12125@archlinux.org>
+sub   ed25519 2022-08-10 [S] [expires: 2028-12-31]
+sub   ed25519 2022-08-11 [A] [expires: 2028-12-31]
+sub   cv25519 2022-08-10 [E] [expires: 2028-12-31]
+
+pub   rsa4096 2010-05-07 [SC]
+      E7210A59715F6940CF9A4E36A001876699AD6E84
+uid           [ unknown] Gavin Marciniak-Bisesi <Daenyth@gmail.com>
+uid           [ unknown] Daenyth <Daenyth@gmail.com>
+
+pub   ed25519 2023-10-03 [SC] [expires: 2031-10-01]
+      E87E5B39F04A5D889D8C0147F6D84143496F6680
+uid           [  full  ] Campbell Jones <serebit@archlinux.org>
+sub   cv25519 2023-10-03 [E] [expires: 2031-10-01]
+
+pub   rsa2048 2011-09-10 [SC]
+      EA84EA00866F51FB10CD19AE426991CD8406FFF3
+uid           [marginal] Ronald van Haren <ronald@archlinux.org>
+sub   rsa2048 2011-09-10 [E]
+
+pub   rsa4096 2017-09-09 [SC]
+      EB4F9E5A60D32232BB52150C12C87A28FEAC6B20
+uid           [  undef ] Maxim Baz <pgp@maximbaz.com>
+uid           [  undef ] Maxim Baz <git@maximbaz.com>
+sub   rsa4096 2017-09-09 [E]
+sub   rsa4096 2017-09-09 [S]
+sub   rsa4096 2017-09-09 [A]
+
+pub   rsa4096 2013-09-15 [SC]
+      EC3CBE7F607D11E663149E811D1F0DC78F173680
+uid           [ unknown] Xyne. (key #3) <xyne@archlinux.ca>
+sub   rsa4096 2013-09-15 [E]
+
+pub   rsa4096 2016-11-11 [SC]
+      ECCAC84C1BA08A6CC8E63FBBF22FB1D78A77AEAB
+uid           [  full  ] Giancarlo Razzolini (grazzolini) <grazzolini@archlinux.org>
+sub   rsa4096 2016-11-11 [E]
+
+pub   rsa4096 2023-04-30 [SC] [expires: 2028-04-28]
+      F00B96D15228013FFC9C9D0393B11DAA4C197E3D
+uid           [  full  ] Christian Heusel (gromit packager key) <gromit@archlinux.org>
+sub   rsa4096 2023-04-30 [E] [expires: 2028-04-28]
+
+pub   rsa2048 2011-10-10 [SC]
+      *** This key has been disabled
+      F3691687D867B81B51CE07D9BBE43771487328A9
+uid           [ unknown] Bartlomiej Piotrowski <b@bpiotrowski.pl>
+uid           [ unknown] Bartlomiej Piotrowski (Barthalion) <barthalion@gmail.com>
+uid           [ unknown] Bartłomiej Piotrowski (Barthalion) <barthalion@gmail.com>
+uid           [ unknown] Bartłomiej Piotrowski <b@bpiotrowski.pl>
+uid           [ unknown] Bartłomiej Piotrowski <bpiotrowski@archlinux.org>
+uid           [ unknown] Bartłomiej Piotrowski <bpiotrowski@gnome.org>
+sub   rsa2048 2011-10-10 [E]
+
+pub   ed25519 2025-03-14 [C] [expires: 2028-03-14]
+      F378F4968DB4E4A8488259C62BAC87100D5CD322
+uid           [  full  ] Dan Johansen <strit@archlinux.org>
+sub   ed25519 2025-03-14 [S]
+sub   ed25519 2025-03-14 [A]
+sub   cv25519 2025-03-14 [E]
+
+pub   rsa2048 2011-04-19 [SC]
+      F4DDD6DDCEC320B665F502AAE8F18BA1615137BC
+uid           [ unknown] Ionut Biru <ibiru@archlinux.org>
+sub   rsa2048 2011-04-19 [E]
+
+pub   rsa2048 2011-10-23 [SC]
+      F5A361A3A13554B85E57DDDAAF7EF7873CFD4BB6
+uid           [ unknown] Jonathan Conder <jonno.conder@gmail.com>
+sub   rsa2048 2011-10-23 [E]
+
+pub   rsa2048 2011-10-15 [SC]
+      F648622B1715468FD654F45CB7310AE5F04569AE
+uid           [ unknown] Giovanni Scafora <giovanni@archlinux.org>
+sub   rsa2048 2011-10-15 [E]
+
+pub   rsa4096 2021-07-10 [SC]
+      F850562FCDA369F80D33000AE48D0A8326DE47C5
+uid           [  full  ] Morgan Adamiec <morganamilo@archlinux.org>
+uid           [ unknown] Morgan Adamiec <morgan@grdigital.co.uk>
+uid           [ unknown] Morgan Adamiec <morganamilo@gmail.com>
+sub   rsa4096 2021-07-29 [A]
+sub   rsa4096 2021-07-10 [E]
+
+pub   rsa2048 2011-05-28 [SCEA]
+      FB871F0131FEA4FB5A9192B4C8880A6406361833
+uid           [ unknown] Tom Gundersen <teg@jklm.no>
+uid           [ unknown] Tom Gundersen <teg@pps.jussieu.fr>
+uid           [ unknown] Tom Gundersen <tomegun@archlinux.org>
+
+pub   rsa4096 2019-09-04 [C] [expired: 2024-06-29]
+      *** This key has been disabled
+      FE2E6249201CA54A4FB90D066E80CA1446879D04
+uid           [ expired] Jonas Witschel <jonas.witschel@diabonas.de>
+uid           [ expired] Jonas Witschel <diabonas@archlinux.org>
+uid           [ expired] Jonas Witschel <diabonas@gmx.de>
+uid           [ expired] Jonas Witschel <git@diabonas.de>
+
+pub   ed25519 2020-11-15 [SC] [expires: 2027-09-10]
+      FE5AFA6D5DE0070ADFA21BC5E074B83653CBB7BA
+uid           [  full  ] Tim Meusel <bastelfreak@archlinux.org>
+sub   rsa4096 2020-11-16 [S] [expires: 2027-09-10]
+sub   cv25519 2020-11-15 [E] [expires: 2027-09-10]
+
+pub   rsa2048 2012-05-05 [SC]
+      E4CDFE50A2DA85D58C8A8C70CAA6A59611C7F07E
+uid           [  full  ] Philip Müller (Called Little) <philm@manjaro.org>
+sub   rsa2048 2012-05-05 [E]
+
+pub   rsa3072 2020-09-22 [SC] [expired: 2022-09-22]
+      0037505D6C3F595C37F5626AFD847358FF20E35C
+uid           [ expired] Anupam Basak <anupam@manjaro.org>
+
+pub   rsa2048 2015-07-12 [SC]
+      39F0EC1AE50B37E5F3196F09DAD3B211663CA268
+uid           [  full  ] Bernhard Landauer <bernhard@manjaro.org>
+uid           [  full  ] Bernhard Landauer <oberon@manjaro.org>
+sub   dsa2048 2015-10-01 [S]
+sub   rsa2048 2015-07-12 [E]
+
+pub   rsa2048 2016-02-28 [SC]
+      22C903DE964E6FE321656E318DB9F8C18DF53602
+uid           [  full  ] Stefano Capitani <stefano@manjaro.org>
+sub   rsa2048 2016-02-28 [E]
+
+pub   rsa4096 2017-05-30 [SC] [expired: 2026-08-21]
+      *** This key has been disabled
+      04BB537F5BC2D399BFA72F8F17C752B61B2F2E90
+uid           [ expired] Frede Hundewadt <fh@manjaro.org>
+
+pub   rsa2048 2017-06-01 [SC]
+      2D14560CDCE6A75BB186DB758238651DDF5E0594
+uid           [  full  ] Matti Hyttinen <matti@manjaro.org>
+sub   rsa2048 2017-06-01 [E]
+
+pub   rsa2048 2016-04-23 [SC]
+      7A443CEE69B6B3777740E258084A7FC0035B1D49
+uid           [  full  ] Dan Johansen <strit@strits.dk>
+sub   rsa2048 2016-04-23 [E]
+
+pub   rsa2048 2020-04-20 [SC]
+      688E8F82879D0E25CE541426150C200743ED46D8
+uid           [  full  ] Mark Wagie <mark@manjaro.org>
+sub   rsa2048 2020-04-20 [E]
+
+pub   rsa4096 2021-01-19 [SC]
+      2FCB09A0E026F49B1060840BC0D1CCE50CC38123
+uid           [  full  ] Simon Büeler <simon.bueeler@manjaro.org>
+sub   rsa4096 2021-01-19 [E]
+
+pub   rsa4096 2014-09-28 [SC]
+      77DC01C9971AC3C39A0626F72C089F09AC97B894
+uid           [  full  ] Ramon Buldó <ramon@manjaro.org>
+sub   rsa4096 2014-09-28 [E]
+
+pub   rsa2048 2017-09-14 [SC]
+      75C1B95A4D9514A57EB2DAE71817DC63CD3B5DF5
+uid           [  full  ] Thanos Apostolou (manjaro maintainer) <thanos@manjaro.org>
+sub   rsa2048 2017-09-14 [E]
+
+pub   rsa4096 2018-02-15 [SC] [expired: 2021-08-02]
+      F66AD0FF0E57C561615A0901CEE477135C5872B0
+uid           [ expired] Helmut Stult (schinfo) <helmut.stult@schinfo.de>
+uid           [ expired] Helmut Stult (schinfo) <helmut@manjaro.org>
+uid           [ expired] Helmut Stult (schinfo) <helmut@schinfo-home.de>
+
+pub   rsa2048 2016-05-22 [SC]
+      2C688B52E3FC0144B7484BABE3B3F44AC45EE0AA
+uid           [  full  ] artoo-manjaro <artoo@manjaro.org>
+sub   rsa2048 2016-05-22 [E]
+
+pub   rsa2048 2014-05-09 [SCE]
+      5A97ED6B72418199F0C22B23137C934B5DCB998E
+uid           [  full  ] artoo <flower_of_life@gmx.net>
+
+pub   rsa2048 2014-12-04 [SCEA]
+      7C89F4D439B2BFACF425107B62443D89B35859F8
+uid           [  full  ] artoo (manjaro.org) <flower_of_life@gmx.net>
+
+pub   rsa2048 2020-02-10 [SC]
+      47D9DA1E810C1BCAEBB6C4861BF79786E554EF5D
+uid           [  full  ] Furkan Kardame <furkan@fkardame.com>
+
+pub   rsa3072 2020-10-28 [SC]
+      3B794DE6D4320FCE594F4171279E7CF5D8D56EC8
+uid           [  full  ] Manjaro Build Server <build@manjaro.org>
+sub   rsa3072 2020-10-28 [E]
+
+pub   rsa4096 2012-05-09 [SC]
+      *** This key has been disabled
+      1E7908935AAB9A00D6B47503363DFFFD59152F77
+uid           [ unknown] Roland Singer (Manjaro Linux) <roland@manjaro.org>
+sub   rsa4096 2012-05-09 [E]
+
+pub   rsa2048 2012-05-04 [SC] [expired: 2022-05-02]
+      *** This key has been disabled
+      B4663188A692DB1E45A98EE95BD96CC4247B52CC
+uid           [ expired] Guillaume Benoit (Guinux) <guillaume@manjaro.org>
+
+pub   rsa4096 2014-02-03 [SC] [expired: 2020-02-03]
+      *** This key has been disabled
+      35B4FF23EA9477582C2A0AF12B80869C5C0102A6
+uid           [ expired] Rob McCathie <korrode@gmail.com>
+
+pub   rsa3072 2021-07-07 [SC] [expires: 2027-06-07]
+      A44C644D792767CED7941AFEABB2075D5F310CF8
+uid           [  full  ] Jonas Strassel <info@jonas-strassel.de>
+uid           [  full  ] Jonas Strassel <jonas.strassel@manjaro.org>
+uid           [  full  ] Jonas Strassel <jonas.strassel@ioki.com>
+uid           [  full  ] Jonas Strassel <jo.strassel@gmail.com>
+sub   rsa3072 2021-07-07 [E]
+
+pub   rsa4096 2014-12-14 [SC] [expired: 2015-12-14]
+      *** This key has been disabled
+      540DE7083B89314CF70EA6F0C1B1AD0DA80EBF3E
+uid           [ expired] Lane Wiscombe (manjaro.org) <assassin.anex@gmail.com>
+
+pub   rsa4096 2014-04-10 [SC] [revoked: 2017-06-27]
+      *** This key has been disabled
+      FAA6840E8C3FC7F89BEE0DC8AC7AB10BCB6CDD17
+uid           [ revoked] Joshua Strot <joshua@manjaro.org>
+
+pub   rsa4096 2014-03-31 [SCA]
+      *** This key has been disabled
+      76C6E477042BFE985CC220BD9C08A255442FAFF0
+uid           [ unknown] Jonathon Fernyhough <jonathon@m2x.dev>
+uid           [ unknown] Jonathon Fernyhough <jonathon@m2linux.com>
+uid           [ unknown] Jonathon Fernyhough <jonathon@mange-tout.org>
+uid           [ unknown] Jonathon Fernyhough <jonathon@manjaro.org>
+sub   rsa4096 2014-03-31 [E]
+
+pub   rsa2048 2016-04-16 [SC]
+      *** This key has been disabled
+      16DC688DF3EECC72323954237EC47C82A42D53A2
+uid           [ unknown] kendell clark <kendell@manjaro.org>
+sub   rsa2048 2016-04-16 [E]
+
+pub   rsa2048 2014-09-02 [SC]
+      *** This key has been disabled
+      74C2F2CC05A0AB7D859839938934292D604F8BA2
+uid           [ unknown] Alexandru Ianu <alexandru@manjaro.org>
+sub   rsa2048 2014-09-02 [E]
+
+pub   ed25519 2024-04-25 [SCA]
+      11DEF506FD670B9580A8BEFF6F120DAEC909FAD7
+uid           [  full  ] Frede Hundewadt <fh@manjaro.org>
+sub   cv25519 2024-04-25 [E]
+
+
+===== pacman DB directories =====
+drwxr-xr-x 1 root root   60 Dec 25 14:36 /var/lib/pacman
+drwxr-xr-x 1 root root 1865 Dec 25 09:28 /var/lib/pacman/local
+drwxr-xr-x 1 root root  120 Dec 25 14:36 /var/lib/pacman/sync
+
+===== pacman config options =====
+18:HoldPkg      = pacman glibc manjaro-system
+23:Architecture = auto
+43:SigLevel    = Required DatabaseOptional
+44:LocalFileSigLevel = Optional
+75:SigLevel = PackageRequired
+76:Include = /etc/pacman.d/mirrorlist
+79:SigLevel = PackageRequired
+80:Include = /etc/pacman.d/mirrorlist
+86:SigLevel = PackageRequired
+87:Include = /etc/pacman.d/mirrorlist
+
+===== MHWD PROFILES AND NVIDIA ID LISTS =====
+
+===== mhwd -l =====
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-amd-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-390xx-bumblebee/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-390xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-470xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/r8168/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/rt3562sta/MHWDCONFIG' is invalid!
+[1m[31m> [m0000:01:00.0 (0300:10de:1380) Display controller nVidia Corporation:
+--------------------------------------------------------------------------------
+                  NAME               VERSION          FREEDRIVER           TYPE
+--------------------------------------------------------------------------------
+    video-nvidia-580xx            2026.03.05               false            PCI
+           video-linux            2024.05.06                true            PCI
+     video-modesetting            2020.01.13                true            PCI
+            video-vesa            2017.03.12                true            PCI
+
+
+
+===== mhwd -li =====
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-amd-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-390xx-bumblebee/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-390xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-470xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/r8168/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/rt3562sta/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mNo installed PCI configs!
+[1m[31mWarning: [mNo installed USB configs!
+--- /var/lib/mhwd/db/pci/graphic_drivers/nvidia-580xx/MHWDCONFIG ---
+# mhwd Driver Config
+
+NAME="video-nvidia-580xx"
+INFO="Closed source NVIDIA 580xx drivers for linux."
+VERSION="2026.03.05"
+FREEDRIVER="false"
+PRIORITY="5"
+
+CLASSIDS="0300 0302"
+VENDORIDS="10de"
+DEVICEIDS=">/var/lib/mhwd/ids/pci/nvidia-580xx.ids"
+
+# Conflicts
+CONFLICTS="nvidia-390xx-utils nvidia-390xx-settings libxnvctrl-390xx nvidia-470xx-utils nvidia-470xx-settings libxnvctrl-470xx-settings nvidia-utils nvidia-settings libxnvctrl"
+CONFLICTS_64="lib32-nvidia-390xx-utils lib32-nvidia-utils"
+CONKMOD="nvidia-390xx nvidia-470xx nvidia"
+[[ "$(nvidia-recommended-driver)" == "open" ]] && CONKMOD+=" nvidia-580xx"
+
+# Conflicts with other mhwd configs
+MHWDCONFLICTS="video*nvidia*"
+
+# Dependencies
+DEPENDS="nvidia-580xx-utils nvidia-580xx-settings libxnvctrl-580xx"
+DEPENDS_64="lib32-nvidia-580xx-utils"
+DEPKMOD="nvidia-580xx"
+[[ "$(nvidia-recommended-driver)" == "open" ]] && DEPKMOD="nvidia-580xx-open"
+
+XORGFILE="/etc/X11/mhwd.d/nvidia.conf"
+MHWDGPU_MODOPTNVIDIA="/etc/modprobe.d/mhwd-gpu.conf"
+MHWDGPU_MODLDNVIDIA="/etc/modules-load.d/mhwd-gpu.conf"
+
+fix_screen_flickering()
+{
+	sed -i /'Section "Device"'/,/'EndSection'/s/'EndSection'/"\tOption \"RegistryDwords\" \"PowerMizerEnable=0x1; PerfLevelSrc=0x2222; PowerMizerDefault=0x2; PowerMizerDefaultAC=0x1\"\nEndSection"/g "${XORGFILE}"
+}
+
+post_install()
+{
+	nvidia-xconfig -o "${XORGFILE}" --composite &>/dev/null
+	MHWD_ADD_BACKSPACE "${XORGFILE}"
+
+	# Remove logo
+	sed -i /'Section "Device"'/,/'EndSection'/s/'EndSection'/"\tOption \"NoLogo\" \"1\"\nEndSection"/g "${XORGFILE}"
+
+	# Fix screen flickering for some nvidia devices
+	MHWD_FUNC_ON_MATCH 0300 10de "0400 0401 0402 0403 0407 0409 0425" fix_screen_flickering
+
+	mhwd-gpu --setmod nvidia --setxorg "${XORGFILE}"
+
+	# Without this 'glxgears' don't work in live-session
+	MODULES_LOAD="/etc/modules-load.d"
+	echo "nvidia_drm" >> "${MODULES_LOAD}/mhwd-gpu.conf"
+	if [ ! "$(pgrep X)" ];	then
+		modprobe nvidia_drm
+	fi
+
+	# Enable Modeset for Nvidia driver
+	echo "options nvidia_drm modeset=1" >> "${MHWDGPU_MODOPTNVIDIA}"
+}
+
+post_remove()
+{
+	if [ -e "${XORGFILE}" ]; then
+		rm "${XORGFILE}"
+	fi
+
+	if [ -f "${MHWDGPU_MODOPTNVIDIA}" ]; then
+		rm "${MHWDGPU_MODOPTNVIDIA}"
+	fi
+
+	if [ -f "${MHWDGPU_MODLDNVIDIA}" ]; then
+		sed -i '/^nvidia/d' "${MHWDGPU_MODLDNVIDIA}"
+	fi
+
+	mhwd-gpu --check
+}
+--- /var/lib/mhwd/db/pci/graphic_drivers/nvidia-470xx/MHWDCONFIG ---
+
+--- /var/lib/mhwd/db/pci/graphic_drivers/nvidia-390xx/MHWDCONFIG ---
+
+
+===== NVIDIA ID matches =====
+### /var/lib/mhwd/ids/pci/nvidia-580xx.ids
+2:0040 0091 00c1 00f9 0141 0161 0162 0165 016a 0191 0193 01d1 01d3 0242 0290 0294 0391 0392 0400 0402 0405 0406 0407 0408 0409 040b 040c 040d 0410 0421 0422 0423 0425 0426 0427 0428 0429 042a 042b 042d 042e 042f 05e2 05e3 05e7 05fe 0601 0603 0605 0607 0608 0609 060a 060b 060c 060f 0611 0615 0617 0618 061c 061d 061e 061f 0622 0623 0626 0628 062a 062b 062c 062e 0631 063a 0640 0644 0645 0646 0647 0648 0649 064a 064b 064c 0651 0652 0653 0654 0655 0656 065a 065c 06c0 06c4 06ca 06cd 06d1 06d2 06d8 06d9 06da 06dd 06de 06df 06e0 06e1 06e2 06e5 06e6 06e8 06e9 06ea 06eb 06ec 06ef 06f1 06f9 06fb 06fd 06ff 07e1 07e2 0844 0845 084b 0860 0861 0862 0863 0864 0866 0867 0868 0869 086d 086e 086f 0870 0872 0873 0874 0876 087d 087f 08a0 08a2 08a3 08a4 0a20 0a22 0a23 0a27 0a28 0a29 0a2a 0a2b 0a2c 0a2d 0a34 0a35 0a38 0a3c 0a60 0a62 0a64 0a66 0a67 0a68 0a69 0a6a 0a6c 0a6e 0a6f 0a70 0a71 0a72 0a73 0a74 0a75 0a76 0a78 0a7a 0a7b 0a7c 0ca0 0ca2 0ca3 0ca9 0caf 0cb0 0cb1 0cbc 0dc0 0dc4 0dc5 0dc6 0dcd 0dce 0dd1 0dd2 0dd3 0dd6 0dd8 0dda 0de0 0de1 0de2 0de3 0de5 0de8 0de9 0dea 0deb 0dec 0ded 0dee 0def 0df0 0df1 0df2 0df3 0df4 0df5 0df6 0df7 0df8 0df9 0dfa 0dfc 0e22 0e23 0e24 0e30 0e31 0e3a 0e3b 0f00 0f03 0fc0 0fc2 0fc6 0fc8 0fcb 0fcd 0fd1 0fd2 0fd3 0fd4 0fd5 0fd8 0fd9 0fdf 0fe0 0fe1 0fe2 0fe3 0fe4 0fe9 0fea 0fec 0fed 0fee 0ff2 0ff3 0ff6 0ff8 0ff9 0ffa 0ffb 0ffc 0ffd 0ffe 0fff 1001 1004 1005 1007 1008 100a 100c 1021 1022 1023 1024 1028 102d 103a 103c 1040 1042 1048 1049 104b 104c 1050 1051 1052 1054 1055 1056 1057 1058 1059 105a 105b 107c 107d 1080 1081 1082 1084 1086 1088 1091 1094 1096 109a 109b 10c5 10d8 1140 1180 1183 1184 1185 1187 1188 1189 118e 118f 1193 1194 1195 1198 1199 119a 119d 119e 119f 11a0 11a1 11a2 11a3 11a7 11b4 11b6 11b7 11b8 11ba 11bc 11bd 11be 11bf 11c0 11c2 11c3 11c4 11c6 11c8 11e0 11e1 11e2 11e3 11fa 11fc 1200 1201 1205 1206 1207 1210 1211 1212 1213 1241 1243 1244 1245 1246 1247 1248 124b 124d 1251 1280 1281 1286 1287 1288 1289 128b 1290 1291 1292 1293 1295 1296 1298 1299 129a 12b9 12ba 1340 1341 1344 1346 1347 1348 1349 134b 134d 134e 134f 137a 137b 1380 1381 1382 1390 1391 1392 1393 1398 1399 139a 139b 139c 139d 13b0 13b1 13b2 13b3 13b4 13b6 13b9 13ba 13bb 13bc 13bd 13c0 13c2 13d7 13d8 13d9 13da 13f0 13f1 13f2 13f3 13f8 13f9 13fa 13fb 1401 1402 1406 1407 1427 1430 1431 1436 15f0 15f7 15f8 15f9 1617 1618 1619 161a 1667 174d 174e 179c 17c2 17c8 17f0 17f1 17fd 1b00 1b02 1b06 1b30 1b38 1b80 1b81 1b82 1b83 1b84 1b87 1ba0 1ba1 1ba2 1bb0 1bb1 1bb3 1bb4 1bb5 1bb6 1bb7 1bb8 1bb9 1bbb 1bc7 1be0 1be1 1c02 1c03 1c04 1c06 1c07 1c09 1c20 1c21 1c22 1c23 1c30 1c31 1c60 1c61 1c62 1c81 1c82 1c83 1c8c 1c8d 1c8f 1c90 1c91 1c92 1c94 1c96 1cb1 1cb2 1cb3 1cb6 1cba 1cbb 1cbc 1cbd 1cfa 1cfb 1d01 1d02 1d10 1d11 1d12 1d13 1d16 1d33 1d34 1d52 1d81 1db1 1db3 1db4 1db5 1db6 1db7 1db8 1dba 1df0 1df2 1df6 1e02 1e04 1e07 1e09 1e30 1e36 1e37 1e78 1e81 1e82 1e84 1e87 1e89 1e90 1e91 1e93 1eb0 1eb1 1eb5 1eb6 1eb8 1ec2 1ec7 1ed0 1ed1 1ed3 1ef5 1f02 1f03 1f06 1f07 1f08 1f0a 1f0b 1f10 1f11 1f12 1f14 1f15 1f36 1f42 1f47 1f50 1f51 1f54 1f55 1f76 1f82 1f83 1f91 1f95 1f96 1f97 1f98 1f99 1f9c 1f9d 1f9f 1fa0 1fb0 1fb1 1fb2 1fb6 1fb7 1fb8 1fb9 1fba 1fbb 1fbc 1fdd 1ff0 1ff2 1ff9 20b0 20b2 20b3 20b5 20b6 20b7 20bd 20f1 20f3 20f5 20f6 20fd 2182 2184 2187 2188 2189 2191 2192 21c4 21d1 2203 2204 2206 2207 2208 220a 220d 2216 2230 2231 2232 2233 2235 2236 2237 2238 230e 2321 2322 2324 2329 232c 2330 2331 2335 2337 2339 233a 233b 2342 2348 2414 2420 2438 2460 2482 2484 2486 2487 2488 2489 248a 249c 249d 24a0 24b0 24b1 24b6 24b7 24b8 24b9 24ba 24bb 24c7 24c9 24dc 24dd 24e0 24fa 2503 2504 2507 2508 2520 2521 2523 2531 2544 2560 2563 2571 2582 2584 25a0 25a2 25a5 25a6 25a7 25a9 25aa 25ab 25ac 25ad 25b0 25b2 25b6 25b8 25b9 25ba 25bb 25bc 25bd 25e0 25e2 25e5 25ec 25ed 25f9 25fa 25fb 2684 2685 2689 26b1 26b2 26b3 26b5 26b8 26b9 26ba 2702 2704 2705 2709 2717 2730 2757 2770 2782 2783 2786 2788 27a0 27b0 27b1 27b2 27b6 27b8 27ba 27bb 27e0 27fb 2803 2805 2808 2820 2822 2838 2860 2882 28a0 28a1 28a3 28b0 28b8 28b9 28ba 28bb 28e0 28e1 28e3 28f8 2901 2941 29bb 2b85 2b87 2b8c 2bb1 2bb3 2bb4 2bb5 2bb9 2c02 2c05 2c18 2c19 2c31 2c33 2c34 2c38 2c39 2c3a 2c58 2c59 2c77 2c79 2d04 2d05 2d18 2d19 2d30 2d39 2d58 2d59 2d79 2d83 2d98 2db8 2db9 2dd8 2df9 2e12 2f04 2f18 2f38 2f58 3182 31c2 31c3 
+### /var/lib/mhwd/ids/pci/nvidia.ids
+
+===== NVIDIA / LIBXNVCTRL PACKAGE STATE =====
+
+===== installed relevant packages =====
+archlinux-keyring 20261204-1
+libxnvctrl 620.85.02-1
+manjaro-keyring 20251003-2
+mhwd 0.6.6-8
+mhwd-amdgpu 19.1.0-1
+mhwd-ati 19.1.0-1
+mhwd-db 20261218-1
+mhwd-nvidia 620.85.02-2
+mhwd-nvidia-580xx 580.196.11-3
+nvidia-driver-assistant 0.68.70.10-2
+pacman 7.1.0.r9.g54d9411-4
+pacman-mirrors 5.3.2-11
+
+===== sync metadata (local sync DB only) =====
+Repository      : extra
+Name            : libxnvctrl
+Version         : 620.85.02-1
+Description     : NVIDIA NV-CONTROL X extension
+Architecture    : x86_64
+URL             : https://github.com/NVIDIA/nvidia-settings
+Licenses        : MIT
+Groups          : None
+Provides        : libXNVCtrl.so=0-64
+Depends On      : libxext
+Optional Deps   : None
+Conflicts With  : None
+Replaces        : None
+Download Size   : 93.73 KiB
+Installed Size  : 459.21 KiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Tue 01 Dec 2026 06:51:36 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : libxnvctrl-580xx
+Version         : 580.196.07-1
+Description     : NVIDIA NV-CONTROL X extension
+Architecture    : x86_64
+URL             : https://github.com/NVIDIA/nvidia-settings
+Licenses        : GPL-2.0-only
+Groups          : None
+Provides        : libXNVCtrl.so=0-64  libxnvctrl=580.196.07
+Depends On      : libxext
+Optional Deps   : None
+Conflicts With  : libxnvctrl  libxnvctrl-570xx  libxnvctrl-575xx
+Replaces        : libxnvctrl-570xx  libxnvctrl-575xx
+Download Size   : 93.73 KiB
+Installed Size  : 458.30 KiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Wed 21 Oct 2026 08:51:25 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : nvidia-utils
+Version         : 620.85.02-2
+Description     : NVIDIA drivers utilities
+Architecture    : x86_64
+URL             : https://www.nvidia.com/
+Licenses        : LicenseRef-NVIDIA-Driver-License-Agreement
+Groups          : None
+Provides        : vulkan-driver  opengl-driver  nvidia-libgl  nvidia-utils=620.85.02
+Depends On      : libglvnd  egl-wayland  egl-wayland2  egl-gbm  egl-x11
+Optional Deps   : nvidia-settings: configuration tool
+                  xorg-server: Xorg support
+                  xorg-server-devel: nvidia-xconfig
+                  opencl-nvidia=620.85.02: OpenCL support
+Conflicts With  : nvidia-libgl
+Replaces        : nvidia-libgl
+Download Size   : 403.62 MiB
+Installed Size  : 1012.78 MiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Sat 19 Dec 2026 03:45:27 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : nvidia-settings
+Version         : 620.85.02-2
+Description     : Tool for configuring the NVIDIA graphics driver
+Architecture    : x86_64
+URL             : https://www.nvidia.com/
+Licenses        : LicenseRef-NVIDIA-Driver-License-Agreement
+Groups          : None
+Provides        : None
+Depends On      : nvidia-utils  gtk3
+Optional Deps   : None
+Conflicts With  : None
+Replaces        : None
+Download Size   : 922.99 KiB
+Installed Size  : 1777.49 KiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Sat 19 Dec 2026 03:45:27 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : nvidia-580xx-utils
+Version         : 580.196.11-3
+Description     : NVIDIA 580 drivers utilities
+Architecture    : x86_64
+URL             : https://www.nvidia.com/
+Licenses        : LicenseRef-NVIDIA-Driver-License-Agreement
+Groups          : None
+Provides        : vulkan-driver  opengl-driver  nvidia-libgl  nvidia-utils=580.196.11
+Depends On      : libglvnd  egl-wayland  egl-wayland2  egl-gbm  egl-x11
+Optional Deps   : nvidia-580xx-settings: configuration tool
+                  xorg-server: Xorg support
+                  xorg-server-devel: nvidia-xconfig
+                  opencl-nvidia=580.196.11: OpenCL support
+Conflicts With  : nvidia-libgl  nvidia-570xx-utils  nvidia-575xx-utils
+Replaces        : nvidia-libgl  nvidia-570xx-utils  nvidia-575xx-utils
+Download Size   : 359.34 MiB
+Installed Size  : 903.27 MiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Fri 18 Dec 2026 06:44:25 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : nvidia-580xx-settings
+Version         : 580.196.11-3
+Description     : Tool for configuring the NVIDIA 580 graphics driver
+Architecture    : x86_64
+URL             : https://www.nvidia.com/
+Licenses        : LicenseRef-NVIDIA-Driver-License-Agreement
+Groups          : None
+Provides        : None
+Depends On      : nvidia-580xx-utils  gtk3
+Optional Deps   : None
+Conflicts With  : None
+Replaces        : None
+Download Size   : 923.11 KiB
+Installed Size  : 1781.16 KiB
+Packager        : Mark Wagie <mark@manjaro.org>
+Build Date      : Fri 18 Dec 2026 06:44:25 PM UTC
+Validated By    : MD5 Sum  SHA-256 Sum  Signature
+
+
+===== MHWD config references =====
+/var/lib/mhwd/db/pci/graphic_drivers/nvidia-580xx/MHWDCONFIG:14:CONFLICTS="nvidia-390xx-utils nvidia-390xx-settings libxnvctrl-390xx nvidia-470xx-utils nvidia-470xx-settings libxnvctrl-470xx-settings nvidia-utils nvidia-settings libxnvctrl"
+/var/lib/mhwd/db/pci/graphic_drivers/nvidia-580xx/MHWDCONFIG:15:CONFLICTS_64="lib32-nvidia-390xx-utils lib32-nvidia-utils"
+/var/lib/mhwd/db/pci/graphic_drivers/nvidia-580xx/MHWDCONFIG:23:DEPENDS="nvidia-580xx-utils nvidia-580xx-settings libxnvctrl-580xx"
+
+===== MHWD LIVE LOG =====
+Running MHWD...
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-amd-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-390xx-bumblebee/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/hybrid-intel-nvidia-470xx-prime/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-390xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/graphic_drivers/nvidia-470xx/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/r8168/MHWDCONFIG' is invalid!
+[1m[31mWarning: [mconfig '/var/lib/mhwd/db/pci/network_drivers/rt3562sta/MHWDCONFIG' is invalid!
+[1m[31m> [mUsing config 'video-nvidia-580xx' for device: 0000:01:00.0 (0300:10de:1380) Display controller nVidia Corporation GM107 [GeForce GTX 750 Ti]
+[1m[31m> [mInstalling video-nvidia-580xx...
+[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mSourcing /etc/mhwd-x86_64.conf
+[m[0;32mHas lib32 support: true
+[m[0;32mSourcing /var/lib/mhwd/db/pci/graphic_drivers/nvidia-580xx/MHWDCONFIG
+[m[0;32mProcessing classid: 0300
+[m[0;32mSourcing /var/lib/mhwd/scripts/include/0300
+[m[0;32mProcessing classid: 0302
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'core' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'extra' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'multilib' does not exist (use '-Sy' to download)
+[m[0;32mwarning: database file for 'mhwd' does not exist (use '-Sy' to download)
+[m[0;32mchecking dependencies...
+[m[0;32merror: failed to prepare transaction (could not satisfy dependencies)
+[m[0;32m:: removing libxnvctrl breaks dependency 'libxnvctrl' required by xfce4-sensors-plugin
+[m[0;32mError: pacman failed!
+[m[1m[31mError: [mscript failed!
+MHWD DONE
+
+===== PACKAGE VERSIONS / SYSTEMD JOBS =====
+
+===== key package versions =====
+error: package 'manjaro-tools-livecd' was not found
+mhwd 0.6.6-8
+mhwd-db 20261218-1
+pacman 7.1.0.r9.g54d9411-4
+archlinux-keyring 20261204-1
+manjaro-keyring 20251003-2
+[exit status: 1]
+
+===== default target =====
+graphical.target
+
+===== systemd jobs =====
+No jobs running.
+
+===== END =====
+Collected: 2026-12-25T14:40:06+00:00
